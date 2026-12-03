@@ -11,6 +11,8 @@
 # Limite do BOLD (suporte, 2026-11-06): abaixo de 20 consultas por minuto, senão o
 # Cloudflare bloqueia o IP. Aqui: no máximo 1 a cada 4 s e sem novas tentativas
 # (um 429 repetido piora o bloqueio); se falhar, vale o último resultado bom.
+# Desde 2026-11 a API responde 403 no GitHub Actions: o último resultado bom vem do
+# Data Package do BOLD, gerado na máquina local por scripts/bold_pacote.R.
 
 BOLD_URL <- "https://portal.boldsystems.org/api/summary"
 BOLD_TAXON <- "tax:phylum:Tracheophyta"

@@ -80,9 +80,11 @@ não somar sequências de outra planta:
 - **GenBank** (NCBI E-utilities, `esearch` no banco `nuccore`): contagem de registros com todos os
   nomes da espécie no campo `[Organism]`, unidos por `OR`. Conta-se à parte o que está sob o nome da
   lista e outras combinações do mesmo epíteto, sob os sinônimos da Flora e Funga e sob os do WCVP.
-- **BOLD Systems** (portal v5): uma única consulta ao endpoint público `api/summary` para o filo
-  Tracheophyta devolve o número de registros públicos por nome de espécie; outra, igual, só com
-  material coletado no Brasil. Casamento pelo nome exato. Sem chave.
+- **BOLD Systems**: número de registros públicos com sequência por nome de espécie, no mundo e só de
+  material coletado no Brasil, com casamento pelo nome exato. Vem do
+  [Data Package público do BOLD](https://bench.boldsystems.org/index.php/datapackages) (de 27/11/2026,
+  CC BY-SA 4.0), filtrado localmente. A coleta semanal ainda tenta o resumo do portal (`api/summary`),
+  que não responde a ela desde novembro de 2026.
 - **SRA** (NCBI E-utilities, banco `sra`): só para as espécies sem sequência montada, pelo campo
   Organism, com o nome da lista e as combinações do mesmo epíteto. Sinônimos com outro epíteto ficam
   de fora, para não contar dados de uma espécie-mãe desmembrada. Não muda a situação.

@@ -77,7 +77,7 @@ monta_cobertura <- function(especies, bold_cob, genbank, generos, sra = NULL, no
       nota_ncbi = ifelse(!dna_nome & no_ncbi %in% FALSE,
                          "nenhum dos nomes está na taxonomia do NCBI", NA_character_),
       nota_genero = ifelse(!dna_nome & coalesce(n_genbank_genero, 0L) >= LIMIAR_GENERO,
-                           paste0("o gênero tem ", format(n_genbank_genero, big.mark = ".", decimal.mark = ","),
+                           paste0("o gênero tem ", format(n_genbank_genero, big.mark = ".", decimal.mark = ",", trim = TRUE),
                                   " registros no GenBank"), NA_character_),
       # Leituras brutas no SRA: marca a espécie sem sequência montada; não muda a situação.
       dados_brutos = !dna_nome & coalesce(n_sra, 0L) > 0,

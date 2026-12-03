@@ -35,9 +35,16 @@ ncbi_req <- function(termo, db = "nuccore") {
   if (nchar(termo) > 1500) req_body_form(req, !!!q) else req_url_query(req, !!!q)
 }
 
+# Contagem impossível para uma espécie ou um gênero de planta (o maior gênero da
+# lista tem ~2,8 milhões): em 2026-11-29 o NCBI devolveu o banco inteiro (72.157.589)
+# em 34 buscas de texto livre. Vira NA, como uma falha.
+CONTA_MAXIMA <- 2e7
+
 ncbi_le_conta <- function(resp) {
   n <- tryCatch(resp_body_json(resp)$esearchresult$count, error = function(e) NULL)
-  if (is.null(n)) NA_integer_ else as.integer(n)
+  if (is.null(n)) return(NA_integer_)
+  n <- as.numeric(n)
+  if (is.na(n) || n > CONTA_MAXIMA) NA_integer_ else as.integer(n)
 }
 
 # Várias contagens de uma vez: requisições em paralelo, no ritmo permitido pelo
