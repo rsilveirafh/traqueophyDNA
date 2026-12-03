@@ -10,12 +10,16 @@
 # Uso: Rscript scripts/marcadores.R
 #      Rscript scripts/marcadores.R complemento   # só as "com DNA" que ainda não estão em
 #        data/marcadores.csv, somadas às saídas (cache próprio, um por dia)
+#      Rscript scripts/marcadores.R complemento lista.csv   # e mais as da coluna `especie`
+#        (ex.: as que ganharam nomes buscados), refeitas
 
 source("R/utils.R")
 source("R/marcadores.R")
 
 COMPLEMENTO <- "complemento" %in% commandArgs(TRUE)
-PARCIAL <- if (COMPLEMENTO) file.path("data/cache/marcadores", paste0("compl_", hoje())) else "data/cache/marcadores"
+LISTA <- setdiff(commandArgs(TRUE), "complemento")[1]
+refazer <- if (is.na(LISTA)) character() else ler_csv(LISTA)$especie
+PARCIAL <- if (COMPLEMENTO) file.path("data/cache/marcadores", paste0("compl_", hoje(), if (length(refazer)) paste0("_", substr(rlang::hash(refazer), 1, 6)))) else "data/cache/marcadores"
 dir.create(PARCIAL, recursive = TRUE, showWarnings = FALSE)
 
 # a lista fica congelada na 1ª execução (a Action semanal muda data/cobertura.csv)
@@ -23,7 +27,7 @@ arq_alvo <- file.path(PARCIAL, "_alvo.rds")
 if (!file.exists(arq_alvo)) {
   ler_csv("data/cobertura.csv") |>
     filter(situacao == "com DNA") |>
-    filter(!COMPLEMENTO | !especie %in% ler_csv("data/marcadores.csv")$especie) |>
+    filter(!COMPLEMENTO | especie %in% refazer | !especie %in% ler_csv("data/marcadores.csv")$especie) |>
     select(grupo, familia, especie) |>
     left_join(select(ler_csv("data/genbank.csv"), especie, termo), by = "especie") |>
     # só no BOLD, ou táxon mais novo que a taxonomia baixada: busca pelo nome da lista

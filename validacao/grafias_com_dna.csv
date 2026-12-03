@@ -1,0 +1,155 @@
+especie,situacao,categoria_ameaca,ameacada,nome_buscado,nome_banco,fonte,tipo,n,wcvp_banco,wcvp_buscado
+Barbacenia fannieae,com DNA,VU,TRUE,Barbacenia fannieae,Barbacenia fanniae,NCBI,1 letra,4,Barbacenia fanniae,
+Barbacenia fannieae,com DNA,VU,TRUE,Pleurostima fannieae,Pleurostima fanniae,NCBI,1 letra,4,Barbacenia fanniae,
+Begonia santoslimae,com DNA,EN,TRUE,Begonia santoslimae,Begonia santos-limae,NCBI,hífen,4,Begonia santos-limae,
+Begonia santoslimae,com DNA,EN,TRUE,Begonia santoslimae,Begonia santos-limae,BOLD,hífen,1,Begonia santos-limae,
+Chascolytrum brasilense,com DNA,EN,TRUE,Chascolytrum brasilense,Chascolytrum brasiliense,BOLD,1 letra,1,Poidium brasiliense,
+Grazielodendron rio-docensis,com DNA,EN,TRUE,Grazielodendron rio-docensis,Grazielodendron rio-docense,NCBI,terminação,9,,
+Martianthus sancti-gabrielii,com DNA,EN,TRUE,Hyptis sancti-gabrielii,Hyptis sanctigabrielii,BOLD,hífen,1,,Martianthus sancti-gabrielii
+Pilocarpus carajaensis,com DNA,EN,TRUE,Pilocarpus carajaensis,Pilocarpus carajasensis,BOLD,1 letra,2,,Pilocarpus carajaensis
+Achyrocline satureioides,com DNA,,FALSE,Achyrocline satureioides,Achyrocline saturejoides,NCBI,1 letra,5,Achyrocline saturejoides,
+Achyrocline satureioides,com DNA,,FALSE,Achyrocline satureioides,Achyrocline satureoides,BOLD,1 letra,1,,
+Adiantopsis tweediana,com DNA,,FALSE,Adiantopsis tweediana,Adiantopsis tweedieana,NCBI,1 letra,4,Hemionitis tweedieana,
+Adiantopsis tweediana,com DNA,,FALSE,Cheilanthes tweediana,Cheilanthes tweedieana,NCBI,1 letra,4,Hemionitis tweedieana,
+Aechmea roberto-seidelii,com DNA,,FALSE,Aechmea guarapariensis,Aechmea guaraparaiensis,NCBI,1 letra,1,,Aechmea roberto-seidelii
+Aechmea roberto-seidelii,com DNA,,FALSE,Pothuava guarapariensis,Pothuava guaraparaiensis,NCBI,1 letra,1,,Aechmea roberto-seidelii
+Aechmea roberto-seidelii,com DNA,,FALSE,Aechmea roberto-seidelii,Aechmea robertoseidelii,BOLD,hífen,1,,Aechmea roberto-seidelii
+Anthodon decussatus,com DNA,,FALSE,Anthodon panamensis,Anthodon panamense,NCBI,terminação,7,,Anthodon decussatus
+Asemeia ovata,com DNA,,FALSE,Polygala planellasii,Polygala planellasi,BOLD,1 letra,1,,Polygala decumbens
+Austroblechnum penna-marina,com DNA,,FALSE,Blechnum penna-marina,Blechnum pennamarina,BOLD,hífen,3,,Blechnum penna-marina
+Ayapana amygdalina,com DNA,,FALSE,Ayapana amygdalina,Ayapana amydalina,BOLD,1 letra,3,,Ayapana amygdalina
+Barjonia chlorifolia,com DNA,,FALSE,Barjonia chloraefolia,Barjonia chloraeifolia,BOLD,1 letra,1,,
+Billbergia distachia,com DNA,,FALSE,Billbergia distachia,Billbergia distachya,BOLD,1 letra,4,,Billbergia distachia
+Billbergia robert-readii,com DNA,,FALSE,Billbergia robert-readii,Billbergia robertreadii,BOLD,hífen,1,,Billbergia robert-readii
+Canavalia brasiliensis,com DNA,,FALSE,Canavalia brasiliensis,Canavalia brasilensis,BOLD,1 letra,3,,Canavalia brasiliensis
+Capanemia therezae,com DNA,,FALSE,Capanemia therezae,Capanemia theresae,BOLD,1 letra,1,Capanemia theresae,
+Casearia luetzelburgii,com DNA,,FALSE,Casearia luetzelburgii,Casearia luetzelbergii,NCBI,1 letra,1,,Casearia luetzelburgii
+Chromolaena maximiliani,com DNA,,FALSE,Chromolaena maximiliani,Chromolaena maximilianii,BOLD,1 letra,1,,Chromolaena maximiliani
+Clowesia warczewiczii,com DNA,,FALSE,Clowesia warczewiczii,Clowesia warczewitzii,BOLD,1 letra,7,Clowesia warczewitzii,
+Clusia burle-marxii,com DNA,,FALSE,Clusia burle-marxii,Clusia burlemarxii,BOLD,hífen,1,,Clusia burle-marxii
+Costus longibracteolatus,com DNA,,FALSE,Costus longibracteolatus,Costus longebracteolatus,BOLD,1 letra,1,,Costus longibracteolatus
+Croton bonplandianus,com DNA,,FALSE,Croton bonplandianus,Croton bonplandianum,BOLD,terminação,3,,Croton bonplandianus
+Dalechampia cujabensis,com DNA,,FALSE,Dalechampia cujabensis,Dalechampia cuyabensis,BOLD,1 letra,1,,Dalechampia cujabensis
+Dolichandra unguis-cati,com DNA,,FALSE,Dolichandra unguis-cati,Dolichandra unguis-cata,BOLD,1 letra,2,,Dolichandra unguis-cati
+Dyckia marnierlapostollei,com DNA,,FALSE,Dyckia marnierlapostollei,Dyckia marnier-lapostollei,NCBI,hífen,3,Dyckia marnier-lapostollei,
+Dyckia marnierlapostollei,com DNA,,FALSE,Dyckia marnierlapostollei,Dyckia marnier-lapostollei,BOLD,hífen,1,Dyckia marnier-lapostollei,
+Eleocharis obtusetrigona,com DNA,,FALSE,Eleocharis obtusetrigona,Eleocharis obtusitrigona,BOLD,1 letra,1,,Eleocharis obtusetrigona
+Eugenia anomala,com DNA,,FALSE,Hexachlamys emrichii,Hexachlamys emerichii,NCBI,1 letra,1,,
+Eugenia anomala,com DNA,,FALSE,Hexachlamys emrichii,Hexachlamys emerichii,BOLD,1 letra,1,,
+Eugenia azuruensis,com DNA,,FALSE,Eugenia azuruensis,Eugenia azurensis,NCBI,1 letra,5,Eugenia azurensis,
+Eugenia azuruensis,com DNA,,FALSE,Eugenia azuruensis,Eugenia azurensis,BOLD,1 letra,1,Eugenia azurensis,
+Eugenia flavescens,com DNA,,FALSE,Eugenia flavescens,Eugenia flavenscens,BOLD,1 letra,1,,Eugenia flavescens;Syzygium flavescens
+Eugenia supraaxillaris,com DNA,,FALSE,Eugenia supraaxillaris,Eugenia supra-axillaris,BOLD,hífen,1,,Eugenia supraaxillaris
+Euphorbia dioeca,com DNA,,FALSE,Chamaesyce dioeca,Chamaesyce dioica,BOLD,1 letra,3,,Euphorbia dioeca
+Ficus albert-smithii,com DNA,,FALSE,Ficus albert-smithii,Ficus albertsmithii,BOLD,hífen,1,,Ficus albert-smithii
+Ficus crocata,com DNA,,FALSE,Ficus crocata,Ficus croata,BOLD,1 letra,3,,Ficus crocata
+Gomesa dasytyle,com DNA,,FALSE,Gomesa dasytyle,Gomesa dasytylis,BOLD,terminação,2,,Gomesa dasytyle
+Gomesa imperatoris-maximiliani,com DNA,,FALSE,Gomesa imperatoris-maximiliani,Gomesa imperatorismaximiliani,BOLD,hífen,1,,Gomesa imperatoris-maximiliani
+Grandiphyllum auricula,com DNA,,FALSE,Grandiphyllum auricula,Grandiphyllum auriculum,BOLD,terminação,3,,Trichocentrum auricula
+Habenaria gustavi-edwallii,com DNA,,FALSE,Habenaria gustaviedwallii,Habenaria gustavoedwallii,BOLD,1 letra,1,,
+Habenaria gustavi-edwallii,com DNA,,FALSE,Habenaria gustavo-edwallii,Habenaria gustavoedwallii,BOLD,hífen,1,,Habenaria gustavo-edwallii
+Habenaria mello-barretoi,com DNA,,FALSE,Habenaria mello-barretoi,Habenaria mellobarretoi,BOLD,hífen,1,,Habenaria mello-barretoi
+Hapalorchis lineatus,com DNA,,FALSE,Hapalorchis lineatus,Hapalorchis lineata,BOLD,terminação,2,Hapalorchis lineata,
+Hatiora salicornioides,com DNA,,FALSE,Rhipsalis salicornioides,Rhipsalis salicornoides,NCBI,1 letra,12,Hatiora salicornoides,
+Hebanthe erianthos,com DNA,,FALSE,Hebanthe erianthos,Hebanthe eriantha,BOLD,terminação,5,,Hebanthe erianthos
+Hebanthe occidentallis,com DNA,,FALSE,Hebanthe occidentallis,Hebanthe occidentalis,NCBI,1 letra,4,Hebanthe occidentalis,
+Hebanthe occidentallis,com DNA,,FALSE,Hebanthe occidentallis,Hebanthe occidentalis,BOLD,1 letra,3,Hebanthe occidentalis,
+Heliconia julianii,com DNA,,FALSE,Heliconia julianii,Heliconia juliani,NCBI,1 letra,2,Heliconia juliani,
+Heliconia julianii,com DNA,,FALSE,Heliconia julianii,Heliconia juliani,BOLD,1 letra,1,Heliconia juliani,
+Hymenolobium heringerianum,com DNA,,FALSE,Hymenolobium heringerianum,Hymenolobium heringeranum,BOLD,1 letra,1,Hymenolobium heringeranum,
+Ilex theezans,com DNA,,FALSE,Ilex theezans,Ilex theizans,BOLD,1 letra,4,,Ilex theezans
+Inga bourgoni,com DNA,,FALSE,Inga bourgoni,Inga bourgonii,BOLD,1 letra,37,,Inga bourgoni
+Ipomoea lindenii,com DNA,,FALSE,Ipomoea lindenii,Ipomoea lindelii,BOLD,1 letra,3,,Ipomoea lindenii
+Ipomoea marabaensis,com DNA,,FALSE,Ipomoea marabaensis,Ipomoea marabensis,NCBI,1 letra,235,,Ipomoea marabaensis
+Jatropha gossypiifolia,com DNA,,FALSE,Jatropha gossypiifolia,Jatropha gossypifolia,BOLD,1 letra,3,,Jatropha gossypiifolia
+Justicia phaeocarpa,com DNA,,FALSE,Harpochilus phaeocarpus,Harpochilus phacocarpus,BOLD,1 letra,1,,Justicia phaeocarpa
+Lagenocarpus albo-niger,com DNA,,FALSE,Lagenocarpus albo-niger,Lagenocarpus alboniger,BOLD,hífen,1,Lagenocarpus alboniger,
+Lankesterella gnoma,com DNA,,FALSE,Lankesterella gnoma,Lankesterella gnomus,BOLD,terminação,5,Lankesterella gnomus,
+Leandra sabiaensis,com DNA,,FALSE,Leandra sabiaensis,Leandra sabianensis,BOLD,1 letra,1,,Miconia sabiaensis
+Lonchocarpus cultratus,com DNA,,FALSE,Lonchocarpus guilleminianus,Lonchocarpus guillemineanus,BOLD,1 letra,3,,Lonchocarpus cultratus
+Lophophytum pyramidale,com DNA,,FALSE,Lophophytum leandrii,Lophophytum leandri,BOLD,1 letra,1,,Lophophytum pyramidale
+Ludwigia octovalvis,com DNA,,FALSE,Ludwigia octovalvis,Ludwigia octovalis,BOLD,1 letra,7,,Ludwigia octovalvis
+Ludwigia sedioides,com DNA,,FALSE,Ludwigia sedioides,Ludwigia sedoides,NCBI,1 letra,9,,Ludwigia sedioides
+Ludwigia sedioides,com DNA,,FALSE,Jussiaea sedioides,Jussiaea sedoides,NCBI,1 letra,9,,Ludwigia sedioides
+Ludwigia sedioides,com DNA,,FALSE,Ludwigia sedioides,Ludwigia sedoides,BOLD,1 letra,2,,Ludwigia sedioides
+Luetzelburgia andradelimae,com DNA,,FALSE,Luetzelburgia andradelimae,Luetzelburgia andrade-limae,BOLD,hífen,4,Luetzelburgia andrade-limae,
+Lycium boerhaaviifolium,com DNA,,FALSE,Lycium boerhaaviifolium,Lycium boerhaviifolium,NCBI,1 letra,9,Lycium boerhaviifolium,
+Machaerium robsonianum,com DNA,,FALSE,Machaerium robsonianum,Machaerium robsonnianum,NCBI,1 letra,1,,Machaerium robsonianum
+Macropsychanthus grandistipula,com DNA,,FALSE,Macropsychanthus grandistipula,Macropsychanthus grandistipulus,BOLD,terminação,1,Macropsychanthus grandistipulus,
+Macroptilium gracile,com DNA,,FALSE,Macroptilium longepedunculatum,Macroptilium longipedunculatum,BOLD,1 letra,5,,Macroptilium longepedunculatum
+Marsilea ancylopoda,com DNA,,FALSE,Marsilea ancylopoda,Marsilea ancyclopoda,BOLD,1 letra,1,,Marsilea ancylopoda
+Maxillaria parkeri,com DNA,,FALSE,Maxillaria parkeri,Maxillaria parkerii,NCBI,1 letra,4,,Maxillaria parkeri
+Maxillaria parkeri,com DNA,,FALSE,Maxillaria parkeri,Maxillaria parkerii,BOLD,1 letra,2,,Maxillaria parkeri
+Maxillaria scorpioidea,com DNA,,FALSE,Maxillaria scorpioidea,Maxillaria scorpoidea,BOLD,1 letra,1,,Maxillaria scorpioidea
+Melidiscus giganteus,com DNA,,FALSE,Melidiscus giganteus,Melidiscus gigantea,NCBI,terminação,2,Cleome gigantea,
+Mickelia nicotianifolia,com DNA,,FALSE,Anapausia nicotianifolium,Anapausia nicotianifolia,BOLD,terminação,1,,Mickelia nicotianifolia
+Mimosa acutistipula,com DNA,,FALSE,Mimosa acutistipula,Mimosa acustistipula,BOLD,1 letra,1,,Mimosa acutistipula
+Mimosa myriadenia,com DNA,,FALSE,Mimosa myriadenia,Mimosa myriadena,BOLD,1 letra,2,,Mimosa myriadenia
+Modiolastrum lateritium,com DNA,,FALSE,Modiolastrum lateritium,Modiolastrum lateritum,BOLD,1 letra,2,,Modiolastrum lateritium
+Monteverdia erythroxylon,com DNA,,FALSE,Monteverdia erythroxylon,Monteverdia erythroxyla,BOLD,terminação,1,,Maytenus erythroxylon
+Mucuna pruriens,com DNA,,FALSE,Mucuna pruriens,Mucuna prueriens,BOLD,1 letra,3,,Mucuna pruriens
+Muhlenbergia beyrichiana,com DNA,,FALSE,Muhlenbergia beyrichiana,Muhlenbergia beyrichianum,BOLD,terminação,1,,Muhlenbergia beyrichiana
+Muhlenbergia bryophila,com DNA,,FALSE,Muhlenbergia bryophila,Muhlenbergia bryophilus,BOLD,terminação,1,Muhlenbergia bryophilus,
+Myrceugenia myrtoides,com DNA,,FALSE,Myrceugenia myrtoides,Myrceugenia myrcoides,NCBI,1 letra,11,,Myrceugenia myrtoides
+Myrcia coumete,com DNA,,FALSE,Myrcia coumete,Myrcia coumeta,BOLD,terminação,4,,Myrcia coumete
+Neoglaziovia burle-marxii,com DNA,,FALSE,Neoglaziovia burle-marxii,Neoglaziovia burlemarxii,BOLD,hífen,1,,Neoglaziovia burle-marxii
+Neomarica sabinei,com DNA,,FALSE,Neomarica sabinei,Neomarica sabini,NCBI,1 letra,7,Trimezia sabini,
+Neomarica sabinei,com DNA,,FALSE,Trimezia sabinii,Trimezia sabini,NCBI,1 letra,7,Trimezia sabini,
+Neomarica sabinei,com DNA,,FALSE,Neomarica sabinei,Neomarica sabini,BOLD,1 letra,1,Trimezia sabini,
+Neptunia oleracea,com DNA,,FALSE,Neptunia oleracea,Neptunia oleraceae,BOLD,1 letra,2,,Neptunia oleracea
+Nidularium picinguabensis,com DNA,,FALSE,Nidularium picinguabensis,Nidularium picinguabense,BOLD,terminação,1,,Nidularium picinguabensis
+Nissolia blanchetiana,com DNA,,FALSE,Chaetocalyx blanchetianus,Chaetocalyx blanchetiana,BOLD,terminação,3,,Nissolia blanchetiana
+Nissolia longiflora,com DNA,,FALSE,Chaetocalyx longiflorus,Chaetocalyx longiflora,BOLD,terminação,5,,Nissolia longiflora
+Nohawilliamsia pirarensis,com DNA,,FALSE,Gomesa pirarensis,Gomesa pirarense,BOLD,terminação,1,,Nohawilliamsia pirarensis
+Oenothera affinis,com DNA,,FALSE,Oenothera berteroana,Oenothera berteriana,NCBI,1 letra,1,,Oenothera affinis
+Oplismenus burmannii,com DNA,,FALSE,Oplismenus burmannii,Oplismenus burmanni,BOLD,1 letra,3,Oplismenus burmanni,
+Opuntia rioplatense,com DNA,,FALSE,Opuntia rioplatense,Opuntia rioplatensis,NCBI,terminação,4,Opuntia rioplatensis,
+Ornithocephalus ciliatus,com DNA,,FALSE,Ornithocephalus kruegeri,Ornithocephalus kruegerii,BOLD,1 letra,2,,Ornithocephalus ciliatus
+Ouratea scottii,com DNA,,FALSE,Ouratea scottii,Ouratea scotti,BOLD,1 letra,1,,Ouratea scottii
+Oxalis rhombeo-ovata,com DNA,,FALSE,Oxalis rhombeo-ovata,Oxalis rhombeoovata,BOLD,hífen,1,,Oxalis rhombeo-ovata
+Palicourea berteroana,com DNA,,FALSE,Psychotria berteroana,Psychotria berteriana,BOLD,1 letra,11,,Palicourea berteroana
+Parkinsonia aculeata,com DNA,,FALSE,Parkinsonia aculeata,Parkinsonia aculata,BOLD,1 letra,1,,Parkinsonia aculeata
+Parodia leninghausii,com DNA,,FALSE,Parodia leninghausii,Parodia lenninghausii,NCBI,1 letra,3,Parodia lenninghausii,
+Paullinia carpopoda,com DNA,,FALSE,Paullinia carpopoda,Paullinia carpopodea,NCBI,1 letra,4,Paullinia carpopodea,
+Peltaea trinervis,com DNA,,FALSE,Peltaea trinervis,Peltaea trinervia,BOLD,1 letra,1,,Peltaea trinervis
+Peperomia angustata,com DNA,,FALSE,Peperomia longespicata,Peperomia longispicata,BOLD,1 letra,2,,Peperomia angustata
+Peperomia hernandiifolia,com DNA,,FALSE,Peperomia hernandiifolia,Peperomia hernandifolia,BOLD,1 letra,1,,Peperomia hernandiifolia
+Peperomia macrostachyos,com DNA,,FALSE,Peperomia macrostachyos,Peperomia macrostachya,BOLD,terminação,2,,Peperomia macrostachyos
+Podocoma hieraciifolia,com DNA,,FALSE,Podocoma hieraciifolia,Podocoma hieracifolia,BOLD,1 letra,1,,Podocoma hieraciifolia
+Prockia crucis,com DNA,,FALSE,Prockia crucis,Prockia crusis,BOLD,1 letra,3,,Prockia crucis
+Pseudognaphalium luteoalbum,com DNA,,FALSE,Gnaphalium luteoalbum,Gnaphalium luteo-album,BOLD,hífen,3,,Pseudognaphalium luteoalbum
+Pterolepis parnassiifolia,com DNA,,FALSE,Pterolepis parnassiifolia,Pterolepis parnassifolia,BOLD,1 letra,1,,Pterolepis parnassiifolia
+Remijia macrocnemia,com DNA,,FALSE,Remijia macrocnemia,Remijia macronemia,BOLD,1 letra,3,,Remijia macrocnemia
+Ronabea latifolia,com DNA,,FALSE,Psychotria axillaris,Psychotria axilaris,BOLD,1 letra,5,,Ronabea latifolia
+Rudgea loretensis,com DNA,,FALSE,Rudgea loretensis,Rudgea lorentensis,BOLD,1 letra,1,,Rudgea loretensis
+Ruellia angustior,com DNA,,FALSE,Ruellia salviifolia,Ruellia salviifolius,NCBI,terminação,1,Ruellia salviifolius,
+Ruellia incomta,com DNA,,FALSE,Ruellia incomta,Ruellia incompta,BOLD,1 letra,2,,Ruellia incomta
+Ruellia simplex,com DNA,,FALSE,Ruellia tweedieana,Ruellia tweediana,NCBI,1 letra,8,,Ruellia simplex
+Schnella siqueiraei,com DNA,,FALSE,Schnella siqueiraei,Schnella siqueirae,NCBI,1 letra,2,Schnella siqueirae,
+Schnella siqueiraei,com DNA,,FALSE,Bauhinia siqueiraei,Bauhinia siqueirae,NCBI,1 letra,2,Schnella siqueirae,
+Seguieria langsdorffii,com DNA,,FALSE,Seguieria langsdorffii,Seguieria langsdorfii,BOLD,1 letra,1,,Seguieria langsdorffii
+Senega appendiculata,com DNA,,FALSE,Polygala appendiculata,Polygala apendiculata,BOLD,1 letra,1,,Senega appendiculata
+Serjania ichthyoctona,com DNA,,FALSE,Serjania ichthyoctona,Serjania ichthyctona,NCBI,1 letra,2,Serjania ichthyctona,
+Serjania ichthyoctona,com DNA,,FALSE,Serjania ichthyoctona,Serjania ichthyctona,BOLD,1 letra,1,Serjania ichthyctona,
+Serpocaulon menisciifolium,com DNA,,FALSE,Serpocaulon menisciifolium,Serpocaulon meniscifolium,BOLD,1 letra,1,,Serpocaulon menisciifolium
+Sida hassleri,com DNA,,FALSE,Sida hassleri,Sida hasslerii,BOLD,1 letra,1,,Sida hassleri
+Sida linifolia,com DNA,,FALSE,Sida linifolia,Sida liniifolia,BOLD,1 letra,3,,Sida linifolia
+Siphoneugena guilfoyleiana,com DNA,,FALSE,Siphoneugena guilfoyleiana,Siphoneugena guilfoyleana,BOLD,1 letra,2,,Siphoneugena guilfoyleiana
+Solanum sisymbriifolium,com DNA,,FALSE,Solanum sisymbriifolium,Solanum sisymbrifolium,BOLD,1 letra,1,,Solanum sisymbriifolium
+Spigelia hamellioides,com DNA,,FALSE,Spigelia hamellioides,Spigelia hamelioides,BOLD,1 letra,1,,Spigelia hamellioides
+Tabernaemontana undulata,com DNA,,FALSE,Anartia meyeri,Anartia meyerii,BOLD,1 letra,1,,Tabernaemontana undulata
+Terpsichore aspleniifolia,com DNA,,FALSE,Terpsichore aspleniifolia,Terpsichore asplenifolia,BOLD,1 letra,1,Grammitis asplenifolia,
+Thinouia paraguayensis,com DNA,,FALSE,Thinouia paraguayensis,Thinouia paraguaiensis,NCBI,1 letra,3,Thinouia paraguaiensis,
+Trema micranthum,com DNA,,FALSE,Trema micranthum,Trema micrantha,BOLD,terminação,41,,Trema micranthum
+Tylopsacas cuneata,com DNA,,FALSE,Tylopsacas cuneata,Tylopsacas cuneatum,BOLD,terminação,1,,Tylopsacas cuneata
+Vellozia caput-ardeae,com DNA,,FALSE,Vellozia caput-ardeae,Vellozia caputardeae,BOLD,hífen,1,,Vellozia caput-ardeae
+Vellozia graomogolensis,com DNA,,FALSE,Vellozia graomogolensis,Vellozia graomogulensis,NCBI,1 letra,2,,
+Waltheria cinerascens,com DNA,,FALSE,Waltheria cinerascens,Waltheria cinerescens,NCBI,1 letra,3,Waltheria cinerescens,
+Weinmannia paulliniifolia,com DNA,,FALSE,Weinmannia paulliniifolia,Weinmannia paullinifolia,BOLD,1 letra,3,,Weinmannia paulliniifolia
+Witheringia solanacea,com DNA,,FALSE,Witheringia solanacea,Witheringia solanaceae,BOLD,1 letra,1,,Witheringia solanacea
+Xyris brachysepala,com DNA,,FALSE,Xyris brachysepala,Xyris brachysepalas,BOLD,1 letra,1,,Xyris brachysepala
+Xyris fallax,com DNA,,FALSE,Xyris fallax,Xyris falax,BOLD,1 letra,1,,Xyris fallax
+Zygia latifolia,com DNA,,FALSE,Mimosa latifolia,Mimosa lactifolia,BOLD,1 letra,1,,Zygia latifolia
+Zygia longifolia,com DNA,,FALSE,Zygia longifolia,Zygia longifolium,BOLD,terminação,3,,Zygia longifolia
+Zygia macbridii,com DNA,,FALSE,Zygia macbridii,Zygia macbridei,NCBI,1 letra,4,Zygia macbridei,
+Zygia macbridii,com DNA,,FALSE,Zygia macbridii,Zygia macbridei,BOLD,1 letra,1,Zygia macbridei,

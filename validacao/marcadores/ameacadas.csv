@@ -674,7 +674,7 @@ angiospermas,Begoniaceae,Begonia rubropilosa,CR,TRUE,sem DNA,0,0,0,0,0,TRUE,esp�
 angiospermas,Begoniaceae,Begonia ruschii,CR,TRUE,sem DNA,0,0,0,0,0,TRUE,espécie,FALSE,FALSE,FALSE,FALSE
 angiospermas,Begoniaceae,Begonia salesopolensis,CR,TRUE,com DNA,,0,0,0,0,TRUE,espécie,TRUE,FALSE,FALSE,FALSE
 angiospermas,Begoniaceae,Begonia sanguinea,VU,TRUE,com DNA,,3,3,1,2,TRUE,espécie,TRUE,FALSE,TRUE,TRUE
-angiospermas,Begoniaceae,Begonia santoslimae,EN,TRUE,com DNA,,0,0,0,0,TRUE,espécie,TRUE,FALSE,FALSE,FALSE
+angiospermas,Begoniaceae,Begonia santoslimae,EN,TRUE,com DNA,,3,3,1,3,TRUE,espécie,TRUE,FALSE,TRUE,TRUE
 angiospermas,Begoniaceae,Begonia scharffii,CR,TRUE,com DNA,,0,0,0,0,TRUE,espécie,TRUE,FALSE,FALSE,FALSE
 angiospermas,Begoniaceae,Begonia semidigitata,EN,TRUE,com DNA,,0,0,0,0,TRUE,espécie,TRUE,FALSE,FALSE,FALSE
 angiospermas,Begoniaceae,Begonia stenolepis,EN,TRUE,sem DNA,0,0,0,0,0,TRUE,espécie,FALSE,FALSE,FALSE,FALSE
@@ -1537,7 +1537,7 @@ angiospermas,Fabaceae,Dipteryx micrantha,EN,FALSE,com DNA,,1,12,1,1,TRUE,espéci
 angiospermas,Fabaceae,Dipteryx odorata,VU,FALSE,com DNA,,3,7,7,8,TRUE,espécie,TRUE,FALSE,TRUE,TRUE
 angiospermas,Fabaceae,Elizabetha speciosa,VU,TRUE,com DNA,,1,1,1,0,TRUE,espécie,TRUE,FALSE,TRUE,TRUE
 angiospermas,Fabaceae,Gleditsia amorphoides,VU,FALSE,com DNA,,0,0,3,1,TRUE,espécie,TRUE,FALSE,TRUE,FALSE
-angiospermas,Fabaceae,Grazielodendron rio-docensis,EN,TRUE,com DNA,2,4,5,0,3,TRUE,espécie,TRUE,FALSE,TRUE,TRUE
+angiospermas,Fabaceae,Grazielodendron rio-docensis,EN,TRUE,com DNA,,4,5,0,3,TRUE,espécie,TRUE,FALSE,TRUE,TRUE
 angiospermas,Fabaceae,Harleyodendron unifoliolatum,EN,TRUE,com DNA,,2,4,1,7,TRUE,espécie,TRUE,FALSE,TRUE,TRUE
 angiospermas,Fabaceae,Harpalyce lanata,EN,TRUE,com DNA,,0,3,5,4,TRUE,espécie,TRUE,FALSE,TRUE,TRUE
 angiospermas,Fabaceae,Harpalyce parvifolia,EN,TRUE,com DNA,,0,2,2,1,TRUE,espécie,TRUE,FALSE,TRUE,TRUE
@@ -2643,7 +2643,7 @@ angiospermas,Olacaceae,Dulacia egleri,EN,TRUE,sem DNA,0,0,0,0,0,TRUE,espécie,FA
 angiospermas,Olacaceae,Dulacia gardneriana,EN,TRUE,sem DNA,0,0,0,0,0,TRUE,espécie,FALSE,FALSE,FALSE,FALSE
 angiospermas,Olacaceae,Dulacia singularis,EN,TRUE,sem DNA,0,0,0,0,0,TRUE,espécie,FALSE,FALSE,FALSE,FALSE
 angiospermas,Oleaceae,Chionanthus ferrugineus,EN,TRUE,sem DNA,0,0,0,0,0,TRUE,espécie,FALSE,FALSE,FALSE,FALSE
-angiospermas,Oleaceae,Chionanthus fluminensis,EN,TRUE,com DNA,,1,1,0,1,TRUE,espécie,TRUE,FALSE,TRUE,FALSE
+angiospermas,Oleaceae,Chionanthus fluminensis,EN,TRUE,com DNA,,1,1,1,1,TRUE,espécie,TRUE,FALSE,TRUE,TRUE
 angiospermas,Oleaceae,Chionanthus micranthus,EN,TRUE,sem DNA,0,0,0,0,0,TRUE,espécie,FALSE,FALSE,FALSE,FALSE
 angiospermas,Oleaceae,Chionanthus parviflorus,EN,TRUE,sem DNA,0,0,0,0,0,TRUE,espécie,FALSE,FALSE,FALSE,FALSE
 angiospermas,Oleaceae,Chionanthus subsessilis,EN,TRUE,sem DNA,0,0,0,0,0,TRUE,espécie,FALSE,FALSE,FALSE,FALSE
@@ -3239,7 +3239,7 @@ angiospermas,Rutaceae,Hortia superba,VU,TRUE,com DNA,,0,0,0,1,TRUE,espécie,TRUE
 angiospermas,Rutaceae,Metrodorea maracasana,VU,TRUE,com DNA,,2,1,1,0,TRUE,espécie,TRUE,FALSE,TRUE,TRUE
 angiospermas,Rutaceae,Neoraputia calliantha,EN,TRUE,sem DNA,0,0,0,0,0,TRUE,espécie,FALSE,FALSE,FALSE,FALSE
 angiospermas,Rutaceae,Pilocarpus alatus,EN,TRUE,sem DNA,0,0,0,0,0,TRUE,espécie,FALSE,FALSE,FALSE,FALSE
-angiospermas,Rutaceae,Pilocarpus carajaensis,EN,TRUE,com DNA,0,1,1,0,0,TRUE,espécie,TRUE,FALSE,TRUE,TRUE
+angiospermas,Rutaceae,Pilocarpus carajaensis,EN,TRUE,com DNA,0,3,2,2,0,TRUE,espécie,TRUE,FALSE,TRUE,TRUE
 angiospermas,Rutaceae,Pilocarpus grandiflorus,VU,TRUE,sem DNA,0,0,0,0,0,TRUE,espécie,FALSE,FALSE,FALSE,FALSE
 angiospermas,Rutaceae,Pilocarpus jaborandi,VU,TRUE,com DNA,,0,0,2,0,TRUE,espécie,TRUE,FALSE,TRUE,TRUE
 angiospermas,Rutaceae,Pilocarpus microphyllus,VU,FALSE,com DNA,,3,0,2,0,TRUE,espécie,TRUE,FALSE,TRUE,TRUE
@@ -3426,7 +3426,7 @@ angiospermas,Velloziaceae,Barbacenia contasana,EN,TRUE,com DNA,,0,0,1,1,TRUE,esp
 angiospermas,Velloziaceae,Barbacenia cylindrica,CR,TRUE,sem DNA,0,0,0,0,0,TRUE,espécie,FALSE,FALSE,FALSE,FALSE
 angiospermas,Velloziaceae,Barbacenia delicatula,EN,TRUE,com DNA,,0,0,1,1,TRUE,espécie,TRUE,FALSE,TRUE,FALSE
 angiospermas,Velloziaceae,Barbacenia exscapa,CR,TRUE,com DNA,,0,0,1,1,TRUE,espécie,TRUE,FALSE,TRUE,FALSE
-angiospermas,Velloziaceae,Barbacenia fannieae,VU,TRUE,com DNA,2,1,0,1,2,TRUE,espécie,TRUE,FALSE,TRUE,TRUE
+angiospermas,Velloziaceae,Barbacenia fannieae,VU,TRUE,com DNA,,1,0,1,2,TRUE,espécie,TRUE,FALSE,TRUE,TRUE
 angiospermas,Velloziaceae,Barbacenia fulva,EN,TRUE,com DNA,,0,0,1,1,TRUE,espécie,TRUE,FALSE,TRUE,FALSE
 angiospermas,Velloziaceae,Barbacenia glabra,EN,TRUE,com DNA,,0,0,1,1,TRUE,espécie,TRUE,FALSE,TRUE,FALSE
 angiospermas,Velloziaceae,Barbacenia glutinosa,CR,TRUE,com DNA,,0,0,1,1,TRUE,espécie,TRUE,FALSE,TRUE,FALSE

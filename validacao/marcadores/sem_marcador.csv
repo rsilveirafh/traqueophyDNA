@@ -1,0 +1,1591 @@
+grupo,familia,especie,categoria_ameaca,n_bold,n_genbank,n_sra,total_genbank,lidos,anotado,titulo_marcador,like,trnlf,its_g,its_com_its2,tipos,bold_locos,motivo
+angiospermas,Acanthaceae,Clistax speciosus,,0,4,,4,4,0,0,0,0,0,0,outro plastidial; outro nuclear,,só outros locos
+angiospermas,Acanthaceae,Dicliptera ciliaris,,0,2,,2,2,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Acanthaceae,Encephalosphaera lasiandra,,0,2,,2,2,0,0,0,1,0,0,outro plastidial,,só o espaçador trnL-trnF
+angiospermas,Acanthaceae,Justicia appendiculata,,0,6,,6,6,0,0,0,0,0,0,outro plastidial; outro nuclear,,só outros locos
+angiospermas,Acanthaceae,Justicia calycina,,0,4,,4,4,0,0,0,0,0,0,outro plastidial; outro nuclear,,só outros locos
+angiospermas,Acanthaceae,Justicia chrysotrichoma,,0,4,,4,4,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Acanthaceae,Justicia concavibracteata,,0,6,,6,6,0,0,0,0,0,0,outro plastidial; outro nuclear,,só outros locos
+angiospermas,Acanthaceae,Justicia cydoniifolia,,0,2,,2,2,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Acanthaceae,Justicia dasyclados,,0,5,,5,5,0,0,0,0,0,0,outro plastidial; outro nuclear,,só outros locos
+angiospermas,Acanthaceae,Justicia floribunda,,0,3,,3,3,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Acanthaceae,Justicia lanstyakii,,0,11,,11,11,0,0,0,0,0,0,outro plastidial; outro nuclear,,só outros locos
+angiospermas,Acanthaceae,Justicia obovata,,0,4,,4,4,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Acanthaceae,Justicia oldemanii,,0,4,,4,4,0,0,0,0,0,0,outro plastidial; outro nuclear,,só outros locos
+angiospermas,Acanthaceae,Justicia phyllocalyx,,0,3,,3,3,0,0,0,0,0,0,outro plastidial; outro nuclear,,só outros locos
+angiospermas,Acanthaceae,Justicia polygonoides,,0,4,,4,4,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Acanthaceae,Justicia scansilis,,0,2,,2,2,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Acanthaceae,Justicia tenuistachys,,0,4,,4,4,0,0,0,0,0,0,outro plastidial; outro nuclear,,só outros locos
+angiospermas,Acanthaceae,Mendoncia aspera,,0,7,,7,7,0,0,0,0,0,0,outro nuclear; outro plastidial,,só outros locos
+angiospermas,Acanthaceae,Mendoncia velloziana,,0,3,,3,3,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Acanthaceae,Poikilacanthus glandulosus,,0,6,,6,6,0,0,0,0,0,0,outro plastidial; outro nuclear,,só outros locos
+angiospermas,Acanthaceae,Ruellia curviflora,,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Achariaceae,Carpotroche brasiliensis,,0,30,,30,30,0,0,0,0,0,0,microssatélite,,só outros locos
+angiospermas,Alismataceae,Echinodorus major,,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Alismataceae,Echinodorus palifolius,,0,2,,2,2,0,0,0,0,0,0,outro nuclear; outro plastidial,,só outros locos
+angiospermas,Alismataceae,Echinodorus pubescens,,0,3,,3,3,0,0,0,0,0,0,outro nuclear; outro plastidial,,só outros locos
+angiospermas,Alismataceae,Sagittaria rhombifolia,,0,2,,2,2,0,0,0,0,0,0,outro nuclear,,só outros locos
+angiospermas,Alstroemeriaceae,Alstroemeria amabilis,EN,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Alstroemeriaceae,Alstroemeria apertiflora,,0,2,,2,2,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Alstroemeriaceae,Alstroemeria caiaponica,,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Alstroemeriaceae,Alstroemeria calliantha,,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Alstroemeriaceae,Alstroemeria inodora,,0,21,,21,21,0,0,0,0,0,0,outro nuclear; ITS1 ou 5.8S; outro plastidial,,só outros locos
+angiospermas,Alstroemeriaceae,Alstroemeria longistyla,,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Alstroemeriaceae,Alstroemeria penduliflora,EN,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Amaranthaceae,Chamissoa acuminata,,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Anacardiaceae,Cyrtocarpa velutinifolia,,0,1,,1,1,0,0,0,1,0,0,outro plastidial,,só o espaçador trnL-trnF
+angiospermas,Annonaceae,Anaxagorea macrantha,,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Annonaceae,Anaxagorea prinoides,,0,2,,2,2,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Annonaceae,Annona ambotay,,0,4,,4,4,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Annonaceae,Annona foetida,,0,3,,3,3,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Annonaceae,Duguetia eximia,,0,3,,3,3,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Annonaceae,Duguetia inconspicua,,0,4,,4,4,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Annonaceae,Xylopia crinita,,0,2,,2,2,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Apiaceae,Eryngium eurycephalum,,0,1,,1,1,0,0,0,0,0,0,ITS1 ou 5.8S,,só outros locos
+angiospermas,Apiaceae,Klotzschia glaziovii,,0,2,,2,2,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Apiaceae,Klotzschia rhizophylla,EN,0,4,,4,4,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Apocynaceae,Asclepias candida,,0,3,,3,3,0,0,0,0,0,0,outro plastidial; outro nuclear,,só outros locos
+angiospermas,Apocynaceae,Himatanthus articulatus,,0,4,,4,4,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Apocynaceae,Ibatia ganglinosa,,0,3,,3,3,0,0,0,0,0,0,outro nuclear; ETS,,só outros locos
+angiospermas,Apocynaceae,Ibatia maritima,,0,2,,2,2,0,0,0,1,0,0,outro plastidial,,só o espaçador trnL-trnF
+angiospermas,Apocynaceae,Mandevilla krukovii,,0,3,,3,3,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Apocynaceae,Mandevilla lancifolia,,0,3,,3,3,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Apocynaceae,Matelea palustris,,0,1,,1,1,0,0,0,1,0,0,outro plastidial,,só o espaçador trnL-trnF
+angiospermas,Apocynaceae,Oxypetalum cordifolium,CR (infra),0,8,,8,8,0,0,0,1,0,0,outro nuclear; outro plastidial,,só o espaçador trnL-trnF
+angiospermas,Apocynaceae,Rauvolfia macrantha,,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Apodanthaceae,Apodanthes caseariae,EN,0,477,,477,477,0,0,0,0,0,0,mRNA ou transcrito; mitocondrial; rDNA 18S/26S,,só outros locos
+angiospermas,Apodanthaceae,Pilostyles blanchetii,,0,13,,13,13,0,0,0,0,0,0,mitocondrial; rDNA 18S/26S,,só outros locos
+angiospermas,Aquifoliaceae,Ilex subcordata,,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Aquifoliaceae,Ilex trichothyrsa,,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Araceae,Anthurium bellum,,0,4,,4,4,0,0,0,0,0,0,outro plastidial; outro nuclear,,só outros locos
+angiospermas,Araceae,Anthurium brevipedunculatum,,0,4,,4,4,0,0,0,0,0,0,outro plastidial; outro nuclear,,só outros locos
+angiospermas,Araceae,Anthurium bromelicola,,0,4,,4,4,0,0,0,0,0,0,outro plastidial; outro nuclear,,só outros locos
+angiospermas,Araceae,Anthurium coriaceum,,0,4,,4,4,0,0,0,0,0,0,outro plastidial; outro nuclear,,só outros locos
+angiospermas,Araceae,Anthurium croatii,,0,4,,4,4,0,0,0,0,0,0,outro plastidial; outro nuclear,,só outros locos
+angiospermas,Araceae,Anthurium harrisii,,0,4,,4,4,0,0,0,0,0,0,outro plastidial; outro nuclear,,só outros locos
+angiospermas,Araceae,Anthurium longipes,,0,4,,4,4,0,0,0,0,0,0,outro plastidial; outro nuclear,,só outros locos
+angiospermas,Araceae,Anthurium lucidum,CR,0,4,,4,4,0,0,0,0,0,0,outro plastidial; outro nuclear,,só outros locos
+angiospermas,Araceae,Anthurium obtusum,,0,8,,8,8,0,0,0,0,0,0,outro plastidial; outro nuclear,,só outros locos
+angiospermas,Araceae,Anthurium parasiticum,,0,4,,4,4,0,0,0,0,0,0,outro plastidial; outro nuclear,,só outros locos
+angiospermas,Araceae,Anthurium parvum,,0,4,,4,4,0,0,0,0,0,0,outro plastidial; outro nuclear,,só outros locos
+angiospermas,Araceae,Anthurium radicans,VU,0,5,,5,5,0,0,0,1,0,0,outro plastidial; outro nuclear,,só o espaçador trnL-trnF
+angiospermas,Araceae,Anthurium sinuatum,,0,4,,4,4,0,0,0,0,0,0,outro plastidial; outro nuclear,,só outros locos
+angiospermas,Araceae,Anthurium thrinax,,0,4,,4,4,0,0,0,0,0,0,outro plastidial; outro nuclear,,só outros locos
+angiospermas,Araceae,Caladium picturatum,,0,1,,1,1,0,0,0,1,0,0,outro plastidial,,só o espaçador trnL-trnF
+angiospermas,Araceae,Philodendron duckei,,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Araceae,Philodendron placidum,,0,1,,1,1,0,0,0,0,0,0,ETS,,só outros locos
+angiospermas,Araceae,Philodendron roseopetiolatum,,0,1,,1,1,0,0,0,1,0,0,outro plastidial,,só o espaçador trnL-trnF
+angiospermas,Araceae,Xanthosoma undipes,,1,0,,0,0,0,0,0,0,0,0,,COI-5P,"só BOLD, outros locos"
+angiospermas,Araliaceae,Didymopanax malmei,,0,5,,5,5,0,0,0,0,0,0,outro plastidial; ETS,,só outros locos
+angiospermas,Arecaceae,Astrocaryum acaule,,0,4,,4,4,0,0,0,0,0,0,outro nuclear,,só outros locos
+angiospermas,Arecaceae,Astrocaryum campestre,,0,3,,3,3,0,0,0,0,0,0,outro nuclear,,só outros locos
+angiospermas,Arecaceae,Astrocaryum farinosum,,0,4,,4,4,0,0,0,0,0,0,outro nuclear,,só outros locos
+angiospermas,Arecaceae,Astrocaryum sociale,,0,5,,5,5,0,0,0,0,0,0,outro nuclear,,só outros locos
+angiospermas,Arecaceae,Attalea barreirensis,VU,0,11,,11,11,0,0,0,0,0,0,outro nuclear,,só outros locos
+angiospermas,Arecaceae,Attalea burretiana,,0,16,,16,16,0,0,0,0,0,0,outro nuclear; outro plastidial,,só outros locos
+angiospermas,Arecaceae,Attalea compta,,0,17,,17,17,0,0,0,0,0,0,outro nuclear; outro plastidial,,só outros locos
+angiospermas,Arecaceae,Attalea eichleri,,0,12,,12,12,0,0,0,0,0,0,outro nuclear; outro plastidial,,só outros locos
+angiospermas,Arecaceae,Attalea exigua,,0,10,,10,10,0,0,0,0,0,0,outro nuclear,,só outros locos
+angiospermas,Arecaceae,Attalea funifera,,0,28,,28,28,0,0,0,0,0,0,outro nuclear; outro plastidial,,só outros locos
+angiospermas,Arecaceae,Attalea humilis,,0,23,,23,23,0,0,0,0,0,0,outro nuclear,,só outros locos
+angiospermas,Arecaceae,Attalea insignis,,0,29,,29,29,0,0,0,0,0,0,outro nuclear,,só outros locos
+angiospermas,Arecaceae,Attalea luetzelburgii,,0,2,,2,2,0,0,0,0,0,0,outro nuclear,,só outros locos
+angiospermas,Arecaceae,Attalea pindobassu,EN,0,11,,11,11,0,0,0,0,0,0,outro nuclear; outro plastidial,,só outros locos
+angiospermas,Arecaceae,Attalea racemosa,,0,13,,13,13,0,0,0,0,0,0,outro nuclear,,só outros locos
+angiospermas,Arecaceae,Attalea seabrensis,VU,0,11,,11,11,0,0,0,0,0,0,outro nuclear,,só outros locos
+angiospermas,Arecaceae,Attalea spectabilis,,0,6,,6,6,0,0,0,0,0,0,outro nuclear,,só outros locos
+angiospermas,Arecaceae,Attalea tessmannii,,0,11,,11,11,0,0,0,0,0,0,outro nuclear; outro plastidial,,só outros locos
+angiospermas,Arecaceae,Bactris balanophora,,0,2,,2,2,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Arecaceae,Bactris brongniartii,,0,13,,13,13,0,0,0,0,0,0,outro nuclear; outro plastidial,,só outros locos
+angiospermas,Arecaceae,Bactris concinna,,0,8,,8,8,0,0,0,0,0,0,outro nuclear; outro plastidial,,só outros locos
+angiospermas,Arecaceae,Bactris elegans,,0,2,,2,2,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Arecaceae,Bactris gastoniana,,0,2,,2,2,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Arecaceae,Bactris rhaphidacantha,,0,2,,2,2,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Arecaceae,Butia buenopolensis,,0,10,,10,10,0,0,0,0,0,0,outro nuclear,,só outros locos
+angiospermas,Arecaceae,Butia lallemantii,,0,7,,7,7,0,0,0,0,0,0,outro nuclear,,só outros locos
+angiospermas,Arecaceae,Butia odorata,,0,14,,14,14,0,0,0,0,0,0,outro nuclear,,só outros locos
+angiospermas,Arecaceae,Butia paraguayensis,,0,10,,10,10,0,0,0,0,0,0,outro nuclear; outro plastidial,,só outros locos
+angiospermas,Arecaceae,Chamaedorea pauciflora,,0,2,,2,2,0,0,0,0,0,0,outro nuclear,,só outros locos
+angiospermas,Arecaceae,Dictyocaryum ptarianum,,0,10,,10,10,0,0,0,0,0,0,outro nuclear; outro plastidial,,só outros locos
+angiospermas,Arecaceae,Euterpe longevaginata,,0,3,,3,3,0,0,0,0,0,0,outro nuclear; outro plastidial,,só outros locos
+angiospermas,Arecaceae,Geonoma acaulis,,0,4,,4,4,0,0,0,0,0,0,outro nuclear,,só outros locos
+angiospermas,Arecaceae,Geonoma baculifera,,0,3,,3,3,0,0,0,0,0,0,outro nuclear,,só outros locos
+angiospermas,Arecaceae,Geonoma brevispatha,,0,3,,3,3,0,0,0,0,0,0,outro nuclear,,só outros locos
+angiospermas,Arecaceae,Geonoma camana,,0,3,,3,3,0,0,0,0,0,0,outro nuclear,,só outros locos
+angiospermas,Arecaceae,Geonoma kuhlmannii,,0,3,,3,3,0,0,0,0,0,0,outro nuclear,,só outros locos
+angiospermas,Arecaceae,Geonoma laxiflora,,0,2,,2,2,0,0,0,0,0,0,outro nuclear,,só outros locos
+angiospermas,Arecaceae,Geonoma leptospadix,,0,5,,5,5,0,0,0,0,0,0,outro nuclear,,só outros locos
+angiospermas,Arecaceae,Geonoma macrostachys,,0,15,,15,15,0,0,0,0,0,0,outro nuclear; outro plastidial,,só outros locos
+angiospermas,Arecaceae,Geonoma maxima,,0,8,,8,8,0,0,0,0,0,0,outro nuclear,,só outros locos
+angiospermas,Arecaceae,Geonoma occidentalis,,0,3,,3,3,0,0,0,0,0,0,outro nuclear,,só outros locos
+angiospermas,Arecaceae,Geonoma oldemanii,,0,3,,3,3,0,0,0,0,0,0,outro nuclear,,só outros locos
+angiospermas,Arecaceae,Geonoma pauciflora,,0,4,,4,4,0,0,0,0,0,0,outro nuclear,,só outros locos
+angiospermas,Arecaceae,Geonoma poeppigiana,,0,3,,3,3,0,0,0,0,0,0,outro nuclear,,só outros locos
+angiospermas,Arecaceae,Geonoma pohliana,,0,14,,14,14,0,0,0,0,0,0,outro nuclear,,só outros locos
+angiospermas,Arecaceae,Geonoma rubescens,,0,3,,3,3,0,0,0,0,0,0,outro nuclear,,só outros locos
+angiospermas,Arecaceae,Geonoma umbraculiformis,,0,3,,3,3,0,0,0,0,0,0,outro nuclear,,só outros locos
+angiospermas,Arecaceae,Iriartella setigera,,0,14,,14,14,0,0,0,0,0,0,outro nuclear; outro plastidial,,só outros locos
+angiospermas,Arecaceae,Oenocarpus balickii,,0,6,,6,6,0,0,0,0,0,0,outro nuclear; outro plastidial,,só outros locos
+angiospermas,Arecaceae,Oenocarpus distichus,,0,7,,7,7,0,0,0,0,0,0,outro nuclear; outro plastidial,,só outros locos
+angiospermas,Arecaceae,Pholidostachys synanthera,,0,5,,5,5,0,0,0,0,0,0,outro nuclear,,só outros locos
+angiospermas,Arecaceae,Prestoea schultzeana,,0,7,,7,7,0,0,0,0,0,0,outro nuclear; mRNA ou transcrito; outro plastidial,,só outros locos
+angiospermas,Arecaceae,Socratea salazarii,,0,21,,21,21,0,0,0,0,0,0,outro nuclear; outro plastidial,,só outros locos
+angiospermas,Arecaceae,Syagrus botryophora,VU,0,7,,7,7,0,0,0,0,0,0,outro nuclear,,só outros locos
+angiospermas,Arecaceae,Syagrus campylospatha,,0,7,,7,7,0,0,0,0,0,0,outro nuclear,,só outros locos
+angiospermas,Arecaceae,Syagrus cearensis,,0,7,,7,7,0,0,0,0,0,0,outro nuclear,,só outros locos
+angiospermas,Arecaceae,Syagrus flexuosa,,0,7,,7,7,0,0,0,0,0,0,outro nuclear,,só outros locos
+angiospermas,Arecaceae,Syagrus ruschiana,VU,0,6,,6,6,0,0,0,0,0,0,outro nuclear,,só outros locos
+angiospermas,Arecaceae,Syagrus vermicularis,EN,0,7,,7,7,0,0,0,0,0,0,outro nuclear,,só outros locos
+angiospermas,Asteraceae,Achyrocline vargasiana,,0,1,,1,1,0,0,0,0,0,0,ETS,,só outros locos
+angiospermas,Asteraceae,Acmella decumbens,,0,3,,3,3,0,0,0,1,0,0,outro plastidial,,só o espaçador trnL-trnF
+angiospermas,Asteraceae,Aspilia foliosa,,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Asteraceae,Baccharis trimera,,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Asteraceae,Cavalcantia glomerata,EN,0,1,,1,1,0,0,0,0,0,0,ETS,,só outros locos
+angiospermas,Asteraceae,Chaptalia exscapa,,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Asteraceae,Chromolaena congesta,,0,5,,5,5,0,0,0,0,0,0,outro plastidial; ETS; mRNA ou transcrito,,só outros locos
+angiospermas,Asteraceae,Chromolaena diversifolia,,0,5,,5,5,0,0,0,0,0,0,outro plastidial; ETS,,só outros locos
+angiospermas,Asteraceae,Chromolaena gentianoides,,0,5,,5,5,0,0,0,0,0,0,outro plastidial; ETS,,só outros locos
+angiospermas,Asteraceae,Chromolaena latisquamulosa,,0,5,,5,5,0,0,0,0,0,0,outro plastidial; ETS,,só outros locos
+angiospermas,Asteraceae,Chromolaena pseudinsignis,,0,2,,2,2,0,0,0,0,0,0,ETS; outro plastidial,,só outros locos
+angiospermas,Asteraceae,Chromolaena rhinanthacea,EN,0,5,,5,5,0,0,0,0,0,0,outro plastidial; ETS,,só outros locos
+angiospermas,Asteraceae,Chrysolaena desertorum,,0,1,,1,1,0,0,0,0,1,0,ITS1 ou 5.8S,,"ITS genérico, sem o ITS2 na sequência"
+angiospermas,Asteraceae,Dendrophorbium bradei,,0,1,,1,1,0,0,0,0,0,0,ITS1 ou 5.8S,,só outros locos
+angiospermas,Asteraceae,Diacranthera ulei,,0,2,,2,2,0,0,0,0,0,0,ETS; ITS1 ou 5.8S,,só outros locos
+angiospermas,Asteraceae,Dimerostemma aspilioides,,0,2,,2,2,0,0,0,0,0,0,ETS; ITS1 ou 5.8S,,só outros locos
+angiospermas,Asteraceae,Disynaphia ligulifolia,,0,2,,2,2,0,0,0,0,0,0,ETS; ITS1 ou 5.8S,,só outros locos
+angiospermas,Asteraceae,Disynaphia littoralis,,0,1,,1,1,0,0,0,0,0,0,ETS,,só outros locos
+angiospermas,Asteraceae,Disynaphia spathulata,,0,5,,5,5,0,0,0,0,0,0,outro plastidial; ETS,,só outros locos
+angiospermas,Asteraceae,Eremanthus argenteus,EN,0,3,,3,3,0,0,0,0,0,0,outro plastidial; ETS,,só outros locos
+angiospermas,Asteraceae,Lomatozona huntii,,0,3,,3,3,0,0,0,0,0,0,outro plastidial; ITS1 ou 5.8S,,só outros locos
+angiospermas,Asteraceae,Mikania goyazensis,,0,5,,5,5,0,0,0,0,0,0,outro plastidial; ETS,,só outros locos
+angiospermas,Asteraceae,Mikania microcephala,,0,5,,5,5,0,0,0,0,0,0,outro plastidial; ETS,,só outros locos
+angiospermas,Asteraceae,Noticastrum gnaphalioides,,0,2,,2,2,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Asteraceae,Pluchea laxiflora,,0,1,,1,1,0,0,0,0,0,0,ETS,,só outros locos
+angiospermas,Asteraceae,Sphaereupatorium scandens,,0,1,,1,1,0,0,0,0,0,0,ETS,,só outros locos
+angiospermas,Asteraceae,Spilanthes nervosa,,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Asteraceae,Stenocephalum apiculatum,,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Balanophoraceae,Lophophytum bolivianum,,0,295,,295,295,0,0,0,4,0,0,genoma; rDNA 18S/26S; outro plastidial,,só o espaçador trnL-trnF
+angiospermas,Begoniaceae,Begonia albomaculata,,0,8,,8,8,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Begoniaceae,Begonia arborescens,,0,3,,3,3,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Begoniaceae,Begonia bahiensis,EN,0,6,,6,6,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Begoniaceae,Begonia barkleyana,,0,3,,3,3,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Begoniaceae,Begonia bradei,,0,3,,3,3,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Begoniaceae,Begonia callosa,,0,3,,3,3,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Begoniaceae,Begonia capanemae,,0,3,,3,3,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Begoniaceae,Begonia catharinensis,,0,3,,3,3,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Begoniaceae,Begonia coccinea,EN,0,3,,3,3,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Begoniaceae,Begonia corallina,,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Begoniaceae,Begonia cornitepala,,0,3,,3,3,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Begoniaceae,Begonia crispula,CR,0,2,,2,2,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Begoniaceae,Begonia curtii,VU,0,3,,3,3,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Begoniaceae,Begonia dentatiloba,EN,0,3,,3,3,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Begoniaceae,Begonia descoleana,,0,3,,3,3,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Begoniaceae,Begonia dietrichiana,,0,6,,6,6,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Begoniaceae,Begonia digitata,,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Begoniaceae,Begonia exigua,,0,6,,6,6,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Begoniaceae,Begonia fluminensis,,0,3,,3,3,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Begoniaceae,Begonia friburgensis,EN,0,3,,3,3,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Begoniaceae,Begonia fruticosa,,0,4,,4,4,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Begoniaceae,Begonia fulvosetulosa,,0,2,,2,2,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Begoniaceae,Begonia gardneri,,0,3,,3,3,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Begoniaceae,Begonia gehrtii,,0,9,,9,9,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Begoniaceae,Begonia goldingiana,,0,3,,3,3,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Begoniaceae,Begonia grisea,,0,3,,3,3,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Begoniaceae,Begonia hirtella,,0,6,,6,6,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Begoniaceae,Begonia hispida,,0,3,,3,3,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Begoniaceae,Begonia hoehneana,,0,3,,3,3,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Begoniaceae,Begonia hookeriana,,0,4,,4,4,0,0,0,0,0,0,outro plastidial; mitocondrial,,só outros locos
+angiospermas,Begoniaceae,Begonia huegelii,,0,3,,3,3,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Begoniaceae,Begonia itaguassuensis,EN,0,9,,9,9,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Begoniaceae,Begonia itatiaiensis,,0,3,,3,3,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Begoniaceae,Begonia jaguarensis,,0,3,,3,3,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Begoniaceae,Begonia jocelinoi,CR,0,3,,3,3,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Begoniaceae,Begonia juliana,,0,3,,3,3,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Begoniaceae,Begonia kuhlmannii,EN,0,6,,6,6,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Begoniaceae,Begonia moysesii,,0,3,,3,3,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Begoniaceae,Begonia neglecta,,0,3,,3,3,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Begoniaceae,Begonia neocomensium,,0,3,,3,3,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Begoniaceae,Begonia obdeltata,,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Begoniaceae,Begonia obscura,,0,3,,3,3,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Begoniaceae,Begonia olsoniae,VU,0,6,,6,6,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Begoniaceae,Begonia pachypoda,,0,2,,2,2,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Begoniaceae,Begonia paleata,,0,3,,3,3,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Begoniaceae,Begonia paranaensis,EN,0,3,,3,3,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Begoniaceae,Begonia pilgeriana,,0,3,,3,3,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Begoniaceae,Begonia platanifolia,,0,6,,6,6,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Begoniaceae,Begonia pluvialis,EN,0,3,,3,3,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Begoniaceae,Begonia polyandra,,0,3,,3,3,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Begoniaceae,Begonia princeps,,0,3,,3,3,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Begoniaceae,Begonia pseudolubbersii,,0,3,,3,3,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Begoniaceae,Begonia pulchella,,0,3,,3,3,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Begoniaceae,Begonia russelliana,,0,6,,6,6,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Begoniaceae,Begonia salesopolensis,CR,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Begoniaceae,Begonia scharffii,CR,0,6,,6,6,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Begoniaceae,Begonia semidigitata,EN,0,3,,3,3,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Begoniaceae,Begonia stenophylla,,0,3,,3,3,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Begoniaceae,Begonia subacida,,0,3,,3,3,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Begoniaceae,Begonia subvillosa,,0,6,,6,6,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Begoniaceae,Begonia sylvatica,EN,0,3,,3,3,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Begoniaceae,Begonia sylvestris,EN,0,3,,3,3,0,0,0,0,0,0,mRNA ou transcrito; outro plastidial,,só outros locos
+angiospermas,Begoniaceae,Begonia tomentosa,VU,0,3,,3,3,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Begoniaceae,Begonia umbraculifera,,0,2,,2,2,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Bignoniaceae,Adenocalymma alboaurantiacum,,0,3,,3,3,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Bignoniaceae,Adenocalymma apetiolatum,,0,3,,3,3,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Bignoniaceae,Adenocalymma apparicianum,,0,2,,2,2,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Bignoniaceae,Adenocalymma bracteolatum,,0,5,,5,5,0,0,0,0,0,0,outro plastidial; outro nuclear,,só outros locos
+angiospermas,Bignoniaceae,Adenocalymma bracteosum,,0,7,,7,7,0,0,0,0,0,0,outro plastidial; outro nuclear,,só outros locos
+angiospermas,Bignoniaceae,Adenocalymma cidii,,0,3,,3,3,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Bignoniaceae,Adenocalymma contractum,,0,3,,3,3,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Bignoniaceae,Adenocalymma hirtum,,0,3,,3,3,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Bignoniaceae,Adenocalymma impressum,,0,2,,2,2,0,0,0,0,0,0,outro nuclear; outro plastidial,,só outros locos
+angiospermas,Bignoniaceae,Adenocalymma lineare,,0,3,,3,3,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Bignoniaceae,Adenocalymma longilineum,,0,3,,3,3,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Bignoniaceae,Adenocalymma magnificum,,0,8,,8,8,0,0,0,0,0,0,outro plastidial; outro nuclear,,só outros locos
+angiospermas,Bignoniaceae,Adenocalymma mirabile,,0,4,,4,4,0,0,0,0,0,0,outro nuclear; outro plastidial,,só outros locos
+angiospermas,Bignoniaceae,Adenocalymma racemosum,,0,2,,2,2,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Bignoniaceae,Adenocalymma sessile,,0,3,,3,3,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Bignoniaceae,Adenocalymma tanaeciicarpum,,0,2,,2,2,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Bignoniaceae,Adenocalymma velutinum,,0,5,,5,5,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Bignoniaceae,Anemopaegma brevipes,,0,6,,6,6,0,0,0,0,0,0,outro nuclear; outro plastidial,,só outros locos
+angiospermas,Bignoniaceae,Anemopaegma chrysoleucum,,0,4,,4,4,0,0,0,0,0,0,outro nuclear; outro plastidial,,só outros locos
+angiospermas,Bignoniaceae,Anemopaegma citrinum,,0,2,,2,2,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Bignoniaceae,Anemopaegma floridum,,0,3,,3,3,0,0,0,0,0,0,outro plastidial; outro nuclear,,só outros locos
+angiospermas,Bignoniaceae,Anemopaegma goyazense,,0,3,,3,3,0,0,0,0,0,0,outro plastidial; outro nuclear,,só outros locos
+angiospermas,Bignoniaceae,Anemopaegma gracile,,0,3,,3,3,0,0,0,0,0,0,outro plastidial; outro nuclear,,só outros locos
+angiospermas,Bignoniaceae,Anemopaegma hilarianum,,0,5,,5,5,0,0,0,0,0,0,outro nuclear; outro plastidial,,só outros locos
+angiospermas,Bignoniaceae,Anemopaegma insculptum,,0,5,,5,5,0,0,0,0,0,0,outro nuclear; outro plastidial,,só outros locos
+angiospermas,Bignoniaceae,Anemopaegma ionanthum,,0,6,,6,6,0,0,0,0,0,0,outro nuclear; outro plastidial,,só outros locos
+angiospermas,Bignoniaceae,Anemopaegma karstenii,,0,3,,3,3,0,0,0,0,0,0,outro plastidial; outro nuclear,,só outros locos
+angiospermas,Bignoniaceae,Anemopaegma laeve,,0,4,,4,4,0,0,0,0,0,0,outro nuclear; outro plastidial,,só outros locos
+angiospermas,Bignoniaceae,Anemopaegma longidens,,0,6,,6,6,0,0,0,0,0,0,outro nuclear; outro plastidial,,só outros locos
+angiospermas,Bignoniaceae,Anemopaegma longipetiolatum,,0,4,,4,4,0,0,0,0,0,0,outro nuclear; outro plastidial,,só outros locos
+angiospermas,Bignoniaceae,Anemopaegma mirabile,CR,0,6,,6,6,0,0,0,0,0,0,outro nuclear; outro plastidial,,só outros locos
+angiospermas,Bignoniaceae,Anemopaegma nebulosum,,0,5,,5,5,0,0,0,0,0,0,outro nuclear; outro plastidial,,só outros locos
+angiospermas,Bignoniaceae,Anemopaegma pabstii,,0,6,,6,6,0,0,0,0,0,0,outro nuclear; outro plastidial,,só outros locos
+angiospermas,Bignoniaceae,Anemopaegma paraense,,0,6,,6,6,0,0,0,0,0,0,outro nuclear; outro plastidial,,só outros locos
+angiospermas,Bignoniaceae,Anemopaegma patelliforme,,0,2,,2,2,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Bignoniaceae,Anemopaegma robustum,,0,4,,4,4,0,0,0,0,0,0,outro nuclear; outro plastidial,,só outros locos
+angiospermas,Bignoniaceae,Anemopaegma scabriusculum,,0,6,,6,6,0,0,0,0,0,0,outro nuclear; outro plastidial,,só outros locos
+angiospermas,Bignoniaceae,Anemopaegma setilobum,,0,6,,6,6,0,0,0,0,0,0,outro nuclear; outro plastidial,,só outros locos
+angiospermas,Bignoniaceae,Anemopaegma velutinum,,0,5,,5,5,0,0,0,0,0,0,outro nuclear; outro plastidial,,só outros locos
+angiospermas,Bignoniaceae,Bignonia bracteomana,,0,7,,7,7,0,0,0,0,0,0,outro nuclear; outro plastidial,,só outros locos
+angiospermas,Bignoniaceae,Bignonia callistegioides,,0,7,,7,7,0,0,0,1,0,0,mRNA ou transcrito; outro plastidial; outro nuclear,,só o espaçador trnL-trnF
+angiospermas,Bignoniaceae,Bignonia campanulata,,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Bignoniaceae,Bignonia hyacinthina,,0,3,,3,3,0,0,0,0,0,0,outro plastidial; outro nuclear,,só outros locos
+angiospermas,Bignoniaceae,Bignonia microcalyx,,0,4,,4,4,0,0,0,0,0,0,outro nuclear; outro plastidial,,só outros locos
+angiospermas,Bignoniaceae,Bignonia prieurii,,0,3,,3,3,0,0,0,0,0,0,outro nuclear; outro plastidial,,só outros locos
+angiospermas,Bignoniaceae,Bignonia ramentacea,,0,10,,10,10,0,0,0,0,0,0,outro nuclear; outro plastidial,,só outros locos
+angiospermas,Bignoniaceae,Bignonia sciuripabulum,,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Bignoniaceae,Bignonia uleana,,0,7,,7,7,0,0,0,0,0,0,outro plastidial; outro nuclear,,só outros locos
+angiospermas,Bignoniaceae,Cuspidaria argentea,,0,4,,4,4,0,0,0,0,0,0,outro plastidial; outro nuclear,,só outros locos
+angiospermas,Bignoniaceae,Cuspidaria cinerea,,0,10,,10,10,0,0,0,0,0,0,outro plastidial; outro nuclear,,só outros locos
+angiospermas,Bignoniaceae,Cuspidaria cratensis,,0,8,,8,8,0,0,0,0,0,0,outro plastidial; outro nuclear,,só outros locos
+angiospermas,Bignoniaceae,Cuspidaria inaequalis,,0,16,,16,16,0,0,0,0,0,0,outro plastidial; outro nuclear,,só outros locos
+angiospermas,Bignoniaceae,Cuspidaria lasiantha,,0,6,,6,6,0,0,0,0,0,0,outro plastidial; outro nuclear,,só outros locos
+angiospermas,Bignoniaceae,Cuspidaria monophylla,,0,5,,5,5,0,0,0,0,0,0,outro plastidial; outro nuclear,,só outros locos
+angiospermas,Bignoniaceae,Cuspidaria multiflora,,0,6,,6,6,0,0,0,0,0,0,outro nuclear; outro plastidial,,só outros locos
+angiospermas,Bignoniaceae,Cuspidaria octoptera,,0,2,,2,2,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Bignoniaceae,Cuspidaria pulchella,,0,3,,3,3,0,0,0,0,0,0,outro plastidial; outro nuclear,,só outros locos
+angiospermas,Bignoniaceae,Cuspidaria pulchra,,0,10,,10,10,0,0,0,0,0,0,outro plastidial; outro nuclear,,só outros locos
+angiospermas,Bignoniaceae,Cuspidaria subincana,,0,8,,8,8,0,0,0,0,0,0,outro plastidial; outro nuclear,,só outros locos
+angiospermas,Bignoniaceae,Dolichandra chodatii,,0,5,,5,5,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Bignoniaceae,Dolichandra hispida,,0,5,,5,5,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Bignoniaceae,Dolichandra steyermarkii,,0,2,,2,2,0,0,0,0,0,0,outro nuclear; outro plastidial,,só outros locos
+angiospermas,Bignoniaceae,Dolichandra unguiculata,,0,6,,6,6,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Bignoniaceae,Fridericia arthrerion,,0,2,,2,2,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Bignoniaceae,Fridericia bahiensis,,0,2,,2,2,0,0,0,0,0,0,outro nuclear; outro plastidial,,só outros locos
+angiospermas,Bignoniaceae,Fridericia bracteata,,0,5,,5,5,0,0,0,0,0,0,outro plastidial; outro nuclear,,só outros locos
+angiospermas,Bignoniaceae,Fridericia caudigera,,0,2,,2,2,0,0,0,0,0,0,outro nuclear; outro plastidial,,só outros locos
+angiospermas,Bignoniaceae,Fridericia conjugata,,0,4,,4,4,0,0,0,0,0,0,outro nuclear; outro plastidial,,só outros locos
+angiospermas,Bignoniaceae,Fridericia craterophora,,0,4,,4,4,0,0,0,0,0,0,outro plastidial; outro nuclear,,só outros locos
+angiospermas,Bignoniaceae,Fridericia cuneifolia,,0,4,,4,4,0,0,0,0,0,0,outro nuclear; outro plastidial,,só outros locos
+angiospermas,Bignoniaceae,Fridericia egensis,,0,2,,2,2,0,0,0,0,0,0,outro nuclear; outro plastidial,,só outros locos
+angiospermas,Bignoniaceae,Fridericia elegans,EN,0,2,,2,2,0,0,0,0,0,0,outro nuclear; outro plastidial,,só outros locos
+angiospermas,Bignoniaceae,Fridericia erubescens,,0,4,,4,4,0,0,0,0,0,0,outro nuclear; outro plastidial,,só outros locos
+angiospermas,Bignoniaceae,Fridericia fanshawei,,0,3,,3,3,0,0,0,0,0,0,outro plastidial; outro nuclear,,só outros locos
+angiospermas,Bignoniaceae,Fridericia formosa,,0,2,,2,2,0,0,0,0,0,0,outro nuclear; outro plastidial,,só outros locos
+angiospermas,Bignoniaceae,Fridericia japurensis,,0,7,,7,7,0,0,0,0,0,0,outro nuclear; outro plastidial,,só outros locos
+angiospermas,Bignoniaceae,Fridericia leucopogon,,0,4,,4,4,0,0,0,0,0,0,outro nuclear; outro plastidial,,só outros locos
+angiospermas,Bignoniaceae,Fridericia mutabilis,,0,5,,5,5,0,0,0,0,0,0,outro plastidial; outro nuclear,,só outros locos
+angiospermas,Bignoniaceae,Fridericia nicotianiflora,,0,2,,2,2,0,0,0,0,0,0,outro nuclear; outro plastidial,,só outros locos
+angiospermas,Bignoniaceae,Fridericia nigrescens,,0,5,,5,5,0,0,0,0,0,0,outro nuclear; outro plastidial,,só outros locos
+angiospermas,Bignoniaceae,Fridericia poeppigii,,0,2,,2,2,0,0,0,0,0,0,outro nuclear; outro plastidial,,só outros locos
+angiospermas,Bignoniaceae,Fridericia prancei,,0,3,,3,3,0,0,0,0,0,0,outro nuclear; outro plastidial,,só outros locos
+angiospermas,Bignoniaceae,Fridericia rego,,0,3,,3,3,0,0,0,0,0,0,outro nuclear; outro plastidial,,só outros locos
+angiospermas,Bignoniaceae,Fridericia samydoides,,0,4,,4,4,0,0,0,0,0,0,outro nuclear; outro plastidial,,só outros locos
+angiospermas,Bignoniaceae,Fridericia simplex,,0,2,,2,2,0,0,0,0,0,0,outro nuclear; outro plastidial,,só outros locos
+angiospermas,Bignoniaceae,Fridericia speciosa,,0,4,,4,4,0,0,0,0,0,0,outro nuclear; outro plastidial,,só outros locos
+angiospermas,Bignoniaceae,Fridericia spicata,,0,5,,5,5,0,0,0,0,0,0,outro nuclear; outro plastidial,,só outros locos
+angiospermas,Bignoniaceae,Fridericia subincana,,0,3,,3,3,0,0,0,0,0,0,outro nuclear; outro plastidial,,só outros locos
+angiospermas,Bignoniaceae,Fridericia subverticillata,,0,2,,2,2,0,0,0,0,0,0,outro nuclear; outro plastidial,,só outros locos
+angiospermas,Bignoniaceae,Fridericia trailii,,0,3,,3,3,0,0,0,0,0,0,outro nuclear; outro plastidial,,só outros locos
+angiospermas,Bignoniaceae,Fridericia triplinervia,,0,2,,2,2,0,0,0,0,0,0,outro nuclear; outro plastidial,,só outros locos
+angiospermas,Bignoniaceae,Fridericia truncata,,0,2,,2,2,0,0,0,0,0,0,outro nuclear; outro plastidial,,só outros locos
+angiospermas,Bignoniaceae,Fridericia tuberculata,,0,2,,2,2,0,0,0,0,0,0,outro nuclear; outro plastidial,,só outros locos
+angiospermas,Bignoniaceae,Fridericia tynanthoides,,0,2,,2,2,0,0,0,0,0,0,outro nuclear; outro plastidial,,só outros locos
+angiospermas,Bignoniaceae,Jacaranda glabra,,0,2,,2,2,0,0,0,0,0,0,ETS; outro nuclear,,só outros locos
+angiospermas,Bignoniaceae,Jacaranda simplicifolia,,0,6,,6,6,0,0,0,1,0,0,outro plastidial; ETS; outro nuclear,,só o espaçador trnL-trnF
+angiospermas,Bignoniaceae,Lundia damazioi,VU,0,3,,3,3,0,0,0,0,0,0,outro nuclear; outro plastidial,,só outros locos
+angiospermas,Bignoniaceae,Lundia densiflora,,0,5,,5,5,0,0,0,0,0,0,outro nuclear; outro plastidial,,só outros locos
+angiospermas,Bignoniaceae,Lundia erionema,,0,5,,5,5,0,0,0,0,0,0,outro nuclear; outro plastidial,,só outros locos
+angiospermas,Bignoniaceae,Lundia gardneri,,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Bignoniaceae,Lundia helicocalyx,,0,3,,3,3,0,0,0,0,0,0,outro nuclear; outro plastidial,,só outros locos
+angiospermas,Bignoniaceae,Lundia longa,,0,6,,6,6,0,0,0,0,0,0,outro nuclear; outro plastidial,,só outros locos
+angiospermas,Bignoniaceae,Lundia nitidula,,0,12,,12,12,0,0,0,0,0,0,outro nuclear; outro plastidial,,só outros locos
+angiospermas,Bignoniaceae,Lundia obliqua,,0,2,,2,2,0,0,0,0,0,0,outro nuclear; outro plastidial,,só outros locos
+angiospermas,Bignoniaceae,Lundia puberula,,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Bignoniaceae,Mansoa difficilis,,0,5,,5,5,0,0,0,0,0,0,outro plastidial; outro nuclear,,só outros locos
+angiospermas,Bignoniaceae,Mansoa ivanii,,0,2,,2,2,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Bignoniaceae,Mansoa lanceolata,,0,4,,4,4,0,0,0,0,0,0,outro nuclear; outro plastidial,,só outros locos
+angiospermas,Bignoniaceae,Mansoa longicalyx,,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Bignoniaceae,Mansoa minensis,,0,2,,2,2,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Bignoniaceae,Mansoa onohualcoides,,0,3,,3,3,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Bignoniaceae,Mansoa paganuccii,,0,3,,3,3,0,0,0,0,0,0,outro plastidial; outro nuclear,,só outros locos
+angiospermas,Bignoniaceae,Mansoa parvifolia,,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Bignoniaceae,Mansoa ventricosa,,0,4,,4,4,0,0,0,0,0,0,outro nuclear; outro plastidial,,só outros locos
+angiospermas,Bignoniaceae,Martinella insignis,,0,5,,5,5,0,0,0,0,0,0,outro plastidial; outro nuclear,,só outros locos
+angiospermas,Bignoniaceae,Martinella iquitoensis,,0,16,,16,16,0,0,0,0,0,0,outro plastidial; outro nuclear,,só outros locos
+angiospermas,Bignoniaceae,Pachyptera aromatica,,0,14,,14,14,0,0,0,0,0,0,outro plastidial; outro nuclear,,só outros locos
+angiospermas,Bignoniaceae,Pleonotoma bracteata,VU,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Bignoniaceae,Pleonotoma stichadenia,,0,3,,3,3,0,0,0,0,0,0,outro nuclear; outro plastidial,,só outros locos
+angiospermas,Bignoniaceae,Pyrostegia millingtonioides,,0,2,,2,2,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Bignoniaceae,Tanaecium cyrtanthum,,0,3,,3,3,0,0,0,0,0,0,outro plastidial; outro nuclear,,só outros locos
+angiospermas,Bignoniaceae,Tanaecium decorticans,,0,9,,9,9,0,0,0,0,0,0,outro plastidial; outro nuclear,,só outros locos
+angiospermas,Bignoniaceae,Tanaecium duckei,,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Bignoniaceae,Tanaecium jaroba,,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Bignoniaceae,Tanaecium paradoxum,,0,5,,5,5,0,0,0,0,0,0,outro nuclear; outro plastidial,,só outros locos
+angiospermas,Bignoniaceae,Tanaecium parviflorum,,0,7,,7,7,0,0,0,0,0,0,outro plastidial; outro nuclear,,só outros locos
+angiospermas,Bignoniaceae,Tanaecium revillae,,0,8,,8,8,0,0,0,0,0,0,outro nuclear; outro plastidial,,só outros locos
+angiospermas,Bignoniaceae,Tanaecium truncatum,,0,4,,4,4,0,0,0,0,0,0,outro nuclear; outro plastidial,,só outros locos
+angiospermas,Bignoniaceae,Tynanthus cognatus,,0,13,,13,13,0,0,0,0,0,0,outro plastidial; outro nuclear,,só outros locos
+angiospermas,Bignoniaceae,Tynanthus densiflorus,,0,4,,4,4,0,0,0,0,0,0,outro plastidial; outro nuclear,,só outros locos
+angiospermas,Bignoniaceae,Tynanthus espiritosantensis,,0,4,,4,4,0,0,0,0,0,0,outro nuclear; outro plastidial,,só outros locos
+angiospermas,Bignoniaceae,Tynanthus fasciculatus,,0,6,,6,6,0,0,0,0,0,0,outro plastidial; outro nuclear,,só outros locos
+angiospermas,Bignoniaceae,Tynanthus labiatus,,0,9,,9,9,0,0,0,0,0,0,outro plastidial; outro nuclear,,só outros locos
+angiospermas,Bignoniaceae,Tynanthus micranthus,,0,4,,4,4,0,0,0,0,0,0,outro plastidial; outro nuclear,,só outros locos
+angiospermas,Bignoniaceae,Tynanthus polyanthus,,0,20,,20,20,0,0,0,0,0,0,outro plastidial; outro nuclear,,só outros locos
+angiospermas,Bignoniaceae,Tynanthus pubescens,,0,4,,4,4,0,0,0,0,0,0,outro nuclear; outro plastidial,,só outros locos
+angiospermas,Bignoniaceae,Tynanthus schumannianus,,0,9,,9,9,0,0,0,0,0,0,outro plastidial; outro nuclear,,só outros locos
+angiospermas,Bignoniaceae,Xylophragma harleyi,,0,2,,2,2,0,0,0,0,0,0,outro nuclear; outro plastidial,,só outros locos
+angiospermas,Bignoniaceae,Xylophragma platyphyllum,,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Bignoniaceae,Xylophragma tenue,,0,2,,2,2,0,0,0,0,0,0,outro nuclear; outro plastidial,,só outros locos
+angiospermas,Boraginaceae,Antiphytum berroi,,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Boraginaceae,Antiphytum cruciatum,,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Brassicaceae,Cardamine chenopodiifolia,,0,34,,34,34,0,0,0,0,0,0,genoma,,só outros locos
+angiospermas,Bromeliaceae,Aechmea aiuruocensis,,0,1,,1,1,0,0,0,0,0,0,outro nuclear,,só outros locos
+angiospermas,Bromeliaceae,Aechmea amicorum,EN,0,1,,1,1,0,0,0,0,0,0,outro nuclear,,só outros locos
+angiospermas,Bromeliaceae,Aechmea araneosa,,0,1,,1,1,0,0,0,0,0,0,outro nuclear,,só outros locos
+angiospermas,Bromeliaceae,Aechmea atrovittata,,0,1,,1,1,0,0,0,0,0,0,outro nuclear,,só outros locos
+angiospermas,Bromeliaceae,Aechmea bahiana,,0,1,,1,1,0,0,0,0,0,0,outro nuclear,,só outros locos
+angiospermas,Bromeliaceae,Aechmea candida,,0,1,,1,1,0,0,0,0,0,0,outro nuclear,,só outros locos
+angiospermas,Bromeliaceae,Aechmea catendensis,,0,1,,1,1,0,0,0,0,0,0,outro nuclear,,só outros locos
+angiospermas,Bromeliaceae,Aechmea comata,,0,47,,47,47,0,0,0,0,0,0,outro plastidial; outro nuclear; mRNA ou transcrito,,só outros locos
+angiospermas,Bromeliaceae,Aechmea corymbosa,,0,2,,2,2,0,0,0,0,0,0,ETS; outro nuclear,,só outros locos
+angiospermas,Bromeliaceae,Aechmea entringeri,,0,1,,1,1,0,0,0,0,0,0,outro nuclear,,só outros locos
+angiospermas,Bromeliaceae,Aechmea guaratingensis,,0,1,,1,1,0,0,0,0,0,0,outro nuclear,,só outros locos
+angiospermas,Bromeliaceae,Aechmea gurkeniana,,0,1,,1,1,0,0,0,0,0,0,outro nuclear,,só outros locos
+angiospermas,Bromeliaceae,Aechmea kleinii,EN,0,8,,8,8,0,0,0,0,0,0,outro plastidial; outro nuclear,,só outros locos
+angiospermas,Bromeliaceae,Aechmea leonard-kentiana,,0,1,,1,1,0,0,0,0,0,0,outro nuclear,,só outros locos
+angiospermas,Bromeliaceae,Aechmea lilacinantha,,0,1,,1,1,0,0,0,0,0,0,outro nuclear,,só outros locos
+angiospermas,Bromeliaceae,Aechmea marginalis,CR,0,1,,1,1,0,0,0,0,0,0,outro nuclear,,só outros locos
+angiospermas,Bromeliaceae,Aechmea purpureorosea,,0,2,,2,2,0,0,0,0,0,0,ETS; outro nuclear,,só outros locos
+angiospermas,Bromeliaceae,Aechmea rubroaristata,,0,1,,1,1,0,0,0,0,0,0,outro nuclear,,só outros locos
+angiospermas,Bromeliaceae,Aechmea rubrolilacina,,0,1,,1,1,0,0,0,0,0,0,outro nuclear,,só outros locos
+angiospermas,Bromeliaceae,Aechmea sucreana,,0,1,,1,1,0,0,0,0,0,0,outro nuclear,,só outros locos
+angiospermas,Bromeliaceae,Aechmea triticina,,0,1,,1,1,0,0,0,0,0,0,outro nuclear,,só outros locos
+angiospermas,Bromeliaceae,Aechmea weberi,,0,1,,1,1,0,0,0,0,0,0,outro nuclear,,só outros locos
+angiospermas,Bromeliaceae,Aechmea winkleri,CR,0,48,,48,48,0,0,0,0,0,0,outro plastidial; outro nuclear,,só outros locos
+angiospermas,Bromeliaceae,Alcantarea aurantiaca,,0,1,,1,1,0,0,0,0,0,0,outro nuclear,,só outros locos
+angiospermas,Bromeliaceae,Alcantarea benzingii,CR,0,1,,1,1,0,0,0,0,0,0,outro nuclear,,só outros locos
+angiospermas,Bromeliaceae,Alcantarea brasiliana,,0,15,,15,15,0,0,0,0,0,0,outro plastidial; outro nuclear,,só outros locos
+angiospermas,Bromeliaceae,Alcantarea burlemarxii,EN,0,5,,5,5,0,0,0,0,0,0,outro nuclear; outro plastidial,,só outros locos
+angiospermas,Bromeliaceae,Alcantarea compacta,,0,4,,4,4,1,0,1,0,0,0,outro nuclear; outro plastidial,,só matK-like ou rbcL-like
+angiospermas,Bromeliaceae,Alcantarea extensa,,0,4,,4,4,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Bromeliaceae,Alcantarea heloisae,EN,0,2,,2,2,0,0,0,0,0,0,outro nuclear; outro plastidial,,só outros locos
+angiospermas,Bromeliaceae,Alcantarea longibracteata,,0,3,,3,3,0,0,0,0,0,0,outro plastidial; outro nuclear,,só outros locos
+angiospermas,Bromeliaceae,Alcantarea martinellii,VU,0,12,,12,12,0,0,0,0,0,0,outro plastidial; outro nuclear,,só outros locos
+angiospermas,Bromeliaceae,Alcantarea nevaresii,VU,0,12,,12,12,0,0,0,0,0,0,outro plastidial; outro nuclear,,só outros locos
+angiospermas,Bromeliaceae,Alcantarea nigripetala,,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Bromeliaceae,Alcantarea occulta,,0,1,,1,1,0,0,0,0,0,0,outro nuclear,,só outros locos
+angiospermas,Bromeliaceae,Alcantarea pataxoana,,0,1,,1,1,0,0,0,0,0,0,outro nuclear,,só outros locos
+angiospermas,Bromeliaceae,Alcantarea patriae,,0,3,,3,3,0,0,0,0,0,0,outro plastidial; outro nuclear,,só outros locos
+angiospermas,Bromeliaceae,Alcantarea recurvifolia,,0,4,,4,4,1,0,1,0,0,0,outro nuclear; outro plastidial,,só matK-like ou rbcL-like
+angiospermas,Bromeliaceae,Alcantarea tortuosa,VU,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Bromeliaceae,Alcantarea trepida,,0,6,,6,6,0,0,0,0,0,0,outro nuclear; outro plastidial,,só outros locos
+angiospermas,Bromeliaceae,Alcantarea turgida,,0,6,,6,6,0,0,0,0,0,0,outro plastidial; outro nuclear,,só outros locos
+angiospermas,Bromeliaceae,Alcantarea vasconcelosiana,,0,4,,4,4,1,0,1,0,0,0,outro nuclear; outro plastidial,,só matK-like ou rbcL-like
+angiospermas,Bromeliaceae,Alcantarea vinicolor,EN,0,5,,5,5,0,0,0,0,0,0,outro plastidial; outro nuclear,,só outros locos
+angiospermas,Bromeliaceae,Araeococcus sessiliflorus,,0,1,,1,1,0,0,0,0,0,0,outro nuclear,,só outros locos
+angiospermas,Bromeliaceae,Billbergia iridifolia,,0,1,,1,1,0,0,0,0,0,0,outro nuclear,,só outros locos
+angiospermas,Bromeliaceae,Billbergia seidelii,,0,1,,1,1,0,0,0,0,0,0,outro nuclear,,só outros locos
+angiospermas,Bromeliaceae,Bromelia hieronymii,,0,1,,1,1,0,0,0,0,0,0,mRNA ou transcrito,,só outros locos
+angiospermas,Bromeliaceae,Canistropsis correia-araujoi,,0,1,,1,1,0,0,0,0,0,0,outro nuclear,,só outros locos
+angiospermas,Bromeliaceae,Canistrum guzmanioides,EN,0,1,,1,1,0,0,0,0,0,0,outro nuclear,,só outros locos
+angiospermas,Bromeliaceae,Canistrum improcerum,,0,1,,1,1,0,0,0,0,0,0,outro nuclear,,só outros locos
+angiospermas,Bromeliaceae,Canistrum lanigerum,,0,1,,1,1,0,0,0,0,0,0,outro nuclear,,só outros locos
+angiospermas,Bromeliaceae,Canistrum sandrae,,0,1,,1,1,0,0,0,0,0,0,outro nuclear,,só outros locos
+angiospermas,Bromeliaceae,Canistrum seidelianum,,0,1,,1,1,0,0,0,0,0,0,outro nuclear,,só outros locos
+angiospermas,Bromeliaceae,Connellia nutans,,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Bromeliaceae,Cryptanthus dianae,,0,6,,6,6,0,0,0,0,0,0,outro nuclear; outro plastidial; ETS,,só outros locos
+angiospermas,Bromeliaceae,Dyckia brachypoda,,0,2,,2,2,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Bromeliaceae,Dyckia bracteata,,0,5,,5,5,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Bromeliaceae,Dyckia caudata,EN,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Bromeliaceae,Dyckia consimilis,,0,33,,33,33,0,0,0,0,0,0,genoma; outro nuclear,,só outros locos
+angiospermas,Bromeliaceae,Dyckia ctenophylla,,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Bromeliaceae,Dyckia disjuncta,CR,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Bromeliaceae,Dyckia divaricata,,0,52,,52,52,0,0,0,0,0,0,outro plastidial; outro nuclear,,só outros locos
+angiospermas,Bromeliaceae,Dyckia eddie-estevesii,,0,3,,3,3,0,0,0,0,0,0,mRNA ou transcrito,,só outros locos
+angiospermas,Bromeliaceae,Dyckia excelsa,,0,148,,148,148,0,0,0,0,0,0,outro plastidial; outro nuclear,,só outros locos
+angiospermas,Bromeliaceae,Dyckia fragae,,0,2,,2,2,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Bromeliaceae,Dyckia gouveiana,,0,3,,3,3,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Bromeliaceae,Dyckia longiflora,CR,0,3,,3,3,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Bromeliaceae,Dyckia lymaniana,,0,2,,2,2,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Bromeliaceae,Dyckia pedicellata,CR,0,5,,5,5,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Bromeliaceae,Dyckia rondonopolitana,,0,4,,4,4,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Bromeliaceae,Dyckia splendida,,0,14,,14,14,0,0,0,0,0,0,outro plastidial; outro nuclear,,só outros locos
+angiospermas,Bromeliaceae,Dyckia vicentensis,,0,3,,3,3,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Bromeliaceae,Dyckia viridiflora,EN,0,4,,4,4,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Bromeliaceae,Forzzaea leopoldo-horstii,,0,6,,6,6,0,0,0,0,0,0,outro nuclear; outro plastidial; ETS,,só outros locos
+angiospermas,Bromeliaceae,Guzmania sanguinea,EN,0,2,,2,2,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Bromeliaceae,Hohenbergia augusta,,0,1,,1,1,0,0,0,0,0,0,outro nuclear,,só outros locos
+angiospermas,Bromeliaceae,Hohenbergia burle-marxii,,0,1,,1,1,0,0,0,0,0,0,outro nuclear,,só outros locos
+angiospermas,Bromeliaceae,Hohenbergia conquistensis,,0,1,,1,1,0,0,0,0,0,0,outro nuclear,,só outros locos
+angiospermas,Bromeliaceae,Hoplocryptanthus ferrarius,,0,5,,5,5,0,0,0,0,0,0,outro nuclear; outro plastidial; ETS,,só outros locos
+angiospermas,Bromeliaceae,Hoplocryptanthus lavrasensis,,0,6,,6,6,0,0,0,0,0,0,outro nuclear; outro plastidial; ETS,,só outros locos
+angiospermas,Bromeliaceae,Krenakanthus roseolilacinus,,0,9,,9,9,0,0,0,0,0,0,outro nuclear; outro plastidial,,só outros locos
+angiospermas,Bromeliaceae,Neoregelia ampullacea,,0,1,,1,1,0,0,0,0,0,0,mRNA ou transcrito,,só outros locos
+angiospermas,Bromeliaceae,Neoregelia lymaniana,,0,1,,1,1,0,0,0,0,0,0,outro nuclear,,só outros locos
+angiospermas,Bromeliaceae,Neoregelia pernambucana,EN,0,4,,4,4,0,0,0,0,0,0,outro plastidial; ETS; outro nuclear,,só outros locos
+angiospermas,Bromeliaceae,Neoregelia tristis,,0,1,,1,1,0,0,0,0,0,0,ETS,,só outros locos
+angiospermas,Bromeliaceae,Nidularium campo-alegrense,,0,1,,1,1,0,0,0,0,0,0,outro nuclear,,só outros locos
+angiospermas,Bromeliaceae,Nidularium marigoi,,0,1,,1,1,0,0,0,0,0,0,outro nuclear,,só outros locos
+angiospermas,Bromeliaceae,Orthophytum duartei,EN,0,7,,7,7,0,0,0,0,0,0,outro nuclear; outro plastidial; ETS,,só outros locos
+angiospermas,Bromeliaceae,Orthophytum roseolilacinum,,0,9,,9,9,0,0,0,0,0,0,outro nuclear; outro plastidial,,só outros locos
+angiospermas,Bromeliaceae,Orthophytum santaritense,,0,4,,4,4,0,0,0,0,0,0,outro nuclear; outro plastidial,,só outros locos
+angiospermas,Bromeliaceae,Pitcairnia geyskesii,,0,7,,7,7,0,0,0,0,0,0,microssatélite,,só outros locos
+angiospermas,Bromeliaceae,Pitcairnia staminea,EN,0,1,,1,1,0,0,0,0,0,0,outro nuclear,,só outros locos
+angiospermas,Bromeliaceae,Quesnelia clavata,,0,1,,1,1,0,0,0,0,0,0,outro nuclear,,só outros locos
+angiospermas,Bromeliaceae,Quesnelia marmorata,,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Bromeliaceae,Racinaea aerisincola,,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Bromeliaceae,Racinaea tetrantha,,0,1,,1,1,0,0,0,0,0,0,outro nuclear,,só outros locos
+angiospermas,Bromeliaceae,Rokautskyia exaltata,EN,0,6,,6,6,0,0,0,0,0,0,outro nuclear; outro plastidial; ETS,,só outros locos
+angiospermas,Bromeliaceae,Rokautskyia fernseeoides,CR,0,6,,6,6,0,0,0,0,0,0,outro nuclear; outro plastidial; ETS,,só outros locos
+angiospermas,Bromeliaceae,Rokautskyia latifolia,,0,5,,5,5,0,0,0,0,0,0,outro nuclear; outro plastidial; ETS,,só outros locos
+angiospermas,Bromeliaceae,Rokautskyia pseudoscaposa,EN,0,6,,6,6,0,0,0,0,0,0,outro nuclear; outro plastidial; ETS,,só outros locos
+angiospermas,Bromeliaceae,Rokautskyia sanctaluciae,,0,6,,6,6,0,0,0,0,0,0,outro nuclear; outro plastidial; ETS,,só outros locos
+angiospermas,Bromeliaceae,Ronnbergia carvalhoi,,0,2,,2,2,0,0,0,1,0,0,outro plastidial,,só o espaçador trnL-trnF
+angiospermas,Bromeliaceae,Stigmatodon amadoi,CR,0,3,,3,3,1,0,1,0,0,0,outro plastidial; outro nuclear,,só matK-like ou rbcL-like
+angiospermas,Bromeliaceae,Stigmatodon andaraiensis,,0,2,,2,2,1,0,1,0,0,0,outro plastidial,,só matK-like ou rbcL-like
+angiospermas,Bromeliaceae,Stigmatodon apparicianus,,0,2,,2,2,1,0,1,0,0,0,outro nuclear; outro plastidial,,só matK-like ou rbcL-like
+angiospermas,Bromeliaceae,Stigmatodon belloi,,0,6,,6,6,1,0,1,0,0,0,outro plastidial; outro nuclear,,só matK-like ou rbcL-like
+angiospermas,Bromeliaceae,Stigmatodon bifidus,,0,1,,1,1,0,0,0,0,0,0,outro nuclear,,só outros locos
+angiospermas,Bromeliaceae,Stigmatodon brassicoides,EN,0,6,,6,6,1,0,1,0,0,0,outro plastidial; outro nuclear,,só matK-like ou rbcL-like
+angiospermas,Bromeliaceae,Stigmatodon costae,CR,0,7,,7,7,1,0,1,0,0,0,outro plastidial; outro nuclear,,só matK-like ou rbcL-like
+angiospermas,Bromeliaceae,Stigmatodon euclidianus,,0,3,,3,3,1,0,1,0,0,0,outro plastidial; outro nuclear,,só matK-like ou rbcL-like
+angiospermas,Bromeliaceae,Stigmatodon freicanecanus,,0,4,,4,4,0,0,0,0,0,0,outro nuclear; outro plastidial,,só outros locos
+angiospermas,Bromeliaceae,Stigmatodon funebris,EN,0,2,,2,2,1,0,1,0,0,0,outro plastidial,,só matK-like ou rbcL-like
+angiospermas,Bromeliaceae,Stigmatodon goniorachis,EN,0,4,,4,4,1,0,1,0,0,0,outro plastidial; outro nuclear,,só matK-like ou rbcL-like
+angiospermas,Bromeliaceae,Stigmatodon lancifolius,,0,2,,2,2,0,0,0,0,0,0,outro nuclear,,só outros locos
+angiospermas,Bromeliaceae,Stigmatodon limae,,0,3,,3,3,1,0,1,0,0,0,outro plastidial; outro nuclear,,só matK-like ou rbcL-like
+angiospermas,Bromeliaceae,Stigmatodon multifoliatus,,0,3,,3,3,1,0,1,0,0,0,outro plastidial; outro nuclear,,só matK-like ou rbcL-like
+angiospermas,Bromeliaceae,Stigmatodon rosulatulus,,0,3,,3,3,1,0,1,0,0,0,outro plastidial; outro nuclear,,só matK-like ou rbcL-like
+angiospermas,Bromeliaceae,Stigmatodon sanctateresensis,,0,3,,3,3,1,0,1,0,0,0,outro plastidial; outro nuclear,,só matK-like ou rbcL-like
+angiospermas,Bromeliaceae,Stigmatodon zonatus,,0,4,,4,4,1,0,1,0,0,0,outro nuclear; outro plastidial,,só matK-like ou rbcL-like
+angiospermas,Bromeliaceae,Tillandsia araujei,EN,0,3,,3,3,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Bromeliaceae,Tillandsia dura,,0,2,,2,2,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Bromeliaceae,Tillandsia jonesii,CR,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Bromeliaceae,Tillandsia lorentziana,,0,1,,1,1,0,0,0,0,0,0,outro nuclear,,só outros locos
+angiospermas,Bromeliaceae,Tillandsia mallemontii,,0,3,,3,3,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Bromeliaceae,Tillandsia nuptialis,,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Bromeliaceae,Tillandsia sprengeliana,,0,2,,2,2,0,0,0,0,0,0,outro nuclear; outro plastidial,,só outros locos
+angiospermas,Bromeliaceae,Vriesea agostiniana,EN,0,4,,4,4,1,0,1,0,0,0,outro nuclear; outro plastidial,,só matK-like ou rbcL-like
+angiospermas,Bromeliaceae,Vriesea altodaserrae,,0,1,,1,1,0,0,0,0,0,0,outro nuclear,,só outros locos
+angiospermas,Bromeliaceae,Vriesea amethystina,CR,0,3,,3,3,1,0,1,0,0,0,outro plastidial; outro nuclear,,só matK-like ou rbcL-like
+angiospermas,Bromeliaceae,Vriesea arachnoidea,EN,0,3,,3,3,0,0,0,0,0,0,outro plastidial; outro nuclear,,só outros locos
+angiospermas,Bromeliaceae,Vriesea atra,,0,3,,3,3,1,0,1,0,0,0,outro plastidial; outro nuclear,,só matK-like ou rbcL-like
+angiospermas,Bromeliaceae,Vriesea atropurpurea,,0,5,,5,5,0,0,0,0,0,0,outro plastidial; outro nuclear,,só outros locos
+angiospermas,Bromeliaceae,Vriesea bahiana,,0,3,,3,3,0,0,0,0,0,0,outro nuclear; outro plastidial,,só outros locos
+angiospermas,Bromeliaceae,Vriesea brusquensis,,0,1,,1,1,0,0,0,0,0,0,outro nuclear,,só outros locos
+angiospermas,Bromeliaceae,Vriesea capixabae,,0,3,,3,3,1,0,1,0,0,0,outro plastidial; outro nuclear,,só matK-like ou rbcL-like
+angiospermas,Bromeliaceae,Vriesea carmeniae,,0,1,,1,1,0,0,0,0,0,0,outro nuclear,,só outros locos
+angiospermas,Bromeliaceae,Vriesea chapadensis,,0,1,,1,1,0,0,0,0,0,0,outro nuclear,,só outros locos
+angiospermas,Bromeliaceae,Vriesea cipoensis,,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Bromeliaceae,Vriesea clausseniana,,0,1,,1,1,0,0,0,0,0,0,outro nuclear,,só outros locos
+angiospermas,Bromeliaceae,Vriesea colnagoi,,0,1,,1,1,0,0,0,0,0,0,outro nuclear,,só outros locos
+angiospermas,Bromeliaceae,Vriesea corcovadensis,,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Bromeliaceae,Vriesea crassa,,0,6,,6,6,0,0,0,0,0,0,outro nuclear; outro plastidial,,só outros locos
+angiospermas,Bromeliaceae,Vriesea densiflora,EN,0,5,,5,5,0,0,0,0,0,0,outro plastidial; outro nuclear,,só outros locos
+angiospermas,Bromeliaceae,Vriesea diamantinensis,EN,0,2,,2,2,0,0,0,0,0,0,outro nuclear,,só outros locos
+angiospermas,Bromeliaceae,Vriesea eltoniana,EN,0,5,,5,5,1,0,1,0,0,0,outro plastidial; outro nuclear,,só matK-like ou rbcL-like
+angiospermas,Bromeliaceae,Vriesea flammea,,0,7,,7,7,1,0,1,0,0,0,outro plastidial; outro nuclear,,só matK-like ou rbcL-like
+angiospermas,Bromeliaceae,Vriesea flava,,0,8,,8,8,1,0,1,0,0,0,outro nuclear; outro plastidial,,só matK-like ou rbcL-like
+angiospermas,Bromeliaceae,Vriesea flexuosa,,0,5,,5,5,0,0,0,0,0,0,outro nuclear; outro plastidial,,só outros locos
+angiospermas,Bromeliaceae,Vriesea fontanae,,0,1,,1,1,0,0,0,0,0,0,outro nuclear,,só outros locos
+angiospermas,Bromeliaceae,Vriesea fosteriana,,0,4,,4,4,1,0,1,0,0,0,outro nuclear; outro plastidial,,só matK-like ou rbcL-like
+angiospermas,Bromeliaceae,Vriesea gamba,,0,2,,2,2,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Bromeliaceae,Vriesea garlippiana,EN,0,2,,2,2,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Bromeliaceae,Vriesea gracilior,VU,0,5,,5,5,1,0,1,0,0,0,outro plastidial,,só matK-like ou rbcL-like
+angiospermas,Bromeliaceae,Vriesea gradata,,0,8,,8,8,1,0,1,0,0,0,outro plastidial; outro nuclear,,só matK-like ou rbcL-like
+angiospermas,Bromeliaceae,Vriesea grandiflora,,0,3,,3,3,1,0,1,0,0,0,outro plastidial; outro nuclear,,só matK-like ou rbcL-like
+angiospermas,Bromeliaceae,Vriesea guttata,,0,6,,6,6,1,0,1,0,0,0,outro plastidial; outro nuclear,,só matK-like ou rbcL-like
+angiospermas,Bromeliaceae,Vriesea hieroglyphica,,0,3,,3,3,0,0,0,0,0,0,outro plastidial; outro nuclear,,só outros locos
+angiospermas,Bromeliaceae,Vriesea hoehneana,,0,3,,3,3,0,0,0,0,0,0,outro nuclear,,só outros locos
+angiospermas,Bromeliaceae,Vriesea hydrophora,,0,4,,4,4,1,0,1,0,0,0,outro nuclear; outro plastidial,,só matK-like ou rbcL-like
+angiospermas,Bromeliaceae,Vriesea inflata,,0,3,,3,3,1,0,1,0,0,0,outro plastidial; outro nuclear,,só matK-like ou rbcL-like
+angiospermas,Bromeliaceae,Vriesea interrogatoria,,0,5,,5,5,1,0,1,0,0,0,outro nuclear; outro plastidial,,só matK-like ou rbcL-like
+angiospermas,Bromeliaceae,Vriesea itatiaiae,,0,5,,5,5,0,0,0,0,0,0,outro plastidial; outro nuclear,,só outros locos
+angiospermas,Bromeliaceae,Vriesea jonesiana,,0,1,,1,1,0,0,0,0,0,0,outro nuclear,,só outros locos
+angiospermas,Bromeliaceae,Vriesea linharesiae,,0,1,,1,1,0,0,0,0,0,0,outro nuclear,,só outros locos
+angiospermas,Bromeliaceae,Vriesea longiscapa,,0,8,,8,8,0,0,0,0,0,0,outro plastidial; outro nuclear,,só outros locos
+angiospermas,Bromeliaceae,Vriesea longistaminea,CR,0,59,,59,59,1,0,1,0,0,0,genoma; outro plastidial; outro nuclear,,só matK-like ou rbcL-like
+angiospermas,Bromeliaceae,Vriesea lubbersii,,0,7,,7,7,1,0,1,0,0,0,outro plastidial; outro nuclear,,só matK-like ou rbcL-like
+angiospermas,Bromeliaceae,Vriesea marceloi,,0,1,,1,1,0,0,0,0,0,0,outro nuclear,,só outros locos
+angiospermas,Bromeliaceae,Vriesea medusa,,0,3,,3,3,0,0,0,0,0,0,outro nuclear; outro plastidial,,só outros locos
+angiospermas,Bromeliaceae,Vriesea minarum,EN,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Bromeliaceae,Vriesea minor,,0,3,,3,3,0,0,0,0,0,0,outro nuclear; outro plastidial,,só outros locos
+angiospermas,Bromeliaceae,Vriesea minuta,,0,4,,4,4,1,0,1,0,0,0,outro plastidial,,só matK-like ou rbcL-like
+angiospermas,Bromeliaceae,Vriesea minutiflora,,0,1,,1,1,0,0,0,0,0,0,outro nuclear,,só outros locos
+angiospermas,Bromeliaceae,Vriesea modesta,,0,4,,4,4,1,0,1,0,0,0,outro nuclear; outro plastidial,,só matK-like ou rbcL-like
+angiospermas,Bromeliaceae,Vriesea morrenii,,0,2,,2,2,0,0,0,0,0,0,outro nuclear,,só outros locos
+angiospermas,Bromeliaceae,Vriesea mourae,,0,3,,3,3,1,0,1,0,0,0,outro plastidial; outro nuclear,,só matK-like ou rbcL-like
+angiospermas,Bromeliaceae,Vriesea muelleri,,0,2,,2,2,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Bromeliaceae,Vriesea nanuzae,,0,2,,2,2,0,0,0,0,0,0,outro nuclear,,só outros locos
+angiospermas,Bromeliaceae,Vriesea neoglutinosa,,0,7,,7,7,1,0,1,0,0,0,outro nuclear; outro plastidial,,só matK-like ou rbcL-like
+angiospermas,Bromeliaceae,Vriesea organensis,,0,2,,2,2,1,0,1,0,0,0,outro plastidial,,só matK-like ou rbcL-like
+angiospermas,Bromeliaceae,Vriesea paraibica,,0,3,,3,3,1,0,1,0,0,0,outro plastidial; outro nuclear,,só matK-like ou rbcL-like
+angiospermas,Bromeliaceae,Vriesea paratiensis,,0,3,,3,3,0,0,0,0,0,0,outro plastidial; outro nuclear,,só outros locos
+angiospermas,Bromeliaceae,Vriesea pauperrima,,0,4,,4,4,0,0,0,0,0,0,outro nuclear; outro plastidial,,só outros locos
+angiospermas,Bromeliaceae,Vriesea penduliflora,EN,0,2,,2,2,0,0,0,0,0,0,outro nuclear; outro plastidial,,só outros locos
+angiospermas,Bromeliaceae,Vriesea philippocoburgii,,0,2,,2,2,0,0,0,0,0,0,outro nuclear; outro plastidial,,só outros locos
+angiospermas,Bromeliaceae,Vriesea platzmannii,,0,4,,4,4,0,0,0,0,0,0,outro plastidial; outro nuclear,,só outros locos
+angiospermas,Bromeliaceae,Vriesea poenulata,,0,4,,4,4,0,0,0,0,0,0,outro nuclear; outro plastidial,,só outros locos
+angiospermas,Bromeliaceae,Vriesea pulchra,,0,1,,1,1,0,0,0,0,0,0,outro nuclear,,só outros locos
+angiospermas,Bromeliaceae,Vriesea rafaelii,,0,2,,2,2,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Bromeliaceae,Vriesea recurvata,,0,2,,2,2,1,0,1,0,0,0,outro plastidial,,só matK-like ou rbcL-like
+angiospermas,Bromeliaceae,Vriesea regnellii,,0,1,,1,1,0,0,0,0,0,0,outro nuclear,,só outros locos
+angiospermas,Bromeliaceae,Vriesea repandostachys,,0,2,,2,2,1,0,1,0,0,0,outro plastidial,,só matK-like ou rbcL-like
+angiospermas,Bromeliaceae,Vriesea rodigasiana,,0,6,,6,6,1,0,1,0,0,0,outro plastidial; outro nuclear,,só matK-like ou rbcL-like
+angiospermas,Bromeliaceae,Vriesea roethii,,0,4,,4,4,0,0,0,0,0,0,outro nuclear; outro plastidial,,só outros locos
+angiospermas,Bromeliaceae,Vriesea ruschii,,0,2,,2,2,0,0,0,0,0,0,outro nuclear,,só outros locos
+angiospermas,Bromeliaceae,Vriesea sanctaparecidae,,0,2,,2,2,0,0,0,0,0,0,outro nuclear,,só outros locos
+angiospermas,Bromeliaceae,Vriesea sanfranciscana,,0,2,,2,2,1,0,1,0,0,0,outro plastidial,,só matK-like ou rbcL-like
+angiospermas,Bromeliaceae,Vriesea saxicola,EN,0,3,,3,3,0,0,0,0,0,0,outro plastidial; outro nuclear,,só outros locos
+angiospermas,Bromeliaceae,Vriesea sazimae,VU,0,3,,3,3,1,0,1,0,0,0,outro plastidial; outro nuclear,,só matK-like ou rbcL-like
+angiospermas,Bromeliaceae,Vriesea sceptrum,,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Bromeliaceae,Vriesea schwackeana,,0,1,,1,1,0,0,0,0,0,0,outro nuclear,,só outros locos
+angiospermas,Bromeliaceae,Vriesea seideliana,,0,3,,3,3,1,0,1,0,0,0,outro plastidial; outro nuclear,,só matK-like ou rbcL-like
+angiospermas,Bromeliaceae,Vriesea silvana,,0,2,,2,2,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Bromeliaceae,Vriesea simulans,,0,3,,3,3,0,0,0,0,0,0,outro nuclear; outro plastidial,,só outros locos
+angiospermas,Bromeliaceae,Vriesea sincorana,,0,3,,3,3,1,0,1,0,0,0,outro plastidial; outro nuclear,,só matK-like ou rbcL-like
+angiospermas,Bromeliaceae,Vriesea sparsiflora,,0,2,,2,2,0,0,0,0,0,0,outro nuclear,,só outros locos
+angiospermas,Bromeliaceae,Vriesea stricta,,0,2,,2,2,0,0,0,0,0,0,outro nuclear; outro plastidial,,só outros locos
+angiospermas,Bromeliaceae,Vriesea teresopolitana,CR,0,7,,7,7,1,0,1,0,0,0,outro plastidial; outro nuclear,,só matK-like ou rbcL-like
+angiospermas,Bromeliaceae,Vriesea thyrsoidea,EN,0,4,,4,4,0,0,0,0,0,0,outro nuclear; outro plastidial,,só outros locos
+angiospermas,Bromeliaceae,Vriesea tijucana,,0,4,,4,4,1,0,1,0,0,0,outro nuclear; outro plastidial,,só matK-like ou rbcL-like
+angiospermas,Bromeliaceae,Vriesea triligulata,,0,5,,5,5,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Bromeliaceae,Vriesea vidalii,VU,0,1,,1,1,0,0,0,0,0,0,outro nuclear,,só outros locos
+angiospermas,Bromeliaceae,Vriesea warmingii,EN,0,1,,1,1,0,0,0,0,0,0,outro nuclear,,só outros locos
+angiospermas,Bromeliaceae,Vriesea wawranea,EN,0,2,,2,2,0,0,0,0,0,0,outro nuclear; outro plastidial,,só outros locos
+angiospermas,Burmanniaceae,Burmannia tenella,,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Burseraceae,Protium robustum,,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Cactaceae,Arrojadoa bahiensis,EN,0,4,,4,4,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Cactaceae,Arrojadoa dinae,,0,6,,6,6,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Cactaceae,Arrojadoa leucostele,,0,11,,11,11,0,0,0,0,0,0,outro plastidial; outro nuclear,,só outros locos
+angiospermas,Cactaceae,Arrojadoa luetzelburgii,,0,5,,5,5,0,0,0,0,0,0,outro plastidial; outro nuclear,,só outros locos
+angiospermas,Cactaceae,Arrojadoa penicillata,,0,5,,5,5,0,0,0,0,0,0,outro plastidial; outro nuclear,,só outros locos
+angiospermas,Cactaceae,Arrojadoa pusilliflora,CR,0,4,,4,4,0,0,0,0,0,0,outro plastidial; outro nuclear,,só outros locos
+angiospermas,Cactaceae,Cereus albicaulis,,0,18,,18,18,0,0,0,1,0,0,outro plastidial; outro nuclear,,só o espaçador trnL-trnF
+angiospermas,Cactaceae,Cereus bicolor,,0,2,,2,2,0,0,0,0,0,0,outro nuclear; outro plastidial,,só outros locos
+angiospermas,Cactaceae,Cereus calcirupicola,,0,8,,8,8,0,0,0,0,0,0,outro plastidial; outro nuclear,,só outros locos
+angiospermas,Cactaceae,Cereus insularis,,0,28,,28,28,0,0,0,0,0,0,outro plastidial; outro nuclear,,só outros locos
+angiospermas,Cactaceae,Cereus phatnospermus,,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Cactaceae,Cereus pierrebraunianus,,0,5,,5,5,0,0,0,0,0,0,outro plastidial; outro nuclear,,só outros locos
+angiospermas,Cactaceae,Cipocereus bradei,VU,0,6,,6,6,0,0,0,0,0,0,outro plastidial; outro nuclear,,só outros locos
+angiospermas,Cactaceae,Cipocereus crassisepalus,EN,0,6,,6,6,0,0,0,0,0,0,outro plastidial; outro nuclear,,só outros locos
+angiospermas,Cactaceae,Coleocephalocereus goebelianus,,0,7,,7,7,0,0,0,1,0,0,outro plastidial,,só o espaçador trnL-trnF
+angiospermas,Cactaceae,Coleocephalocereus insigniflorus,,1,29,,29,29,0,0,0,0,0,0,mRNA ou transcrito; outro nuclear; mitocondrial; outro plastidial,COI-5P,só outros locos
+angiospermas,Cactaceae,Coleocephalocereus purpureus,EN,0,10,,10,10,0,0,0,0,0,0,microssatélite,,só outros locos
+angiospermas,Cactaceae,Discocactus bahiensis,VU,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Cactaceae,Discocactus placentiformis,,1,22,,22,22,0,0,0,0,0,0,outro nuclear; outro plastidial; mitocondrial,COI-5P,só outros locos
+angiospermas,Cactaceae,Frailea castanea,EN,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Cactaceae,Frailea mammifera,CR,0,4,,4,4,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Cactaceae,Harrisia adscendens,,0,13,,13,13,0,0,0,0,0,0,outro plastidial; outro nuclear,,só outros locos
+angiospermas,Cactaceae,Melocactus amethystinus,,0,5,,5,5,0,0,0,0,0,0,outro plastidial; outro nuclear,,só outros locos
+angiospermas,Cactaceae,Melocactus bahiensis,,0,5,,5,5,0,0,0,0,0,0,outro plastidial; outro nuclear,,só outros locos
+angiospermas,Cactaceae,Melocactus concinnus,,0,3,,3,3,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Cactaceae,Melocactus conoideus,CR,0,40,,40,40,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Cactaceae,Melocactus oreas,,0,7,,7,7,0,0,0,1,0,0,outro plastidial,,só o espaçador trnL-trnF
+angiospermas,Cactaceae,Melocactus salvadorensis,,0,5,,5,5,0,0,0,0,0,0,outro plastidial; outro nuclear,,só outros locos
+angiospermas,Cactaceae,Melocactus violaceus,VU,0,4,,4,4,0,0,0,0,0,0,outro plastidial; outro nuclear,,só outros locos
+angiospermas,Cactaceae,Micranthocereus auriazureus,EN,0,10,,10,10,0,0,0,1,0,0,outro plastidial,,só o espaçador trnL-trnF
+angiospermas,Cactaceae,Micranthocereus polyanthus,EN,0,4,,4,4,0,0,0,0,0,0,outro plastidial; outro nuclear,,só outros locos
+angiospermas,Cactaceae,Micranthocereus purpureus,,0,3,,3,3,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Cactaceae,Parodia carambeiensis,,0,3,,3,3,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Cactaceae,Pereskia violacea,,0,2,,2,2,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Cactaceae,Pilosocereus albisummus,,1,42,,42,42,0,0,0,0,0,0,outro nuclear; outro plastidial; mitocondrial,COI-5P,só outros locos
+angiospermas,Cactaceae,Pilosocereus arrabidae,,1,49,,49,49,0,0,0,0,0,0,outro nuclear; outro plastidial; mitocondrial,COI-5P,só outros locos
+angiospermas,Cactaceae,Pilosocereus densiareolatus,,2,70,,70,70,0,0,0,0,0,0,outro nuclear; outro plastidial; mitocondrial,COI-5P,só outros locos
+angiospermas,Cactaceae,Pilosocereus flavipulvinatus,,1,41,,41,41,0,0,0,0,0,0,outro nuclear; outro plastidial; mitocondrial,COI-5P,só outros locos
+angiospermas,Cactaceae,Pilosocereus flexibilispinus,,1,36,,36,36,0,0,0,0,0,0,outro nuclear; outro plastidial; mitocondrial,COI-5P,só outros locos
+angiospermas,Cactaceae,Pilosocereus glaucochrous,VU,1,36,,36,36,0,0,0,0,0,0,outro nuclear; outro plastidial; mitocondrial,COI-5P,só outros locos
+angiospermas,Cactaceae,Pilosocereus oligolepis,,0,12,,12,12,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Cactaceae,Pilosocereus piauhyensis,,0,4,,4,4,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Cactaceae,Tacinga subcylindrica,,0,4,,4,4,0,0,0,0,0,0,outro plastidial; outro nuclear,,só outros locos
+angiospermas,Cactaceae,Xiquexique bohlei,,1,51,,51,51,0,0,0,0,0,0,outro plastidial; outro nuclear; mitocondrial,COI-5P,só outros locos
+angiospermas,Cactaceae,Xiquexique tuberculatus,,1,37,,37,37,0,0,0,0,0,0,outro nuclear; outro plastidial; mitocondrial,COI-5P,só outros locos
+angiospermas,Calophyllaceae,Caraipa aracaensis,,0,3,,3,3,0,0,0,0,0,0,mitocondrial; outro nuclear; outro plastidial,,só outros locos
+angiospermas,Calophyllaceae,Caraipa caespitosa,,0,3,,3,3,0,0,0,0,0,0,mitocondrial; outro nuclear; outro plastidial,,só outros locos
+angiospermas,Calophyllaceae,Caraipa costata,,0,3,,3,3,0,0,0,0,0,0,ITS1 ou 5.8S; outro nuclear; outro plastidial,,só outros locos
+angiospermas,Calophyllaceae,Caraipa duckeana,,0,2,,2,2,0,0,0,0,0,0,outro nuclear; outro plastidial,,só outros locos
+angiospermas,Calophyllaceae,Caraipa foveolata,,0,3,,3,3,0,0,0,0,0,0,mitocondrial; outro nuclear; outro plastidial,,só outros locos
+angiospermas,Calophyllaceae,Caraipa llanorum,,0,3,,3,3,0,0,0,0,0,0,ITS1 ou 5.8S; outro nuclear; outro plastidial,,só outros locos
+angiospermas,Calophyllaceae,Caraipa longisepala,,0,4,,4,4,0,0,0,0,0,0,ITS1 ou 5.8S; mitocondrial; outro nuclear; outro plastidial,,só outros locos
+angiospermas,Calophyllaceae,Caraipa minor,,0,4,,4,4,0,0,0,0,0,0,ITS1 ou 5.8S; mitocondrial; outro nuclear; outro plastidial,,só outros locos
+angiospermas,Calophyllaceae,Caraipa punctulata,,0,8,,8,8,0,0,0,0,0,0,outro plastidial; ITS1 ou 5.8S; mitocondrial; outro nuclear,,só outros locos
+angiospermas,Calophyllaceae,Caraipa racemosa,,0,2,,2,2,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Calophyllaceae,Caraipa richardiana,,0,4,,4,4,0,0,0,0,0,0,ITS1 ou 5.8S; mitocondrial; outro nuclear; outro plastidial,,só outros locos
+angiospermas,Calophyllaceae,Caraipa spuria,,0,4,,4,4,0,0,0,0,0,0,ITS1 ou 5.8S; mitocondrial; outro nuclear; outro plastidial,,só outros locos
+angiospermas,Calophyllaceae,Haploclathra grandiflora,,0,3,,3,3,0,0,0,0,0,0,ITS1 ou 5.8S; outro nuclear; outro plastidial,,só outros locos
+angiospermas,Calophyllaceae,Kielmeyera albopunctata,VU,0,4,,4,4,0,0,0,0,0,0,ITS1 ou 5.8S; mitocondrial; outro nuclear; outro plastidial,,só outros locos
+angiospermas,Calophyllaceae,Kielmeyera amplexicaulis,,0,4,,4,4,0,0,0,0,0,0,ITS1 ou 5.8S; mitocondrial; outro nuclear; outro plastidial,,só outros locos
+angiospermas,Calophyllaceae,Kielmeyera argentea,,0,4,,4,4,0,0,0,0,0,0,ITS1 ou 5.8S; mitocondrial; outro nuclear; outro plastidial,,só outros locos
+angiospermas,Calophyllaceae,Kielmeyera corymbosa,,0,4,,4,4,0,0,0,0,0,0,ITS1 ou 5.8S; mitocondrial; outro nuclear; outro plastidial,,só outros locos
+angiospermas,Calophyllaceae,Kielmeyera cuspidata,,0,4,,4,4,0,0,0,0,0,0,ITS1 ou 5.8S; mitocondrial; outro nuclear; outro plastidial,,só outros locos
+angiospermas,Calophyllaceae,Kielmeyera elata,EN,0,4,,4,4,0,0,0,0,0,0,ITS1 ou 5.8S; mitocondrial; outro nuclear; outro plastidial,,só outros locos
+angiospermas,Calophyllaceae,Kielmeyera excelsa,VU,0,4,,4,4,0,0,0,0,0,0,ITS1 ou 5.8S; mitocondrial; outro nuclear; outro plastidial,,só outros locos
+angiospermas,Calophyllaceae,Kielmeyera ferruginosa,CR,0,4,,4,4,0,0,0,0,0,0,ITS1 ou 5.8S; mitocondrial; outro nuclear; outro plastidial,,só outros locos
+angiospermas,Calophyllaceae,Kielmeyera grandiflora,,0,4,,4,4,0,0,0,0,0,0,ITS1 ou 5.8S; mitocondrial; outro nuclear; outro plastidial,,só outros locos
+angiospermas,Calophyllaceae,Kielmeyera membranacea,,0,4,,4,4,0,0,0,0,0,0,ITS1 ou 5.8S; mitocondrial; outro nuclear; outro plastidial,,só outros locos
+angiospermas,Calophyllaceae,Kielmeyera neriifolia,,0,4,,4,4,0,0,0,0,0,0,ITS1 ou 5.8S; mitocondrial; outro nuclear; outro plastidial,,só outros locos
+angiospermas,Calophyllaceae,Kielmeyera pulcherrima,,0,4,,4,4,0,0,0,0,0,0,ITS1 ou 5.8S; mitocondrial; outro nuclear; outro plastidial,,só outros locos
+angiospermas,Calophyllaceae,Kielmeyera pumila,,0,4,,4,4,0,0,0,0,0,0,ITS1 ou 5.8S; mitocondrial; outro nuclear; outro plastidial,,só outros locos
+angiospermas,Calophyllaceae,Kielmeyera regalis,,0,4,,4,4,0,0,0,0,0,0,ITS1 ou 5.8S; mitocondrial; outro nuclear; outro plastidial,,só outros locos
+angiospermas,Calophyllaceae,Kielmeyera reticulata,,0,3,,3,3,0,0,0,0,0,0,ITS1 ou 5.8S; outro nuclear; outro plastidial,,só outros locos
+angiospermas,Calophyllaceae,Kielmeyera rufotomentosa,EN,0,4,,4,4,0,0,0,0,0,0,ITS1 ou 5.8S; mitocondrial; outro nuclear; outro plastidial,,só outros locos
+angiospermas,Calophyllaceae,Kielmeyera rupestris,CR,0,4,,4,4,0,0,0,0,0,0,ITS1 ou 5.8S; mitocondrial; outro nuclear; outro plastidial,,só outros locos
+angiospermas,Calophyllaceae,Kielmeyera speciosa,,0,4,,4,4,0,0,0,0,0,0,ITS1 ou 5.8S; mitocondrial; outro nuclear; outro plastidial,,só outros locos
+angiospermas,Campanulaceae,Lobelia hederacea,,0,5,,5,5,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Campanulaceae,Siphocampylus convolvulaceus,,0,4,,4,4,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Campanulaceae,Siphocampylus imbricatus,,0,4,,4,4,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Campanulaceae,Siphocampylus longipedunculatus,,0,4,,4,4,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Campanulaceae,Siphocampylus nitidus,,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Campanulaceae,Siphocampylus umbellatus,,0,8,,8,8,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Campanulaceae,Siphocampylus westinianus,,0,4,,4,4,0,0,0,0,0,0,mRNA ou transcrito,,só outros locos
+angiospermas,Celastraceae,Cheiloclinium gleasonianum,,0,3,,3,3,0,0,0,0,0,0,outro nuclear; rDNA 18S/26S,,só outros locos
+angiospermas,Celastraceae,Cheiloclinium hippocrateoides,,0,3,,3,3,0,0,0,0,0,0,outro nuclear; rDNA 18S/26S,,só outros locos
+angiospermas,Chloranthaceae,Hedyosmum neblinae,,0,2,,2,2,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Chrysobalanaceae,Couepia belemii,EN,0,5,,5,5,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Chrysobalanaceae,Couepia bernardii,,0,5,,5,5,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Chrysobalanaceae,Couepia coarctata,CR,0,5,,5,5,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Chrysobalanaceae,Couepia glabra,,0,5,,5,5,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Chrysobalanaceae,Couepia impressa,,0,5,,5,5,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Chrysobalanaceae,Couepia monteclarensis,,0,5,,5,5,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Chrysobalanaceae,Couepia morii,,0,5,,5,5,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Chrysobalanaceae,Couepia parvifolia,EN,0,5,,5,5,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Chrysobalanaceae,Couepia rufa,,0,5,,5,5,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Chrysobalanaceae,Couepia schottii,EN,0,5,,5,5,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Chrysobalanaceae,Couepia spicata,,0,5,,5,5,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Chrysobalanaceae,Couepia uiti,,0,5,,5,5,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Chrysobalanaceae,Couepia williamsii,,0,5,,5,5,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Chrysobalanaceae,Gaulettia amaraliae,,0,4,,4,4,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Chrysobalanaceae,Gaulettia canomensis,,0,5,,5,5,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Chrysobalanaceae,Hirtella arenosa,,0,5,,5,5,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Chrysobalanaceae,Hirtella bullata,,0,5,,5,5,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Chrysobalanaceae,Hirtella dorvalii,,0,4,,4,4,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Chrysobalanaceae,Hirtella duckei,,0,5,,5,5,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Chrysobalanaceae,Hirtella glabrata,,0,5,,5,5,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Chrysobalanaceae,Hirtella hispidula,,0,2,,2,2,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Chrysobalanaceae,Hirtella paniculata,,0,5,,5,5,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Chrysobalanaceae,Hirtella punctillata,,0,5,,5,5,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Chrysobalanaceae,Hymenopus intrapetiolaris,,0,5,,5,5,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Chrysobalanaceae,Leptobalanus emarginatus,,0,4,,4,4,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Chrysobalanaceae,Leptobalanus granvillei,,0,9,,9,9,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Chrysobalanaceae,Leptobalanus latus,,0,4,,4,4,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Chrysobalanaceae,Licania cordata,,0,5,,5,5,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Chrysobalanaceae,Licania discolor,,0,5,,5,5,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Chrysobalanaceae,Licania gracilipes,,0,5,,5,5,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Chrysobalanaceae,Licania incana,,0,5,,5,5,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Chrysobalanaceae,Licania lanceolata,,0,5,,5,5,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Chrysobalanaceae,Licania leptostachya,,0,5,,5,5,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Chrysobalanaceae,Licania orbicularis,,0,5,,5,5,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Chrysobalanaceae,Moquilea unguiculata,,0,5,,5,5,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Chrysobalanaceae,Parinari parvifolia,,0,5,,5,5,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Cleomaceae,Tarenaya crenopetala,,0,2,,2,2,0,0,0,0,0,0,ITS1 ou 5.8S; outro plastidial,,só outros locos
+angiospermas,Cleomaceae,Tarenaya eosina,,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Cleomaceae,Tarenaya psoraleifolia,,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Clusiaceae,Garcinia benthamiana,,0,4,,4,4,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Connaraceae,Connarus fasciculatus,,0,3,,3,3,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Convolvulaceae,Ipomoea eremnobrocha,,0,1,,1,1,0,0,0,0,0,0,ITS1 ou 5.8S,,só outros locos
+angiospermas,Convolvulaceae,Ipomoea kraholandica,,0,1,,1,1,0,0,0,0,0,0,ITS1 ou 5.8S,,só outros locos
+angiospermas,Costaceae,Costus pseudospiralis,,0,1,,1,1,0,0,0,0,0,0,genoma,,só outros locos
+angiospermas,Costaceae,Costus sprucei,,0,1,,1,1,0,0,0,0,0,0,genoma,,só outros locos
+angiospermas,Cucurbitaceae,Anisosperma passiflora,,0,1,,1,1,0,0,0,1,0,0,outro plastidial,,só o espaçador trnL-trnF
+angiospermas,Cyclanthaceae,Asplundia brachyphylla,,0,6,,6,6,1,0,1,1,0,0,outro plastidial; outro nuclear,,só matK-like ou rbcL-like
+angiospermas,Cyclanthaceae,Asplundia brachypus,,0,12,,12,12,2,0,2,2,0,0,outro plastidial; outro nuclear,,só matK-like ou rbcL-like
+angiospermas,Cyclanthaceae,Asplundia cymbispatha,,0,7,,7,7,1,0,1,1,0,0,outro plastidial; outro nuclear,,só matK-like ou rbcL-like
+angiospermas,Cyclanthaceae,Asplundia fanshawei,,0,7,,7,7,1,0,1,1,0,0,outro plastidial; outro nuclear,,só matK-like ou rbcL-like
+angiospermas,Cyclanthaceae,Asplundia flavovaginata,,0,6,,6,6,1,0,1,1,0,0,outro plastidial; outro nuclear,,só matK-like ou rbcL-like
+angiospermas,Cyclanthaceae,Asplundia gardneri,,0,13,,13,13,2,0,2,1,0,0,outro plastidial; outro nuclear,,só matK-like ou rbcL-like
+angiospermas,Cyclanthaceae,Asplundia glandulosa,,0,4,,4,4,1,0,1,1,0,0,outro plastidial,,só matK-like ou rbcL-like
+angiospermas,Cyclanthaceae,Asplundia heteranthera,,0,6,,6,6,1,0,1,1,0,0,outro plastidial; outro nuclear,,só matK-like ou rbcL-like
+angiospermas,Cyclanthaceae,Asplundia peruviana,,0,7,,7,7,1,0,1,1,0,0,outro plastidial; outro nuclear,,só matK-like ou rbcL-like
+angiospermas,Cyclanthaceae,Asplundia rivularis,,0,14,,14,14,2,0,2,2,0,0,outro plastidial; outro nuclear,,só matK-like ou rbcL-like
+angiospermas,Cyclanthaceae,Asplundia vaupesiana,,0,6,,6,6,1,0,1,1,0,0,outro plastidial; outro nuclear,,só matK-like ou rbcL-like
+angiospermas,Cyclanthaceae,Asplundia xiphophylla,,0,11,,11,11,2,0,2,2,0,0,outro plastidial; outro nuclear,,só matK-like ou rbcL-like
+angiospermas,Cyclanthaceae,Sphaeradenia duidae,,0,7,,7,7,1,0,1,1,0,0,outro plastidial; outro nuclear,,só matK-like ou rbcL-like
+angiospermas,Cyclanthaceae,Stelestylis stylaris,,0,5,,5,5,1,0,1,1,0,0,mRNA ou transcrito; outro plastidial,,só matK-like ou rbcL-like
+angiospermas,Cyperaceae,Bulbostylis lanata,,1,0,,0,0,0,0,0,0,0,0,,atpF-atpH; rpoB; rpoC1,"só BOLD, outros locos"
+angiospermas,Cyperaceae,Calyptrocarya poeppigiana,,0,2,,2,2,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Cyperaceae,Cyperus davidsei,,0,1,,1,1,0,0,0,0,0,0,outro nuclear,,só outros locos
+angiospermas,Cyperaceae,Cyperus fugax,,0,1,,1,1,0,0,0,0,0,0,ETS,,só outros locos
+angiospermas,Cyperaceae,Cyperus gardneri,,0,2,,2,2,0,0,0,0,0,0,ETS; outro plastidial,,só outros locos
+angiospermas,Cyperaceae,Cyperus obtusatus,,0,1,,1,1,0,0,0,0,0,0,ETS,,só outros locos
+angiospermas,Cyperaceae,Cyperus potiguar,,0,2,,2,2,0,0,0,0,0,0,outro nuclear; outro plastidial,,só outros locos
+angiospermas,Cyperaceae,Cyperus prophyllatus,,0,3,,3,3,0,0,0,0,0,0,outro nuclear; ETS,,só outros locos
+angiospermas,Cyperaceae,Cyperus salzmannianus,,0,5,,5,5,0,0,0,0,0,0,outro nuclear; ETS; outro plastidial; rDNA 18S/26S,,só outros locos
+angiospermas,Cyperaceae,Cyperus sphacelatus,,0,7,,7,7,0,0,0,0,0,0,outro plastidial; ETS; outro nuclear,,só outros locos
+angiospermas,Cyperaceae,Diplacrum capitatum,,0,2,,2,2,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Cyperaceae,Krenakia polyphylla,,0,1,,1,1,0,0,0,0,0,0,outro nuclear,,só outros locos
+angiospermas,Cyperaceae,Krenakia subaphylla,,0,1,,1,1,0,0,0,0,0,0,outro nuclear,,só outros locos
+angiospermas,Cyperaceae,Mapania macrophylla,,0,6,,6,6,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Cyperaceae,Rhynchospora speciosa,,0,1,,1,1,0,0,0,1,0,0,outro plastidial,,só o espaçador trnL-trnF
+angiospermas,Cyperaceae,Scleria amazonica,,0,2,,2,2,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Cyperaceae,Scleria cuyabensis,,0,1,,1,1,0,0,0,0,0,0,outro nuclear,,só outros locos
+angiospermas,Cyperaceae,Trilepis ciliatifolia,,0,1,,1,1,0,0,0,0,0,0,ETS,,só outros locos
+angiospermas,Elaeocarpaceae,Sloanea grandiflora,,0,2,,2,2,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Eriocaulaceae,Comanthera dimera,,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Eriocaulaceae,Comanthera reflexa,,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Eriocaulaceae,Giuliettia subtilis,,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Eriocaulaceae,Leiothrix fulgida,,0,2,,2,2,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Eriocaulaceae,Leiothrix spergula,,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Eriocaulaceae,Monosperma septentrionale,,0,1,,1,1,0,0,0,1,0,0,outro plastidial,,só o espaçador trnL-trnF
+angiospermas,Eriocaulaceae,Paepalanthus freyreissii,,0,2,,2,2,0,0,0,1,0,0,ETS; outro plastidial,,só o espaçador trnL-trnF
+angiospermas,Eriocaulaceae,Paepalanthus guaraiensis,,0,1,,1,1,0,0,0,0,0,0,ETS,,só outros locos
+angiospermas,Eriocaulaceae,Paepalanthus harmsii,,0,1,,1,1,0,0,0,0,0,0,ETS,,só outros locos
+angiospermas,Eriocaulaceae,Paepalanthus lanatus,,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Eriocaulaceae,Paepalanthus leucoblepharus,,0,1,,1,1,0,0,0,0,0,0,ETS,,só outros locos
+angiospermas,Eriocaulaceae,Paepalanthus oerstedianus,,0,1,,1,1,0,0,0,0,0,0,ETS,,só outros locos
+angiospermas,Eriocaulaceae,Paepalanthus xanthopus,,0,3,,3,3,0,0,0,1,0,0,outro plastidial; ETS,,só o espaçador trnL-trnF
+angiospermas,Eriocaulaceae,Syngonanthus williamsii,,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Erythroxylaceae,Erythroxylum acuminatum,,0,1,,1,1,0,0,0,0,0,0,genoma,,só outros locos
+angiospermas,Erythroxylaceae,Erythroxylum anguifugum,,0,1,,1,1,0,0,0,0,0,0,genoma,,só outros locos
+angiospermas,Erythroxylaceae,Erythroxylum cataractarum,,0,1,,1,1,0,0,0,0,0,0,genoma,,só outros locos
+angiospermas,Erythroxylaceae,Erythroxylum daphnites,,0,1,,1,1,0,0,0,0,0,0,genoma,,só outros locos
+angiospermas,Erythroxylaceae,Erythroxylum divaricatum,,0,1,,1,1,0,0,0,0,0,0,genoma,,só outros locos
+angiospermas,Erythroxylaceae,Erythroxylum engleri,,0,1,,1,1,0,0,0,0,0,0,genoma,,só outros locos
+angiospermas,Erythroxylaceae,Erythroxylum fimbriatum,,0,1,,1,1,0,0,0,0,0,0,genoma,,só outros locos
+angiospermas,Erythroxylaceae,Erythroxylum gonocladum,,0,1,,1,1,0,0,0,0,0,0,genoma,,só outros locos
+angiospermas,Erythroxylaceae,Erythroxylum gracilipes,,0,1,,1,1,0,0,0,0,0,0,genoma,,só outros locos
+angiospermas,Erythroxylaceae,Erythroxylum kapplerianum,,0,1,,1,1,0,0,0,0,0,0,genoma,,só outros locos
+angiospermas,Erythroxylaceae,Erythroxylum roraimae,,0,1,,1,1,0,0,0,0,0,0,genoma,,só outros locos
+angiospermas,Erythroxylaceae,Erythroxylum tenue,,0,1,,1,1,0,0,0,0,0,0,genoma,,só outros locos
+angiospermas,Erythroxylaceae,Erythroxylum ulei,,0,1,,1,1,0,0,0,0,0,0,genoma,,só outros locos
+angiospermas,Escalloniaceae,Escallonia laevis,,0,10,,10,10,0,0,0,0,0,0,outro nuclear; outro plastidial,,só outros locos
+angiospermas,Escalloniaceae,Escallonia ledifolia,,0,9,,9,9,0,0,0,0,0,0,outro plastidial; outro nuclear,,só outros locos
+angiospermas,Escalloniaceae,Escallonia petrophila,EN,0,10,,10,10,0,0,0,0,0,0,outro nuclear; outro plastidial,,só outros locos
+angiospermas,Euphorbiaceae,Colliguaja brasiliensis,,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Euphorbiaceae,Manihot divergens,,0,4,,4,4,0,0,0,0,0,0,outro nuclear,,só outros locos
+angiospermas,Euphorbiaceae,Manihot hahnii,EN,0,5,,5,5,0,0,0,0,0,0,outro nuclear,,só outros locos
+angiospermas,Euphorbiaceae,Manihot marajoara,,0,2,,2,2,0,0,0,0,0,0,outro nuclear,,só outros locos
+angiospermas,Euphorbiaceae,Manihot pohlii,,0,2,,2,2,0,0,0,0,0,0,outro nuclear,,só outros locos
+angiospermas,Euphorbiaceae,Manihot tomentosa,,0,6,,6,6,0,0,0,0,0,0,outro nuclear,,só outros locos
+angiospermas,Euphorbiaceae,Manihot tripartita,,0,114,,114,114,0,0,0,0,0,0,outro nuclear; mRNA ou transcrito,,só outros locos
+angiospermas,Euphorbiaceae,Sagotia brachysepala,,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Euphorbiaceae,Sapium paucinervium,,0,5,,5,5,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Euphorbiaceae,Vaupesia cataractarum,,0,1,,1,1,0,0,0,1,0,0,outro plastidial,,só o espaçador trnL-trnF
+angiospermas,Fabaceae,Abarema acreana,EN,0,1,,1,1,0,0,0,0,0,0,ETS,,só outros locos
+angiospermas,Fabaceae,Abarema levelii,,0,3,,3,3,0,0,0,0,0,0,ETS,,só outros locos
+angiospermas,Fabaceae,Arachis submarginata,,0,2,,2,2,0,0,0,0,0,0,ETS; outro plastidial,,só outros locos
+angiospermas,Fabaceae,Bauhinia holophylla,,0,1,,1,1,0,0,0,0,0,0,outro nuclear,,só outros locos
+angiospermas,Fabaceae,Chamaecrista linearifolia,,0,2,,2,2,0,0,0,0,0,0,ETS; outro plastidial,,só outros locos
+angiospermas,Fabaceae,Cratylia bahiensis,,0,1,,1,1,0,0,0,0,0,0,ITS1 ou 5.8S,,só outros locos
+angiospermas,Fabaceae,Elizabetha duckei,,0,1,,1,1,0,0,0,0,0,0,ITS1 ou 5.8S,,só outros locos
+angiospermas,Fabaceae,Eperua cerradoensis,,0,1,,1,1,0,0,0,0,0,0,genoma,,só outros locos
+angiospermas,Fabaceae,Eperua froesii,,0,1,,1,1,0,0,0,0,0,0,genoma,,só outros locos
+angiospermas,Fabaceae,Eperua manausensis,,0,1,,1,1,0,0,0,0,0,0,genoma,,só outros locos
+angiospermas,Fabaceae,Eriosema platycarpon,,0,2,,2,2,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Fabaceae,Inga maritima,EN,0,2,,2,2,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Fabaceae,Inga schinifolia,,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Fabaceae,Inga sellowiana,,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Fabaceae,Inga velutina,,0,2,,2,2,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Fabaceae,Jupunba campestris,,0,2,,2,2,0,0,0,0,0,0,ETS,,só outros locos
+angiospermas,Fabaceae,Lupinus sellowianus,,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Fabaceae,Macrolobium furcatum,,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Fabaceae,Macrosamanea duckei,,0,1,,1,1,0,0,0,0,0,0,ETS,,só outros locos
+angiospermas,Fabaceae,Mimosa adpressa,,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Fabaceae,Mimosa amnis-atri,,0,2,,2,2,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Fabaceae,Mimosa apodocarpa,,0,2,,2,2,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Fabaceae,Mimosa atlantica,,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Fabaceae,Mimosa barretoi,EN,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Fabaceae,Mimosa bathyrrhena,EN,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Fabaceae,Mimosa brachycarpa,,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Fabaceae,Mimosa caccavariana,,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Fabaceae,Mimosa canastrensis,,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Fabaceae,Mimosa chartostegia,,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Fabaceae,Mimosa chrysastra,CR,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Fabaceae,Mimosa cisparanensis,,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Fabaceae,Mimosa coruscocaesia,,0,3,,3,3,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Fabaceae,Mimosa craspedisetosa,,0,2,,2,2,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Fabaceae,Mimosa cruenta,,0,2,,2,2,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Fabaceae,Mimosa cuiabensis,,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Fabaceae,Mimosa daleoides,,0,2,,2,2,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Fabaceae,Mimosa dichroa,,0,2,,2,2,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Fabaceae,Mimosa distans,,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Fabaceae,Mimosa dryandroides,,0,2,,2,2,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Fabaceae,Mimosa elliptica,,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Fabaceae,Mimosa falcipinna,,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Fabaceae,Mimosa fiebrigii,,0,2,,2,2,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Fabaceae,Mimosa flocculosa,,0,2,,2,2,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Fabaceae,Mimosa furfuracea,,0,2,,2,2,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Fabaceae,Mimosa guaranitica,,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Fabaceae,Mimosa gymnas,,0,3,,3,3,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Fabaceae,Mimosa hatschbachii,EN,0,2,,2,2,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Fabaceae,Mimosa incana,,0,4,,4,4,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Fabaceae,Mimosa insignis,,0,2,,2,2,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Fabaceae,Mimosa interrupta,,0,4,,4,4,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Fabaceae,Mimosa intricata,,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Fabaceae,Mimosa involucrata,EN,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Fabaceae,Mimosa irrigua,,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Fabaceae,Mimosa kuhnisteroides,EN,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Fabaceae,Mimosa laticifera,,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Fabaceae,Mimosa lepidorepens,,0,2,,2,2,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Fabaceae,Mimosa leprosa,EN,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Fabaceae,Mimosa macedoana,EN,0,2,,2,2,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Fabaceae,Mimosa micropteris,,0,2,,2,2,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Fabaceae,Mimosa monacensis,,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Fabaceae,Mimosa montis-carasae,EN,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Fabaceae,Mimosa morroensis,,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Fabaceae,Mimosa myrioglandulosa,,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Fabaceae,Mimosa myriophylla,,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Fabaceae,Mimosa neptunioides,,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Fabaceae,Mimosa niederleinii,,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Fabaceae,Mimosa nothopteris,,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Fabaceae,Mimosa oblonga,,0,2,,2,2,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Fabaceae,Mimosa orthocarpa,,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Fabaceae,Mimosa pachycarpoides,,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Fabaceae,Mimosa parviceps,,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Fabaceae,Mimosa parvipinna,,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Fabaceae,Mimosa pedersenii,,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Fabaceae,Mimosa per-dusenii,,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Fabaceae,Mimosa polydactyla,,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Fabaceae,Mimosa pseudocallosa,,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Fabaceae,Mimosa ramboi,,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Fabaceae,Mimosa ramosissima,,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Fabaceae,Mimosa rastrera,,0,2,,2,2,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Fabaceae,Mimosa rava,,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Fabaceae,Mimosa reduviosa,,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Fabaceae,Mimosa regnellii,,0,2,,2,2,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Fabaceae,Mimosa rufescens,,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Fabaceae,Mimosa sanguinolenta,,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Fabaceae,Mimosa sobralii,EN,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Fabaceae,Mimosa somnambulans,,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Fabaceae,Mimosa spixiana,,0,2,,2,2,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Fabaceae,Mimosa sprengelii,,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Fabaceae,Mimosa strobiliflora,CR,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Fabaceae,Mimosa taimbensis,,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Fabaceae,Mimosa thomista,EN,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Fabaceae,Mimosa ulbrichiana,,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Fabaceae,Mimosa uraguensis,,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Fabaceae,Mimosa urticaria,EN,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Fabaceae,Mimosa weddelliana,,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Fabaceae,Moldenhawera floribunda,,0,7,,7,7,0,0,0,0,0,0,outro nuclear; outro plastidial,,só outros locos
+angiospermas,Fabaceae,Piptadenia anolidurus,,0,1,,1,1,0,0,0,0,0,0,outro nuclear,,só outros locos
+angiospermas,Fabaceae,Pterocarpus violaceus,,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Fabaceae,Schnella kunthiana,,0,1,,1,1,0,0,0,1,0,0,outro plastidial,,só o espaçador trnL-trnF
+angiospermas,Fabaceae,Stylosanthes microcephala,,0,1,,1,1,0,0,0,0,0,0,outro nuclear,,só outros locos
+angiospermas,Fabaceae,Stylosanthes pauciflora,,0,1,,1,1,0,0,0,0,0,0,outro nuclear,,só outros locos
+angiospermas,Fabaceae,Stylosanthes pubescens,,0,1,,1,1,0,0,0,0,0,0,outro nuclear,,só outros locos
+angiospermas,Fabaceae,Stylosanthes vallsii,,0,1,,1,1,0,0,0,0,0,0,ITS1 ou 5.8S,,só outros locos
+angiospermas,Fabaceae,Teramnus volubilis,,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Fabaceae,Zapoteca scutellifera,,0,2,,2,2,0,0,0,0,0,0,ITS1 ou 5.8S; outro plastidial,,só outros locos
+angiospermas,Gelsemiaceae,Mostuea surinamensis,,0,2,,2,2,0,0,0,0,0,0,ETS; outro plastidial,,só outros locos
+angiospermas,Gentianaceae,Adenolisianthus arboreus,,0,1,,1,1,0,0,0,0,0,0,ITS1 ou 5.8S,,só outros locos
+angiospermas,Gentianaceae,Chelonanthus matogrossensis,,0,2,,2,2,0,0,0,0,0,0,ITS1 ou 5.8S; outro nuclear,,só outros locos
+angiospermas,Gentianaceae,Irlbachia nemorosa,,0,1,,1,1,0,0,0,0,0,0,ITS1 ou 5.8S,,só outros locos
+angiospermas,Gentianaceae,Macrocarpaea neblinae,,0,2,,2,2,0,0,0,0,0,0,outro nuclear; outro plastidial,,só outros locos
+angiospermas,Gentianaceae,Potalia maguireorum,,0,1,,1,1,0,0,0,0,0,0,ITS1 ou 5.8S,,só outros locos
+angiospermas,Gentianaceae,Symbolanthus argyreus,,0,1,,1,1,0,0,0,0,0,0,outro nuclear,,só outros locos
+angiospermas,Gesneriaceae,Nautilocalyx lynchii,,0,1,,1,1,0,0,0,0,0,0,outro nuclear,,só outros locos
+angiospermas,Gesneriaceae,Sinningia minima,VU,1,0,,0,0,0,0,0,0,0,0,,rpoB; rpoC1,"só BOLD, outros locos"
+angiospermas,Heliconiaceae,Heliconia densiflora,,0,5,,5,5,0,0,0,0,0,0,outro nuclear; outro plastidial,,só outros locos
+angiospermas,Hernandiaceae,Hernandia guianensis,,0,4,,4,4,0,0,0,1,0,0,outro plastidial,,só o espaçador trnL-trnF
+angiospermas,Hernandiaceae,Sparattanthelium burchellii,,0,2,,2,2,0,0,0,1,0,0,outro plastidial,,só o espaçador trnL-trnF
+angiospermas,Hernandiaceae,Sparattanthelium glabrum,,0,2,,2,2,0,0,0,1,0,0,outro plastidial,,só o espaçador trnL-trnF
+angiospermas,Hernandiaceae,Sparattanthelium tarapotanum,,0,4,,4,4,0,0,0,1,0,0,outro plastidial; outro nuclear,,só o espaçador trnL-trnF
+angiospermas,Hernandiaceae,Sparattanthelium uncigerum,,0,3,,3,3,0,0,0,1,0,0,outro plastidial,,só o espaçador trnL-trnF
+angiospermas,Hydnoraceae,Prosopanche bonacinai,,0,2,,2,2,0,0,0,2,0,0,outro plastidial,,só o espaçador trnL-trnF
+angiospermas,Hypericaceae,Vismia latifolia,,0,2,,2,2,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Hypericaceae,Vismia sessilifolia,,0,3,,3,3,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Iridaceae,Sisyrinchium coalitum,,0,5,,5,5,0,0,0,0,0,0,outro plastidial; mitocondrial,,só outros locos
+angiospermas,Lamiaceae,Cantinoa propinqua,,0,1,,1,1,0,0,0,0,0,0,ETS,,só outros locos
+angiospermas,Lamiaceae,Hyptidendron asperrimum,,0,1,,1,1,0,0,0,0,0,0,ETS,,só outros locos
+angiospermas,Lamiaceae,Hyptis lanuginosa,,0,1,,1,1,0,0,0,0,0,0,outro nuclear,,só outros locos
+angiospermas,Lamiaceae,Hyptis melittiflora,,0,2,,2,2,0,0,0,0,0,0,ETS,,só outros locos
+angiospermas,Lauraceae,Ocotea densiflora,,0,1,,1,1,0,0,0,1,0,0,outro plastidial,,só o espaçador trnL-trnF
+angiospermas,Lecythidaceae,Allantoma integrifolia,,0,3,,3,3,0,0,0,0,0,0,outro plastidial; ITS1 ou 5.8S,,só outros locos
+angiospermas,Lecythidaceae,Cariniana rubra,,0,2,,2,2,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Lecythidaceae,Couratari tenuicarpa,,0,2,,2,2,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Lecythidaceae,Eschweilera amazonica,,0,2,,2,2,0,0,0,1,0,0,outro plastidial,,só o espaçador trnL-trnF
+angiospermas,Lecythidaceae,Eschweilera roraimensis,,0,1,,1,1,0,0,0,1,0,0,outro plastidial,,só o espaçador trnL-trnF
+angiospermas,Lentibulariaceae,Genlisea exhibitionista,,0,1,,1,1,0,0,0,0,0,0,mitocondrial,,só outros locos
+angiospermas,Lentibulariaceae,Genlisea flexuosa,,0,1,,1,1,0,0,0,0,0,0,mitocondrial,,só outros locos
+angiospermas,Lentibulariaceae,Genlisea nigrocaulis,,0,1,,1,1,0,0,0,0,0,0,mitocondrial,,só outros locos
+angiospermas,Lentibulariaceae,Genlisea oxycentron,,0,1,,1,1,0,0,0,0,0,0,mitocondrial,,só outros locos
+angiospermas,Lentibulariaceae,Utricularia warmingii,,0,2,,2,2,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Loganiaceae,Strychnos medeola,,0,1,,1,1,0,0,0,0,0,0,ITS1 ou 5.8S,,só outros locos
+angiospermas,Lythraceae,Cuphea scolnikiae,,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Lythraceae,Diplusodon pygmaeus,CR,0,1,,1,1,0,0,0,0,0,0,ETS,,só outros locos
+angiospermas,Malpighiaceae,Amorimia tumida,,0,1,,1,1,0,0,0,0,0,0,ETS,,só outros locos
+angiospermas,Malpighiaceae,Banisteriopsis campestris,,0,3,,3,3,0,0,0,0,0,0,mRNA ou transcrito; outro plastidial,,só outros locos
+angiospermas,Malpighiaceae,Banisteriopsis irwinii,,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Malpighiaceae,Banisteriopsis membranifolia,,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Malpighiaceae,Banisteriopsis oxyclada,,0,1,,1,1,0,0,0,0,0,0,outro nuclear,,só outros locos
+angiospermas,Malpighiaceae,Banisteriopsis parviglandula,,0,1,,1,1,0,0,0,0,0,0,ETS,,só outros locos
+angiospermas,Malpighiaceae,Banisteriopsis prancei,,0,1,,1,1,0,0,0,0,0,0,outro nuclear,,só outros locos
+angiospermas,Malpighiaceae,Banisteriopsis schizoptera,,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Malpighiaceae,Banisteriopsis sellowiana,VU,0,2,,2,2,0,0,0,0,0,0,outro nuclear; outro plastidial,,só outros locos
+angiospermas,Malpighiaceae,Byrsonima altissima,,0,4,,4,4,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Malpighiaceae,Byrsonima densa,,0,4,,4,4,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Malpighiaceae,Byrsonima hatschbachii,VU,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Malpighiaceae,Camarea affinis,,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Malpighiaceae,Diplopterys amplectens,,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Malpighiaceae,Diplopterys rondoniensis,,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Malpighiaceae,Galphimia platyphylla,,0,2,,2,2,0,0,0,0,0,0,outro nuclear; outro plastidial,,só outros locos
+angiospermas,Malpighiaceae,Glicophyllum fimbripetalum,,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Malpighiaceae,Glicophyllum longibracteatum,,0,1,,1,1,0,0,0,0,0,0,ETS,,só outros locos
+angiospermas,Malpighiaceae,Glicophyllum maranhamense,,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Malpighiaceae,Heteropterys glazioviana,,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Malpighiaceae,Mascagnia schunkei,,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Malpighiaceae,Mascagnia strigulosa,,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Malpighiaceae,Niedenzuella poeppigiana,,0,1,,1,1,0,0,0,0,0,0,ETS,,só outros locos
+angiospermas,Malpighiaceae,Peixotoa bahiana,CR,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Malpighiaceae,Peixotoa jussieuana,,0,1,,1,1,0,0,0,0,0,0,ETS,,só outros locos
+angiospermas,Malpighiaceae,Peixotoa tomentosa,,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Malpighiaceae,Stigmaphyllon acuminatum,,0,1,,1,1,0,0,0,0,0,0,ETS,,só outros locos
+angiospermas,Malpighiaceae,Stigmaphyllon alternifolium,,0,1,,1,1,0,0,0,0,0,0,ETS,,só outros locos
+angiospermas,Malpighiaceae,Stigmaphyllon arenicola,,0,1,,1,1,0,0,0,0,0,0,ETS,,só outros locos
+angiospermas,Malpighiaceae,Stigmaphyllon bonariense,,0,1,,1,1,0,0,0,0,0,0,ETS,,só outros locos
+angiospermas,Malpighiaceae,Stigmaphyllon cavernulosum,,0,1,,1,1,0,0,0,0,0,0,ETS,,só outros locos
+angiospermas,Malpighiaceae,Stigmaphyllon gayanum,,0,1,,1,1,0,0,0,0,0,0,ETS,,só outros locos
+angiospermas,Malpighiaceae,Stigmaphyllon hatschbachii,,0,1,,1,1,0,0,0,0,0,0,ETS,,só outros locos
+angiospermas,Malpighiaceae,Stigmaphyllon jatrophifolium,,0,1,,1,1,0,0,0,0,0,0,ETS,,só outros locos
+angiospermas,Malpighiaceae,Stigmaphyllon lalandianum,,0,1,,1,1,0,0,0,0,0,0,ETS,,só outros locos
+angiospermas,Malpighiaceae,Stigmaphyllon puberulum,,0,1,,1,1,0,0,0,0,0,0,ETS,,só outros locos
+angiospermas,Malpighiaceae,Stigmaphyllon tomentosum,,0,1,,1,1,0,0,0,0,0,0,ETS,,só outros locos
+angiospermas,Malpighiaceae,Stigmaphyllon urenifolium,,0,1,,1,1,0,0,0,0,0,0,ETS,,só outros locos
+angiospermas,Malpighiaceae,Stigmaphyllon vitifolium,CR,0,1,,1,1,0,0,0,0,0,0,ETS,,só outros locos
+angiospermas,Malpighiaceae,Thryallis parviflora,EN,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Malvaceae,Ayenia blanchetiana,,0,1,,1,1,0,0,0,1,0,0,outro plastidial,,só o espaçador trnL-trnF
+angiospermas,Malvaceae,Cavanillesia umbellata,,0,5,,5,5,0,0,0,0,0,0,ETS,,só outros locos
+angiospermas,Malvaceae,Ceiba glaziovii,,0,2,,2,2,0,0,0,0,0,0,ETS; outro plastidial,,só outros locos
+angiospermas,Malvaceae,Corchorus argutus,,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Malvaceae,Eriotheca globosa,,0,6,,6,6,0,0,0,0,0,0,outro plastidial; ETS,,só outros locos
+angiospermas,Malvaceae,Herissantia tiubae,,0,2,,2,2,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Malvaceae,Mollia speciosa,,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Malvaceae,Pachira tocantina,EN,0,1,,1,1,0,0,0,0,0,0,ETS,,só outros locos
+angiospermas,Malvaceae,Pavonia alnifolia,,0,2,,2,2,1,0,1,0,0,0,outro plastidial,,só matK-like ou rbcL-like
+angiospermas,Malvaceae,Pavonia angustipetala,,0,2,,2,2,1,0,1,0,0,0,outro plastidial,,só matK-like ou rbcL-like
+angiospermas,Malvaceae,Pavonia boisiana,,0,1,,1,1,0,0,0,0,0,0,ETS,,só outros locos
+angiospermas,Malvaceae,Pavonia calyculosa,,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Malvaceae,Pavonia gerleniae,CR,0,2,,2,2,1,0,1,0,0,0,outro plastidial,,só matK-like ou rbcL-like
+angiospermas,Malvaceae,Pavonia goetheoides,EN,0,2,,2,2,1,0,1,0,0,0,outro plastidial,,só matK-like ou rbcL-like
+angiospermas,Malvaceae,Pavonia hastata,,0,7,,7,7,0,0,0,0,0,0,outro nuclear; outro plastidial,,só outros locos
+angiospermas,Malvaceae,Pavonia humifusa,,0,2,,2,2,1,0,1,0,0,0,outro plastidial,,só matK-like ou rbcL-like
+angiospermas,Malvaceae,Pavonia luetzelburgii,,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Malvaceae,Pavonia macrobracteolata,CR,0,2,,2,2,1,0,1,0,0,0,outro plastidial,,só matK-like ou rbcL-like
+angiospermas,Malvaceae,Pavonia malacophylla,,0,4,,4,4,1,0,1,0,0,0,outro plastidial; ETS,,só matK-like ou rbcL-like
+angiospermas,Malvaceae,Pavonia morii,EN,0,2,,2,2,1,0,1,0,0,0,outro plastidial,,só matK-like ou rbcL-like
+angiospermas,Malvaceae,Pavonia paucidentata,,0,2,,2,2,1,0,1,0,0,0,outro plastidial,,só matK-like ou rbcL-like
+angiospermas,Malvaceae,Pavonia pilifera,,0,2,,2,2,1,0,1,0,0,0,outro plastidial,,só matK-like ou rbcL-like
+angiospermas,Malvaceae,Pavonia stipularis,CR,0,2,,2,2,1,0,1,0,0,0,outro plastidial,,só matK-like ou rbcL-like
+angiospermas,Malvaceae,Pavonia varians,,0,2,,2,2,1,0,1,0,0,0,outro plastidial,,só matK-like ou rbcL-like
+angiospermas,Malvaceae,Peltaea surumuensis,,0,1,,1,1,0,0,0,0,0,0,ETS,,só outros locos
+angiospermas,Malvaceae,Phragmocarpidium heringeri,,0,3,,3,3,1,0,1,0,0,0,outro plastidial,,só matK-like ou rbcL-like
+angiospermas,Malvaceae,Pseudobombax argentinum,,0,1,,1,1,0,0,0,0,0,0,ETS,,só outros locos
+angiospermas,Malvaceae,Pseudobombax pulchellum,,0,1,,1,1,0,0,0,0,0,0,ETS,,só outros locos
+angiospermas,Malvaceae,Sida aggregata,,0,2,,2,2,0,0,0,0,0,0,ITS1 ou 5.8S,,só outros locos
+angiospermas,Malvaceae,Sida odorata,,0,1,,1,1,0,0,0,0,0,0,ITS1 ou 5.8S,,só outros locos
+angiospermas,Malvaceae,Theobroma asperum,,0,7,,7,7,0,0,0,0,0,0,outro nuclear; mitocondrial,,só outros locos
+angiospermas,Malvaceae,Theobroma glaucum,,0,4,,4,4,0,0,0,0,0,0,outro nuclear,,só outros locos
+angiospermas,Malvaceae,Theobroma kanukuense,,0,7,,7,7,0,0,0,0,0,0,outro nuclear; outro plastidial,,só outros locos
+angiospermas,Malvaceae,Theobroma mariae,,0,5,,5,5,0,0,0,0,0,0,outro nuclear,,só outros locos
+angiospermas,Malvaceae,Theobroma nycterodendron,,0,6,,6,6,0,0,0,0,0,0,outro nuclear,,só outros locos
+angiospermas,Marantaceae,Goeppertia burle-marxii,,0,1,,1,1,0,0,0,0,0,0,mRNA ou transcrito,,só outros locos
+angiospermas,Marantaceae,Goeppertia cylindrica,,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Marantaceae,Goeppertia poeppigiana,,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Marantaceae,Koernickanthe orbiculata,,0,2,,2,2,0,0,0,1,0,0,outro plastidial,,só o espaçador trnL-trnF
+angiospermas,Marantaceae,Maranta furcata,,0,2,,2,2,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Marantaceae,Maranta polystachya,,0,2,,2,2,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Marantaceae,Maranta sobolifera,,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Marantaceae,Stromanthe schottiana,,0,2,,2,2,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Marcgraviaceae,Marcgravia maguirei,,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Marcgraviaceae,Marcgraviastrum mixtum,,0,4,,4,4,0,0,0,0,0,0,mitocondrial; outro plastidial,,só outros locos
+angiospermas,Melastomataceae,Adelobotrys klugii,,0,1,,1,1,0,0,0,0,0,0,ITS1 ou 5.8S,,só outros locos
+angiospermas,Melastomataceae,Adelobotrys tessmannii,,0,3,,3,3,0,0,0,0,0,0,outro plastidial; outro nuclear,,só outros locos
+angiospermas,Melastomataceae,Bertolonia cuspidata,,0,4,,4,4,0,0,0,0,0,0,outro plastidial; ETS; outro nuclear,,só outros locos
+angiospermas,Melastomataceae,Bertolonia linearifolia,,0,2,,2,2,0,0,0,0,0,0,ETS; outro plastidial,,só outros locos
+angiospermas,Melastomataceae,Cambessedesia striatella,,0,2,,2,2,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Melastomataceae,Chaetogastra longipilosa,,0,1,,1,1,0,0,0,0,0,0,ETS,,só outros locos
+angiospermas,Melastomataceae,Chaetogastra paratropica,,0,4,,4,4,0,0,0,0,0,0,outro plastidial; ETS,,só outros locos
+angiospermas,Melastomataceae,Chaetogastra riograndensis,,0,4,,4,4,0,0,0,0,0,0,outro plastidial; ETS; outro nuclear,,só outros locos
+angiospermas,Melastomataceae,Chaetogastra simplicicaulis,,0,2,,2,2,0,0,0,0,0,0,ETS; outro plastidial,,só outros locos
+angiospermas,Melastomataceae,Chaetogastra violacea,,0,4,,4,4,0,0,0,0,0,0,outro plastidial; ETS; outro nuclear,,só outros locos
+angiospermas,Melastomataceae,Clidemia tepuiensis,,0,2,,2,2,0,0,0,0,0,0,ETS; outro plastidial,,só outros locos
+angiospermas,Melastomataceae,Fritzschia edmundoi,EN,0,3,,3,3,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Melastomataceae,Leandra blanchetiana,,0,4,,4,4,0,0,0,0,0,0,outro plastidial; ETS; outro nuclear,,só outros locos
+angiospermas,Melastomataceae,Leandra euphorbioides,,0,2,,2,2,0,0,0,0,0,0,ETS; outro nuclear,,só outros locos
+angiospermas,Melastomataceae,Leandra heteroporata,,0,2,,2,2,0,0,0,0,0,0,ETS; outro nuclear,,só outros locos
+angiospermas,Melastomataceae,Leandra maguirei,,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Melastomataceae,Leandra paulina,,0,3,,3,3,0,0,0,0,0,0,outro plastidial; outro nuclear,,só outros locos
+angiospermas,Melastomataceae,Loricalepis duckei,,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Melastomataceae,Marcetia unguiculata,,0,4,,4,4,0,0,0,0,0,0,outro plastidial; ETS,,só outros locos
+angiospermas,Melastomataceae,Miconia dura,,0,5,,5,5,0,0,0,0,0,0,outro plastidial; ETS,,só outros locos
+angiospermas,Melastomataceae,Miconia lucenae,,0,2,,2,2,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Melastomataceae,Miconia nordestina,,0,9,,9,9,0,0,0,0,0,0,outro nuclear; ETS,,só outros locos
+angiospermas,Melastomataceae,Miconia roraimensis,,0,3,,3,3,0,0,0,0,0,0,ETS; ITS1 ou 5.8S; outro plastidial,,só outros locos
+angiospermas,Melastomataceae,Miconia schwackei,,0,1,,1,1,0,0,0,0,0,0,mRNA ou transcrito,,só outros locos
+angiospermas,Melastomataceae,Miconia subsimplex,,0,2,,2,2,0,0,0,0,0,0,ETS,,só outros locos
+angiospermas,Melastomataceae,Microlicia giuliettiana,,0,3,,3,3,0,0,0,0,0,0,ETS; outro nuclear; outro plastidial,,só outros locos
+angiospermas,Melastomataceae,Microlicia mucugensis,EN,0,2,,2,2,0,0,0,0,0,0,ETS; ITS1 ou 5.8S,,só outros locos
+angiospermas,Melastomataceae,Microlicia polychaeta,,0,1,,1,1,0,0,0,0,0,0,ETS,,só outros locos
+angiospermas,Melastomataceae,Microlicia trembleyiformis,,0,2,,2,2,0,0,0,0,0,0,ETS; ITS1 ou 5.8S,,só outros locos
+angiospermas,Melastomataceae,Mouriri angulicosta,,0,3,,3,3,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Melastomataceae,Mouriri collocarpa,,0,4,,4,4,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Melastomataceae,Mouriri nervosa,,0,3,,3,3,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Melastomataceae,Noterophila limnobios,,0,2,,2,2,0,0,0,0,0,0,ETS; outro plastidial,,só outros locos
+angiospermas,Melastomataceae,Pleroma collinum,,0,1,,1,1,0,0,0,0,0,0,ETS,,só outros locos
+angiospermas,Melastomataceae,Pleroma hatschbachii,,0,302,,302,302,0,0,0,0,0,0,outro plastidial; microssatélite,,só outros locos
+angiospermas,Melastomataceae,Pseudoernestia cordifolia,,0,3,,3,3,0,0,0,0,0,0,ETS; mRNA ou transcrito; outro plastidial,,só outros locos
+angiospermas,Melastomataceae,Tibouchina aegopogon,,0,3,,3,3,0,0,0,0,0,0,ETS; outro plastidial,,só outros locos
+angiospermas,Melastomataceae,Trembleya altoparaisensis,,0,1,,1,1,0,0,0,0,0,0,ETS,,só outros locos
+angiospermas,Meliaceae,Guarea anomala,,0,1,,1,1,0,0,0,0,0,0,ITS1 ou 5.8S,,só outros locos
+angiospermas,Meliaceae,Guarea blanchetii,,0,4,,4,4,0,0,0,0,0,0,ITS1 ou 5.8S; outro plastidial,,só outros locos
+angiospermas,Meliaceae,Guarea carapoides,,0,1,,1,1,0,0,0,0,0,0,ITS1 ou 5.8S,,só outros locos
+angiospermas,Meliaceae,Guarea cristata,,0,2,,2,2,0,0,0,0,0,0,ITS1 ou 5.8S,,só outros locos
+angiospermas,Meliaceae,Guarea ecuadoriensis,,0,1,,1,1,0,0,0,0,0,0,ITS1 ou 5.8S,,só outros locos
+angiospermas,Meliaceae,Guarea fistulosa,,0,2,,2,2,0,0,0,0,0,0,ITS1 ou 5.8S; outro plastidial,,só outros locos
+angiospermas,Meliaceae,Guarea gomma,,0,5,,5,5,0,0,0,0,0,0,outro plastidial; ITS1 ou 5.8S,,só outros locos
+angiospermas,Meliaceae,Guarea gracilis,VU,0,1,,1,1,0,0,0,0,0,0,ITS1 ou 5.8S,,só outros locos
+angiospermas,Meliaceae,Guarea guentheri,,0,1,,1,1,0,0,0,0,0,0,ITS1 ou 5.8S,,só outros locos
+angiospermas,Meliaceae,Guarea michel-moddei,,0,1,,1,1,0,0,0,0,0,0,ITS1 ou 5.8S,,só outros locos
+angiospermas,Meliaceae,Guarea pendula,,0,1,,1,1,0,0,0,0,0,0,ITS1 ou 5.8S,,só outros locos
+angiospermas,Meliaceae,Guarea pubescens,,0,6,,6,6,0,0,0,0,0,0,outro plastidial; ITS1 ou 5.8S,,só outros locos
+angiospermas,Meliaceae,Guarea purusana,,0,2,,2,2,0,0,0,0,0,0,ITS1 ou 5.8S; outro plastidial,,só outros locos
+angiospermas,Meliaceae,Guarea sprucei,EN,0,1,,1,1,0,0,0,0,0,0,ITS1 ou 5.8S,,só outros locos
+angiospermas,Meliaceae,Guarea velutina,,0,1,,1,1,0,0,0,0,0,0,ITS1 ou 5.8S,,só outros locos
+angiospermas,Meliaceae,Guarea zepivae,,0,1,,1,1,0,0,0,0,0,0,ITS1 ou 5.8S,,só outros locos
+angiospermas,Menispermaceae,Anomospermum steyermarkii,,0,1,,1,1,0,0,0,0,0,0,ITS1 ou 5.8S,,só outros locos
+angiospermas,Menispermaceae,Odontocarya amazonum,,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Menispermaceae,Sciadotenia brachypoda,,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Moraceae,Ficus amazonica,,0,2,,2,2,0,0,0,0,0,0,outro nuclear,,só outros locos
+angiospermas,Moraceae,Ficus mariae,,0,3,,3,3,0,0,0,0,0,0,outro nuclear; ETS,,só outros locos
+angiospermas,Moraceae,Ficus pakkensis,VU,0,1,,1,1,0,0,0,0,0,0,outro nuclear,,só outros locos
+angiospermas,Moraceae,Sorocea steinbachii,,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Myristicaceae,Iryanthera ulei,,0,2,,2,2,0,0,0,0,0,0,outro nuclear,,só outros locos
+angiospermas,Myristicaceae,Otoba glycycarpa,,0,81,,81,81,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Myrtaceae,Eugenia densiracemosa,,0,3,,3,3,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Myrtaceae,Eugenia exaltata,,0,4,,4,4,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Myrtaceae,Eugenia gongylocarpa,,0,3,,3,3,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Myrtaceae,Eugenia membranifolia,VU,0,4,,4,4,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Myrtaceae,Eugenia sparsa,,0,4,,4,4,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Myrtaceae,Myrcia cardiaca,,0,3,,3,3,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Myrtaceae,Myrcia raminfinita,,0,2,,2,2,0,0,0,0,0,0,ETS; outro plastidial,,só outros locos
+angiospermas,Myrtaceae,Myrcia subacuminata,,0,2,,2,2,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Myrtaceae,Myrcia trimera,,0,2,,2,2,0,0,0,0,0,0,ETS; outro plastidial,,só outros locos
+angiospermas,Myrtaceae,Plinia espinhacensis,EN,0,4,,4,4,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Myrtaceae,Psidium grazielae,EN,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Myrtaceae,Psidium kennedyanum,,0,2,,2,2,0,0,0,0,0,0,ETS; outro plastidial,,só outros locos
+angiospermas,Myrtaceae,Psidium minutiflorum,,0,1,,1,1,0,0,0,0,0,0,ETS,,só outros locos
+angiospermas,Myrtaceae,Psidium ovale,,0,1,,1,1,0,0,0,0,0,0,ETS,,só outros locos
+angiospermas,Myrtaceae,Psidium riparium,,0,1,,1,1,0,0,0,0,0,0,ETS,,só outros locos
+angiospermas,Myrtaceae,Psidium striatulum,,0,1,,1,1,0,0,0,0,0,0,ETS,,só outros locos
+angiospermas,Nyctaginaceae,Guapira venosa,,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Nymphaeaceae,Nymphaea prolifera,,0,21,,21,21,0,0,0,0,0,0,mRNA ou transcrito; outro nuclear,,só outros locos
+angiospermas,Ochnaceae,Ouratea decagyna,,0,4,,4,4,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Orchidaceae,Acianthera purpureoviolacea,,0,1,,1,1,0,0,0,0,0,0,outro nuclear,,só outros locos
+angiospermas,Orchidaceae,Buchtienia nitida,,0,3,,3,3,0,0,0,0,0,0,rDNA 18S/26S; ITS1 ou 5.8S,,só outros locos
+angiospermas,Orchidaceae,Bulbophyllum involutum,,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Orchidaceae,Cleistes elongata,,0,3,,3,3,0,0,0,0,0,0,rDNA 18S/26S; ITS1 ou 5.8S,,só outros locos
+angiospermas,Orchidaceae,Coryanthes mastersiana,,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Orchidaceae,Cyrtopodium eugenii,,0,1,,1,1,0,0,0,0,0,0,outro nuclear,,só outros locos
+angiospermas,Orchidaceae,Cyrtopodium gigas,,0,1,,1,1,0,0,0,0,0,0,outro nuclear,,só outros locos
+angiospermas,Orchidaceae,Cyrtopodium holstii,,0,4,,4,4,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Orchidaceae,Cyrtopodium virescens,,0,4,,4,4,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Orchidaceae,Epistephium laxiflorum,,0,3,,3,3,0,0,0,0,0,0,rDNA 18S/26S; ITS1 ou 5.8S,,só outros locos
+angiospermas,Orchidaceae,Gomesa albinoi,,0,3,,3,3,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Orchidaceae,Gomesa bicornuta,,0,3,,3,3,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Orchidaceae,Gomesa brieniana,,0,3,,3,3,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Orchidaceae,Gomesa gutfreundiana,,0,3,,3,3,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Orchidaceae,Gomesa leinigii,,0,3,,3,3,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Orchidaceae,Gomesa nitida,,0,3,,3,3,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Orchidaceae,Gomesa ouricanensis,,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Orchidaceae,Gomesa pabstii,,0,3,,3,3,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Orchidaceae,Gomesa polyodonta,,0,3,,3,3,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Orchidaceae,Gomesa riograndensis,,0,2,,2,2,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Orchidaceae,Gomesa uhlii,,0,3,,3,3,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Orchidaceae,Gomesa velteniana,,0,3,,3,3,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Orchidaceae,Laelia vandenbergiana,,0,2,,2,2,0,0,0,0,0,0,ITS1 ou 5.8S; outro plastidial,,só outros locos
+angiospermas,Orchidaceae,Masdevallia wendlandiana,,0,19,,19,19,0,0,0,0,0,0,mRNA ou transcrito,,só outros locos
+angiospermas,Orchidaceae,Microchilus hylibates,,0,3,,3,3,0,0,0,0,0,0,rDNA 18S/26S; ITS1 ou 5.8S,,só outros locos
+angiospermas,Orchidaceae,Palmorchis sobralioides,,0,3,,3,3,0,0,0,0,0,0,rDNA 18S/26S; ITS1 ou 5.8S,,só outros locos
+angiospermas,Orchidaceae,Phragmipedium vittatum,VU,0,3,,3,3,0,0,0,0,0,0,rDNA 18S/26S; ITS1 ou 5.8S,,só outros locos
+angiospermas,Orchidaceae,Prosthechea sururuana,,0,3,,3,3,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Orchidaceae,Psilochilus modestus,,0,2,,2,2,0,0,0,0,0,0,ITS1 ou 5.8S; rDNA 18S/26S,,só outros locos
+angiospermas,Orchidaceae,Triphora uniflora,,0,3,,3,3,0,0,0,0,0,0,rDNA 18S/26S; ITS1 ou 5.8S,,só outros locos
+angiospermas,Orobanchaceae,Agalinis nana,EN,0,2,,2,2,0,0,0,0,0,0,genoma; outro nuclear,,só outros locos
+angiospermas,Orobanchaceae,Agalinis ramosissima,,0,1,,1,1,0,0,0,0,0,0,outro nuclear,,só outros locos
+angiospermas,Orobanchaceae,Melasma rhinanthoides,,0,2,,2,2,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Oxalidaceae,Oxalis pilulifera,,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Passifloraceae,Passiflora variolata,,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Phyllanthaceae,Amanoa congesta,,0,4,,4,4,0,0,0,0,0,0,mRNA ou transcrito,,só outros locos
+angiospermas,Phyllanthaceae,Amanoa guianensis,,0,4,,4,4,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Phyllanthaceae,Phyllanthus augustinii,,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Phyllanthaceae,Phyllanthus lilliputianus,,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Picramniaceae,Picramnia ferrea,VU,1,0,,0,0,0,0,0,0,0,0,,atpF-atpH; rpoB,"só BOLD, outros locos"
+angiospermas,Piperaceae,Manekia obtusa,,0,11,,11,11,0,0,0,0,0,0,outro plastidial; ITS1 ou 5.8S,,só outros locos
+angiospermas,Piperaceae,Piper bradei,,0,1,,1,1,0,0,0,0,0,0,outro nuclear,,só outros locos
+angiospermas,Piperaceae,Piper costatum,,0,1,,1,1,0,0,0,0,0,0,outro nuclear,,só outros locos
+angiospermas,Piperaceae,Piper erectipilum,,0,1,,1,1,0,0,0,0,0,0,outro nuclear,,só outros locos
+angiospermas,Piperaceae,Piper vellosoi,,0,1,,1,1,0,0,0,0,0,0,outro nuclear,,só outros locos
+angiospermas,Plantaginaceae,Angelonia pratensis,EN,0,1,,1,1,0,0,0,0,0,0,ITS1 ou 5.8S,,só outros locos
+angiospermas,Plantaginaceae,Bacopa congesta,,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Plantaginaceae,Bacopa gracilis,,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Poaceae,Acroceras excavatum,,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Poaceae,Aemulanthus decumbens,,0,2,,2,2,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Poaceae,Alvimia auriculata,,0,5,,5,5,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Poaceae,Alvimia gracilis,,0,7,,7,7,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Poaceae,Anthaenantiopsis fiebrigii,CR,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Poaceae,Apochloa animara,,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Poaceae,Apochloa chnoodes,,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Poaceae,Apochloa cipoensis,,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Poaceae,Apochloa lorea,,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Poaceae,Apochloa molinioides,,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Poaceae,Apochloa poliophylla,,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Poaceae,Apochloa subtiramulosa,,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Poaceae,Apoclada simplex,EN,0,10,,10,10,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Poaceae,Aristida constricta,CR,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Poaceae,Aristida pallens,,0,1,,1,1,0,0,0,0,0,0,genoma,,só outros locos
+angiospermas,Poaceae,Arthropogon filifolius,,0,2,,2,2,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Poaceae,Arundoclaytonia dissimilis,,0,3,,3,3,0,0,0,0,0,0,outro plastidial; outro nuclear,,só outros locos
+angiospermas,Poaceae,Athroostachys capitata,,0,8,,8,8,0,0,0,0,0,0,outro plastidial; genoma,,só outros locos
+angiospermas,Poaceae,Athroostachys shepherdiana,,0,7,,7,7,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Poaceae,Atractantha aureolanata,,0,7,,7,7,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Poaceae,Atractantha cardinalis,,0,7,,7,7,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Poaceae,Atractantha falcata,,0,2,,2,2,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Poaceae,Atractantha radiata,,0,13,,13,13,0,0,0,0,0,0,outro plastidial; genoma,,só outros locos
+angiospermas,Poaceae,Atractantha shepherdiana,,0,7,,7,7,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Poaceae,Aulonemia amplissima,,0,11,,11,11,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Poaceae,Aulonemia aristulata,,0,19,,19,19,0,0,0,0,0,0,microssatélite; outro plastidial,,só outros locos
+angiospermas,Poaceae,Aulonemia cincta,,0,6,,6,6,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Poaceae,Aulonemia deflexa,,0,7,,7,7,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Poaceae,Aulonemia lanciflora,,0,7,,7,7,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Poaceae,Aulonemia prolifera,,0,7,,7,7,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Poaceae,Aulonemia radiata,,0,7,,7,7,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Poaceae,Aulonemia setigera,,0,7,,7,7,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Poaceae,Aulonemia setosa,,0,7,,7,7,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Poaceae,Aulonemia soderstromii,,0,7,,7,7,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Poaceae,Aulonemia xerophylla,,0,7,,7,7,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Poaceae,Axonopus conduplicatus,,0,2,,2,2,0,0,0,0,0,0,ETS; outro plastidial,,só outros locos
+angiospermas,Poaceae,Axonopus hirsutus,,0,2,,2,2,0,0,0,0,0,0,ETS; outro plastidial,,só outros locos
+angiospermas,Poaceae,Axonopus oiapocensis,,0,1,,1,1,0,0,0,0,0,0,ETS,,só outros locos
+angiospermas,Poaceae,Axonopus pellitus,,0,2,,2,2,0,0,0,0,0,0,ETS; outro plastidial,,só outros locos
+angiospermas,Poaceae,Axonopus pennellii,,0,2,,2,2,0,0,0,0,0,0,ETS; outro plastidial,,só outros locos
+angiospermas,Poaceae,Axonopus senescens,,0,1,,1,1,0,0,0,0,0,0,ETS,,só outros locos
+angiospermas,Poaceae,Axonopus triglochinoides,,0,1,,1,1,0,0,0,0,0,0,ETS,,só outros locos
+angiospermas,Poaceae,Bothriochloa exaristata,,0,12,,12,12,0,0,0,0,0,0,outro nuclear,,só outros locos
+angiospermas,Poaceae,Bromidium hygrometricum,,0,8,,8,8,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Poaceae,Bromus auleticus,,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Poaceae,Cambajuva ulei,EN,0,7,,7,7,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Poaceae,Canastra aristella,,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Poaceae,Chusquea bradei,,0,7,,7,7,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Poaceae,Chusquea microphylla,,0,5,,5,5,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Poaceae,Chusquea tenella,,0,5,,5,5,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Poaceae,Chusquea windischii,,0,5,,5,5,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Poaceae,Cnidochloa longipedicellata,,0,2,,2,2,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Poaceae,Colanthelia cingulata,,0,7,,7,7,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Poaceae,Colanthelia distans,,0,4,,4,4,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Poaceae,Colanthelia intermedia,,0,8,,8,8,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Poaceae,Colanthelia kinoshitae,,0,7,,7,7,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Poaceae,Colanthelia longipetiolata,,0,7,,7,7,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Poaceae,Colanthelia secundiflora,,0,3,,3,3,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Poaceae,Colanthelia sparsiflora,,0,5,,5,5,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Poaceae,Coleataenia scabrida,,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Poaceae,Coleataenia stenodes,,0,4,,4,4,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Poaceae,Cyphonanthus discrepans,,0,2,,2,2,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Poaceae,Danthonia cirrata,EN,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Poaceae,Dichanthelium stigmosum,,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Poaceae,Dichanthelium superatum,,0,2,,2,2,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Poaceae,Drakkaria venezuelae,,0,2,,2,2,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Poaceae,Eremitis linearifolia,,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Poaceae,Eremocaulon asymmetricum,,0,2,,2,2,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Poaceae,Eriochrysis holcoides,,0,11,,11,11,0,0,0,0,0,0,outro nuclear,,só outros locos
+angiospermas,Poaceae,Eriochrysis warmingiana,,0,4,,4,4,0,0,0,0,0,0,outro nuclear,,só outros locos
+angiospermas,Poaceae,Filgueirasia arenicola,,0,5,,5,5,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Poaceae,Filgueirasia cannavieira,,0,7,,7,7,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Poaceae,Glaziophyton mirabile,EN,0,11,,11,11,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Poaceae,Guadua calderoniana,,0,2,,2,2,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Poaceae,Guadua paraguayana,,0,1,,1,1,0,0,0,0,0,0,mRNA ou transcrito,,só outros locos
+angiospermas,Poaceae,Guadua tagoara,,0,7,,7,7,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Poaceae,Gymnopogon burchellii,,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Poaceae,Hymenachne condensata,,0,5,,5,5,0,0,0,0,0,0,outro nuclear; outro plastidial,,só outros locos
+angiospermas,Poaceae,Hymenachne grandis,,0,7,,7,7,0,0,0,0,0,0,outro nuclear; outro plastidial,,só outros locos
+angiospermas,Poaceae,Hymenachne harleyi,,0,5,,5,5,0,0,0,0,0,0,outro nuclear; outro plastidial,,só outros locos
+angiospermas,Poaceae,Hymenachne leptachne,,0,5,,5,5,0,0,0,0,0,0,outro nuclear; outro plastidial,,só outros locos
+angiospermas,Poaceae,Hymenachne pernambucensis,,0,8,,8,8,0,0,0,0,0,0,outro nuclear; outro plastidial,,só outros locos
+angiospermas,Poaceae,Keratochlaena rigidifolia,,0,2,,2,2,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Poaceae,Merostachys annulifera,,0,8,,8,8,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Poaceae,Merostachys argyronema,,0,5,,5,5,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Poaceae,Merostachys brevigluma,,0,7,,7,7,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Poaceae,Merostachys burmanii,EN,0,7,,7,7,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Poaceae,Merostachys calderoniana,,0,7,,7,7,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Poaceae,Merostachys espessa,,0,7,,7,7,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Poaceae,Merostachys filgueirasii,,0,7,,7,7,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Poaceae,Merostachys fimbriolaminata,,0,7,,7,7,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Poaceae,Merostachys fischeriana,,0,7,,7,7,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Poaceae,Merostachys fistulosa,,0,7,,7,7,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Poaceae,Merostachys kunthii,,0,7,,7,7,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Poaceae,Merostachys lanata,,0,7,,7,7,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Poaceae,Merostachys leptophylla,,0,7,,7,7,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Poaceae,Merostachys medullosa,,0,7,,7,7,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Poaceae,Merostachys neesii,,0,14,,14,14,0,0,0,0,0,0,microssatélite; outro plastidial,,só outros locos
+angiospermas,Poaceae,Merostachys petiolata,,0,7,,7,7,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Poaceae,Merostachys pluriflora,,0,7,,7,7,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Poaceae,Merostachys procerrima,,0,7,,7,7,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Poaceae,Merostachys ramosa,,0,7,,7,7,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Poaceae,Merostachys riedeliana,,0,8,,8,8,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Poaceae,Merostachys rondoniensis,,0,3,,3,3,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Poaceae,Merostachys scandens,CR,0,7,,7,7,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Poaceae,Merostachys skvortzovii,,0,7,,7,7,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Poaceae,Merostachys speciosa,,0,7,,7,7,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Poaceae,Merostachys tatianae,,0,7,,7,7,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Poaceae,Merostachys ternata,,0,7,,7,7,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Poaceae,Merostachys ximenae,,0,5,,5,5,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Poaceae,Morronea trichidiachnis,,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Poaceae,Myriocladus virgatus,,0,4,,4,4,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Poaceae,Ocellochloa chapadensis,,0,4,,4,4,0,0,0,0,0,0,outro plastidial; ETS,,só outros locos
+angiospermas,Poaceae,Ocellochloa gardneri,,0,4,,4,4,0,0,0,0,0,0,outro plastidial; ETS,,só outros locos
+angiospermas,Poaceae,Ocellochloa latissima,,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Poaceae,Ocellochloa pulchella,,0,2,,2,2,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Poaceae,Ocellochloa rudis,,0,2,,2,2,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Poaceae,Oncorachis macrantha,,0,4,,4,4,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Poaceae,Otachyrium aquaticum,,0,5,,5,5,0,0,0,0,0,0,outro nuclear; outro plastidial,,só outros locos
+angiospermas,Poaceae,Otachyrium grandiflorum,,0,4,,4,4,0,0,0,0,0,0,outro nuclear; outro plastidial,,só outros locos
+angiospermas,Poaceae,Otachyrium inaequale,,0,11,,11,11,0,0,0,0,0,0,outro nuclear; outro plastidial,,só outros locos
+angiospermas,Poaceae,Otachyrium piligerum,EN,0,5,,5,5,0,0,0,0,0,0,outro nuclear; outro plastidial,,só outros locos
+angiospermas,Poaceae,Otachyrium pterygodium,,0,5,,5,5,0,0,0,0,0,0,outro nuclear; outro plastidial,,só outros locos
+angiospermas,Poaceae,Otachyrium seminudum,,0,7,,7,7,0,0,0,0,0,0,outro nuclear; outro plastidial,,só outros locos
+angiospermas,Poaceae,Panicum campestre,,0,5,,5,5,0,0,0,0,0,0,outro nuclear; outro plastidial,,só outros locos
+angiospermas,Poaceae,Panicum cayennense,,0,5,,5,5,0,0,0,0,0,0,outro nuclear; outro plastidial,,só outros locos
+angiospermas,Poaceae,Panicum gouinii,,0,13,,13,13,0,0,0,0,0,0,outro nuclear; outro plastidial,,só outros locos
+angiospermas,Poaceae,Panicum ligulare,,0,1,,1,1,0,0,0,0,0,0,mitocondrial,,só outros locos
+angiospermas,Poaceae,Panicum mystasipum,,0,16,,16,16,0,0,0,0,0,0,outro nuclear; outro plastidial,,só outros locos
+angiospermas,Poaceae,Panicum olyroides,,0,14,,14,14,0,0,0,0,0,0,outro nuclear; outro plastidial,,só outros locos
+angiospermas,Poaceae,Panicum pedersenii,,0,17,,17,17,0,0,0,0,0,0,outro nuclear; outro plastidial; ETS,,só outros locos
+angiospermas,Poaceae,Panicum stramineum,,0,13,,13,13,0,0,0,0,0,0,outro nuclear; outro plastidial,,só outros locos
+angiospermas,Poaceae,Panicum tricholaenoides,,0,53,,53,53,0,0,0,0,0,0,outro nuclear; outro plastidial,,só outros locos
+angiospermas,Poaceae,Panicum venezuelae,,0,2,,2,2,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Poaceae,Pappophorum krapovickasii,,0,1,,1,1,0,0,0,0,0,0,outro nuclear,,só outros locos
+angiospermas,Poaceae,Parodiolyra lateralis,,0,7,,7,7,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Poaceae,Parodiophyllochloa pantricha,,0,2,,2,2,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Poaceae,Parodiophyllochloa rhizogona,,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Poaceae,Paspalum biaristatum,CR,0,4,,4,4,0,0,0,0,0,0,outro plastidial; ETS,,só outros locos
+angiospermas,Poaceae,Paspalum cinerascens,,0,4,,4,4,0,0,0,0,0,0,outro plastidial; ETS,,só outros locos
+angiospermas,Poaceae,Paspalum clavuliferum,,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Poaceae,Paspalum corcovadense,,0,2,,2,2,0,0,0,0,0,0,ETS; outro plastidial,,só outros locos
+angiospermas,Poaceae,Paspalum cordatum,,0,4,,4,4,0,0,0,0,0,0,outro plastidial; ETS,,só outros locos
+angiospermas,Poaceae,Paspalum ekmanianum,,0,5,,5,5,0,0,0,0,0,0,outro plastidial; ETS,,só outros locos
+angiospermas,Poaceae,Paspalum gardnerianum,,0,4,,4,4,0,0,0,0,0,0,outro plastidial; ETS,,só outros locos
+angiospermas,Poaceae,Paspalum geminiflorum,,0,5,,5,5,0,0,0,0,0,0,outro plastidial; ETS,,só outros locos
+angiospermas,Poaceae,Paspalum heterotrichon,,0,5,,5,5,0,0,0,0,0,0,outro plastidial; ETS,,só outros locos
+angiospermas,Poaceae,Paspalum hyalinum,,0,4,,4,4,0,0,0,0,0,0,outro plastidial; ETS,,só outros locos
+angiospermas,Poaceae,Paspalum lanciflorum,,0,4,,4,4,0,0,0,0,0,0,outro plastidial; ETS,,só outros locos
+angiospermas,Poaceae,Paspalum ligulare,,0,6,,6,6,0,0,0,0,0,0,outro plastidial; ETS,,só outros locos
+angiospermas,Poaceae,Paspalum longiaristatum,VU,0,4,,4,4,0,0,0,0,0,0,outro plastidial; ETS,,só outros locos
+angiospermas,Poaceae,Paspalum macranthecium,,0,4,,4,4,0,0,0,0,0,0,outro plastidial; ETS,,só outros locos
+angiospermas,Poaceae,Paspalum maritimum,,0,4,,4,4,0,0,0,0,0,0,outro plastidial; ETS,,só outros locos
+angiospermas,Poaceae,Paspalum microstachyum,,0,5,,5,5,0,0,0,0,0,0,outro plastidial; ETS,,só outros locos
+angiospermas,Poaceae,Paspalum molle,,0,4,,4,4,0,0,0,0,0,0,outro plastidial; ETS,,só outros locos
+angiospermas,Poaceae,Paspalum oligostachyum,,0,4,,4,4,0,0,0,0,0,0,outro plastidial; ETS,,só outros locos
+angiospermas,Poaceae,Paspalum parviflorum,,0,5,,5,5,0,0,0,0,0,0,outro plastidial; ETS,,só outros locos
+angiospermas,Poaceae,Paspalum pectinatum,,0,3,,3,3,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Poaceae,Paspalum petilum,,0,4,,4,4,0,0,0,0,0,0,outro plastidial; ETS,,só outros locos
+angiospermas,Poaceae,Paspalum petrense,EN,0,4,,4,4,0,0,0,0,0,0,outro plastidial; ETS,,só outros locos
+angiospermas,Poaceae,Paspalum pulchellum,,0,4,,4,4,0,0,0,0,0,0,outro plastidial; ETS,,só outros locos
+angiospermas,Poaceae,Paspalum redondense,,0,7,,7,7,0,0,0,0,0,0,outro plastidial; ETS,,só outros locos
+angiospermas,Poaceae,Paspalum restingense,,0,4,,4,4,0,0,0,0,0,0,outro plastidial; mRNA ou transcrito,,só outros locos
+angiospermas,Poaceae,Paspalum robustum,,0,4,,4,4,0,0,0,0,0,0,outro plastidial; ETS,,só outros locos
+angiospermas,Poaceae,Paspalum scutatum,,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Poaceae,Paspalum subsesquiglume,,0,4,,4,4,0,0,0,0,0,0,outro plastidial; ETS,,só outros locos
+angiospermas,Poaceae,Paspalum thrasyoides,,0,4,,4,4,0,0,0,0,0,0,outro plastidial; ETS,,só outros locos
+angiospermas,Poaceae,Paspalum trinitense,,0,3,,3,3,0,0,0,0,0,0,outro plastidial; ETS,,só outros locos
+angiospermas,Poaceae,Paspalum wettsteinii,,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Poaceae,Pharus virescens,,0,7,,7,7,0,0,0,0,0,0,mRNA ou transcrito; outro nuclear,,só outros locos
+angiospermas,Poaceae,Quixiume radiata,,0,7,,7,7,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Poaceae,Renvoizea acicularifolia,,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Poaceae,Renvoizea durifolia,,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Poaceae,Renvoizea marauensis,,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Poaceae,Renvoizea restingae,,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Poaceae,Renvoizea sacciolepoides,,0,2,,2,2,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Poaceae,Renvoizea vaginiviscosa,,0,2,,2,2,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Poaceae,Rhipidocladum parviflorum,,0,7,,7,7,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Poaceae,Rugoloa hylaeica,,0,5,,5,5,0,0,0,0,0,0,outro nuclear; outro plastidial,,só outros locos
+angiospermas,Poaceae,Saccharum angustifolium,,0,43,,43,43,0,0,0,0,0,0,outro nuclear,,só outros locos
+angiospermas,Poaceae,Saccharum asperum,,0,32,,32,32,0,0,0,0,0,0,outro nuclear,,só outros locos
+angiospermas,Poaceae,Saccharum villosum,,0,75,,75,75,0,0,0,0,0,0,outro nuclear,,só outros locos
+angiospermas,Poaceae,Sacciolepis angustissima,,0,2,,2,2,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Poaceae,Sacciolepis myuros,,0,2,,2,2,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Poaceae,Setaria fiebrigii,,0,2,,2,2,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Poaceae,Setaria globulifera,,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Poaceae,Setaria hassleri,,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Poaceae,Setaria nicorae,,0,2,,2,2,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Poaceae,Setaria paucifolia,,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Poaceae,Setaria rosengurttii,,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Poaceae,Setaria scabrifolia,,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Poaceae,Setaria scandens,,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Poaceae,Setaria tenacissima,,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Poaceae,Setaria vaginata,,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Poaceae,Setaria vulpiseta,,0,2,,2,2,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Poaceae,Spheneria kegelii,,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Poaceae,Steinchisma spathellosum,,0,10,,10,10,0,0,0,0,0,0,outro nuclear; outro plastidial,,só outros locos
+angiospermas,Poaceae,Steinchisma stenophyllum,,0,6,,6,6,0,0,0,0,0,0,outro nuclear; outro plastidial,,só outros locos
+angiospermas,Poaceae,Stelanemia setigera,,0,7,,7,7,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Poaceae,Stelanemia setosa,,0,7,,7,7,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Poaceae,Steyermarkochloa angustifolia,,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Poaceae,Streptostachys lanciflora,,0,3,,3,3,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Poaceae,Trichanthecium auricomum,,0,2,,2,2,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Poaceae,Trichanthecium caaguazuense,,0,2,,2,2,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Poaceae,Trichanthecium distichophyllum,,0,2,,2,2,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Poaceae,Trichanthecium granuliferum,,0,2,,2,2,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Poaceae,Trichanthecium machrisiana,,0,2,,2,2,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Poaceae,Trichanthecium micranthum,,0,2,,2,2,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Poaceae,Trichanthecium nervosum,,0,2,,2,2,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Poaceae,Trichanthecium polycomum,,0,2,,2,2,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Poaceae,Trichanthecium pseudisachne,,0,2,,2,2,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Poaceae,Trichanthecium pyrularium,,0,2,,2,2,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Poaceae,Trichanthecium schwackeanum,,0,2,,2,2,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Poaceae,Trichanthecium wettsteinii,,0,2,,2,2,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Poaceae,Vianaea effusa,,0,7,,7,7,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Polygalaceae,Securidaca longifolia,,0,1,,1,1,0,0,0,1,0,0,outro plastidial,,só o espaçador trnL-trnF
+angiospermas,Polygonaceae,Coccoloba cereifera,EN,0,14,,14,14,0,0,0,0,0,0,microssatélite,,só outros locos
+angiospermas,Primulaceae,Clavija lancifolia,,0,3,,3,3,0,0,0,0,0,0,outro plastidial; rDNA 18S/26S,,só outros locos
+angiospermas,Rapateaceae,Monotrema bracteatum,,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Rapateaceae,Monotrema xyridoides,,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Rapateaceae,Rapatea circasiana,,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Rapateaceae,Saxofridericia inermis,,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Rapateaceae,Stegolepis ptaritepuiensis,,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Rubiaceae,Appunia tenuiflora,,0,1,,1,1,0,0,0,0,0,0,ETS,,só outros locos
+angiospermas,Rubiaceae,Botryarrhena pendula,,0,1,,1,1,0,0,0,1,0,0,outro plastidial,,só o espaçador trnL-trnF
+angiospermas,Rubiaceae,Denscantia cymosa,,0,2,,2,2,0,0,0,1,0,0,outro plastidial,,só o espaçador trnL-trnF
+angiospermas,Rubiaceae,Faramea porophylla,,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Rubiaceae,Faramea uniflora,,0,3,,3,3,0,0,0,1,0,0,outro plastidial; ETS,,só o espaçador trnL-trnF
+angiospermas,Rubiaceae,Faramea vidensis,,0,1,,1,1,0,0,0,0,0,0,ETS,,só outros locos
+angiospermas,Rubiaceae,Galianthe angustifolia,,0,1,,1,1,0,0,0,0,0,0,ETS,,só outros locos
+angiospermas,Rubiaceae,Galianthe gertii,,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Rubiaceae,Galianthe longisepala,,0,2,,2,2,0,0,0,0,0,0,ETS; outro plastidial,,só outros locos
+angiospermas,Rubiaceae,Galianthe parvula,,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Rubiaceae,Galium humile,,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Rubiaceae,Hexasepalum zappiae,,0,2,,2,2,0,0,0,1,0,0,ETS; outro nuclear,,só o espaçador trnL-trnF
+angiospermas,Rubiaceae,Mitracarpus hasslerianus,,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Rubiaceae,Psychotria brachyceras,,0,10,,10,10,0,0,0,0,0,0,mRNA ou transcrito,,só outros locos
+angiospermas,Rubiaceae,Psychotria cupularis,,0,3,,3,3,0,0,0,1,0,0,outro plastidial,,só o espaçador trnL-trnF
+angiospermas,Rubiaceae,Psychotria pichisensis,,0,2,,2,2,0,0,0,1,0,0,outro plastidial,,só o espaçador trnL-trnF
+angiospermas,Rubiaceae,Psychotria tenuinervis,EN,0,10,,10,10,0,0,0,0,0,0,outro nuclear,,só outros locos
+angiospermas,Rubiaceae,Retiniphyllum concolor,,0,2,,2,2,0,0,0,1,0,0,outro plastidial,,só o espaçador trnL-trnF
+angiospermas,Rubiaceae,Retiniphyllum laxiflorum,,0,1,,1,1,0,0,0,1,0,0,outro plastidial,,só o espaçador trnL-trnF
+angiospermas,Rubiaceae,Retiniphyllum maguirei,,0,2,,2,2,0,0,0,1,0,0,outro plastidial,,só o espaçador trnL-trnF
+angiospermas,Rubiaceae,Retiniphyllum secundiflorum,,0,2,,2,2,0,0,0,1,0,0,outro plastidial,,só o espaçador trnL-trnF
+angiospermas,Rubiaceae,Retiniphyllum speciosum,,0,2,,2,2,0,0,0,1,0,0,outro plastidial,,só o espaçador trnL-trnF
+angiospermas,Rubiaceae,Rudgea palicoureoides,VU,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Rubiaceae,Simira rubescens,,0,1,,1,1,0,0,0,1,0,0,outro plastidial,,só o espaçador trnL-trnF
+angiospermas,Rubiaceae,Sipanea wilson-brownei,,0,3,,3,3,0,0,0,2,0,0,outro plastidial,,só o espaçador trnL-trnF
+angiospermas,Rubiaceae,Spermacoce paganuccii,,0,3,,3,3,0,0,0,0,0,0,outro plastidial; ETS,,só outros locos
+angiospermas,Rubiaceae,Stachyarrhena harleyi,,0,1,,1,1,0,0,0,1,0,0,outro plastidial,,só o espaçador trnL-trnF
+angiospermas,Rubiaceae,Tapanhuacanga campinorum,,0,1,,1,1,0,0,0,0,0,0,ETS,,só outros locos
+angiospermas,Rubiaceae,Tapanhuacanga intermedia,,0,2,,2,2,0,0,0,0,0,0,ETS; outro nuclear,,só outros locos
+angiospermas,Rubiaceae,Tapanhuacanga itakangapyra,,0,3,,3,3,0,0,0,1,0,0,outro nuclear; ETS,,só o espaçador trnL-trnF
+angiospermas,Rubiaceae,Tocoyena arenicola,,0,3,,3,3,0,0,0,0,0,0,outro plastidial; ETS,,só outros locos
+angiospermas,Rubiaceae,Tocoyena foetida,,0,1,,1,1,0,0,0,0,0,0,ETS,,só outros locos
+angiospermas,Rubiaceae,Tocoyena guianensis,,0,4,,4,4,0,0,0,0,0,0,outro plastidial; ETS; outro nuclear,,só outros locos
+angiospermas,Rubiaceae,Tocoyena hispidula,,0,4,,4,4,0,0,0,0,0,0,outro plastidial; ETS; outro nuclear,,só outros locos
+angiospermas,Rubiaceae,Tocoyena neglecta,,0,4,,4,4,0,0,0,0,0,0,outro plastidial; ETS; outro nuclear,,só outros locos
+angiospermas,Rubiaceae,Tocoyena sellowiana,,0,3,,3,3,0,0,0,0,0,0,outro plastidial; outro nuclear,,só outros locos
+angiospermas,Rubiaceae,Tocoyena viscidula,,0,4,,4,4,0,0,0,0,0,0,outro plastidial; ETS; outro nuclear,,só outros locos
+angiospermas,Rutaceae,Zanthoxylum pentandrum,,0,3,,3,3,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Salicaceae,Abatia angeliana,VU,0,2,,2,2,0,0,0,1,0,0,outro plastidial,,só o espaçador trnL-trnF
+angiospermas,Sapindaceae,Paullinia bilobulata,,0,7,,7,7,0,0,0,0,0,0,outro nuclear; outro plastidial,,só outros locos
+angiospermas,Sapindaceae,Paullinia caloptera,,0,5,,5,5,0,0,0,0,0,0,outro nuclear; outro plastidial,,só outros locos
+angiospermas,Sapindaceae,Paullinia largifolia,,0,4,,4,4,0,0,0,0,0,0,outro nuclear; outro plastidial,,só outros locos
+angiospermas,Sapindaceae,Paullinia microneura,,0,6,,6,6,0,0,0,0,0,0,outro nuclear; outro plastidial,,só outros locos
+angiospermas,Sapindaceae,Paullinia selenoptera,,0,6,,6,6,0,0,0,0,0,0,outro nuclear; outro plastidial,,só outros locos
+angiospermas,Sapindaceae,Serjania fluminensis,EN,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Sapindaceae,Talisia furfuracea,,0,4,,4,4,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Sapindaceae,Talisia megaphylla,,0,4,,4,4,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Sapindaceae,Talisia mollis,,0,4,,4,4,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Schlegeliaceae,Schlegelia violacea,,0,2,,2,2,0,0,0,0,0,0,outro plastidial; rDNA 18S/26S,,só outros locos
+angiospermas,Scrophulariaceae,Buddleja cestriflora,,0,5,,5,5,0,0,0,0,0,0,outro nuclear; outro plastidial; mRNA ou transcrito,,só outros locos
+angiospermas,Scrophulariaceae,Buddleja elegans,,0,13,,13,13,0,0,0,0,0,0,outro nuclear; outro plastidial; ETS,,só outros locos
+angiospermas,Scrophulariaceae,Buddleja grandiflora,,0,5,,5,5,0,0,0,0,0,0,outro nuclear; outro plastidial; ETS,,só outros locos
+angiospermas,Scrophulariaceae,Buddleja kleinii,,0,6,,6,6,0,0,0,0,0,0,outro nuclear; outro plastidial; ETS,,só outros locos
+angiospermas,Scrophulariaceae,Buddleja longiflora,CR,0,4,,4,4,0,0,0,0,0,0,outro nuclear; ETS,,só outros locos
+angiospermas,Scrophulariaceae,Buddleja speciosissima,VU,0,7,,7,7,0,0,0,0,0,0,outro nuclear; ETS; outro plastidial,,só outros locos
+angiospermas,Scrophulariaceae,Buddleja stachyoides,,0,8,,8,8,0,0,0,0,0,0,outro nuclear; outro plastidial; ETS,,só outros locos
+angiospermas,Smilacaceae,Smilax brasiliensis,,0,17,,17,17,0,0,0,0,0,0,microssatélite,,só outros locos
+angiospermas,Smilacaceae,Smilax pilosa,,0,6,,6,6,0,0,0,0,0,0,outro nuclear; mitocondrial; rDNA 18S/26S,,só outros locos
+angiospermas,Solanaceae,Brunfelsia chiricaspi,,0,3,,3,3,0,0,0,1,0,0,outro plastidial; ITS1 ou 5.8S,,só o espaçador trnL-trnF
+angiospermas,Solanaceae,Brunfelsia cuneifolia,,0,2,,2,2,0,0,0,1,0,0,ITS1 ou 5.8S; outro plastidial,,só o espaçador trnL-trnF
+angiospermas,Solanaceae,Solanum malmeanum,,0,4,,4,4,0,0,0,0,0,0,outro nuclear,,só outros locos
+angiospermas,Thismiaceae,Thismia caudata,,0,1,,1,1,0,0,0,0,0,0,rDNA 18S/26S,,só outros locos
+angiospermas,Triuridaceae,Sciaphila picta,,0,3,,3,3,0,0,0,0,0,0,mitocondrial; outro nuclear; rDNA 18S/26S,,só outros locos
+angiospermas,Triuridaceae,Sciaphila purpurea,,0,6,,6,6,0,0,0,0,0,0,mitocondrial; rDNA 18S/26S; outro nuclear,,só outros locos
+angiospermas,Triuridaceae,Soridium spruceanum,,0,1,,1,1,0,0,0,0,0,0,rDNA 18S/26S,,só outros locos
+angiospermas,Triuridaceae,Triuris hyalina,,0,5,,5,5,0,0,0,0,0,0,mitocondrial; rDNA 18S/26S,,só outros locos
+angiospermas,Turneraceae,Piriqueta duarteana,,0,1,,1,1,0,0,0,0,0,0,outro nuclear,,só outros locos
+angiospermas,Turneraceae,Piriqueta nanuzae,,0,1,,1,1,0,0,0,0,0,0,outro nuclear,,só outros locos
+angiospermas,Turneraceae,Piriqueta plicata,,0,1,,1,1,0,0,0,0,0,0,outro nuclear,,só outros locos
+angiospermas,Turneraceae,Piriqueta revoluta,,0,1,,1,1,0,0,0,0,0,0,outro nuclear,,só outros locos
+angiospermas,Turneraceae,Piriqueta sarae,,0,1,,1,1,0,0,0,0,0,0,outro nuclear,,só outros locos
+angiospermas,Urticaceae,Cecropia metensis,,0,4,,4,4,0,0,0,0,0,0,outro nuclear; outro plastidial,,só outros locos
+angiospermas,Urticaceae,Pourouma apiculata,,0,4,,4,4,0,0,0,0,0,0,outro plastidial; outro nuclear; rDNA 18S/26S,,só outros locos
+angiospermas,Urticaceae,Pourouma cucura,,0,3,,3,3,0,0,0,0,0,0,outro nuclear; outro plastidial; rDNA 18S/26S,,só outros locos
+angiospermas,Urticaceae,Pourouma essequiboensis,,0,3,,3,3,0,0,0,0,0,0,outro nuclear; outro plastidial; rDNA 18S/26S,,só outros locos
+angiospermas,Urticaceae,Pourouma maroniensis,,0,3,,3,3,0,0,0,0,0,0,outro nuclear; outro plastidial; rDNA 18S/26S,,só outros locos
+angiospermas,Urticaceae,Pourouma mollis,,0,3,,3,3,0,0,0,0,0,0,outro nuclear; outro plastidial; rDNA 18S/26S,,só outros locos
+angiospermas,Urticaceae,Pourouma myrmecophila,,0,4,,4,4,0,0,0,0,0,0,outro plastidial; outro nuclear; rDNA 18S/26S,,só outros locos
+angiospermas,Urticaceae,Pourouma persecta,,0,3,,3,3,0,0,0,0,0,0,outro nuclear; outro plastidial; rDNA 18S/26S,,só outros locos
+angiospermas,Urticaceae,Pourouma triloba,,0,3,,3,3,0,0,0,0,0,0,outro nuclear; outro plastidial; rDNA 18S/26S,,só outros locos
+angiospermas,Velloziaceae,Vellozia squamata,,0,48,,48,48,0,0,0,0,0,0,microssatélite,,só outros locos
+angiospermas,Verbenaceae,Aloysia dusenii,,0,12,,12,12,0,0,0,0,0,0,outro plastidial; outro nuclear; ETS,,só outros locos
+angiospermas,Verbenaceae,Aloysia hatschbachii,EN,0,5,,5,5,0,0,0,0,0,0,outro nuclear; outro plastidial; ETS,,só outros locos
+angiospermas,Verbenaceae,Aloysia oblanceolata,,0,6,,6,6,0,0,0,0,0,0,outro plastidial; outro nuclear; ETS,,só outros locos
+angiospermas,Verbenaceae,Aloysia polygalifolia,,0,6,,6,6,0,0,0,0,0,0,outro plastidial; outro nuclear; ETS,,só outros locos
+angiospermas,Verbenaceae,Bouchea agrestis,,0,8,,8,8,0,0,0,0,0,0,mRNA ou transcrito; outro plastidial,,só outros locos
+angiospermas,Verbenaceae,Lantana cujabensis,,0,7,,7,7,0,0,0,0,0,0,outro nuclear; outro plastidial; ETS,,só outros locos
+angiospermas,Verbenaceae,Lippia crucifera,,0,2,,2,2,0,0,0,0,0,0,ETS; outro nuclear,,só outros locos
+angiospermas,Verbenaceae,Lippia pumila,,0,1,,1,1,0,0,0,0,0,0,ETS,,só outros locos
+angiospermas,Verbenaceae,Lippia pusilla,,0,7,,7,7,0,0,0,0,0,0,outro nuclear; outro plastidial; ETS,,só outros locos
+angiospermas,Verbenaceae,Priva bahiensis,,0,8,,8,8,0,0,0,0,0,0,outro plastidial; ETS; ITS1 ou 5.8S,,só outros locos
+angiospermas,Verbenaceae,Stachytarpheta arenaria,EN,0,7,,7,7,0,0,0,0,0,0,outro plastidial; ETS; ITS1 ou 5.8S,,só outros locos
+angiospermas,Verbenaceae,Stachytarpheta crassifolia,,0,8,,8,8,0,0,0,0,0,0,outro plastidial; ETS; ITS1 ou 5.8S,,só outros locos
+angiospermas,Verbenaceae,Stachytarpheta discolor,EN,0,8,,8,8,0,0,0,0,0,0,outro plastidial; ETS; ITS1 ou 5.8S,,só outros locos
+angiospermas,Verbenaceae,Stachytarpheta froesii,EN,0,8,,8,8,0,0,0,0,0,0,outro plastidial; ETS; ITS1 ou 5.8S,,só outros locos
+angiospermas,Verbenaceae,Stachytarpheta ganevii,,0,8,,8,8,0,0,0,0,0,0,outro plastidial; ETS; ITS1 ou 5.8S,,só outros locos
+angiospermas,Verbenaceae,Stachytarpheta gesnerioides,,0,7,,7,7,0,0,0,0,0,0,outro plastidial; ETS; ITS1 ou 5.8S,,só outros locos
+angiospermas,Verbenaceae,Stachytarpheta harleyi,VU,0,8,,8,8,0,0,0,0,0,0,outro plastidial; ETS; ITS1 ou 5.8S,,só outros locos
+angiospermas,Verbenaceae,Stachytarpheta hispida,,0,7,,7,7,0,0,0,0,0,0,outro plastidial; ETS; ITS1 ou 5.8S,,só outros locos
+angiospermas,Verbenaceae,Stachytarpheta lychnitis,EN,0,7,,7,7,0,0,0,0,0,0,outro plastidial; ETS; ITS1 ou 5.8S,,só outros locos
+angiospermas,Verbenaceae,Stachytarpheta macedoi,VU,0,7,,7,7,0,0,0,0,0,0,outro plastidial; ITS1 ou 5.8S,,só outros locos
+angiospermas,Verbenaceae,Stachytarpheta martiana,,0,16,,16,16,0,0,0,0,0,0,outro plastidial; ETS; ITS1 ou 5.8S,,só outros locos
+angiospermas,Verbenaceae,Stachytarpheta paraguariensis,,0,8,,8,8,0,0,0,0,0,0,outro plastidial; ETS; ITS1 ou 5.8S,,só outros locos
+angiospermas,Verbenaceae,Stachytarpheta radlkoferiana,VU,0,8,,8,8,0,0,0,0,0,0,outro plastidial; ETS; ITS1 ou 5.8S,,só outros locos
+angiospermas,Verbenaceae,Stachytarpheta reticulata,,0,8,,8,8,0,0,0,0,0,0,outro plastidial; ETS; ITS1 ou 5.8S,,só outros locos
+angiospermas,Verbenaceae,Stachytarpheta scaberrima,VU,0,8,,8,8,0,0,0,0,0,0,outro plastidial; ETS; ITS1 ou 5.8S,,só outros locos
+angiospermas,Verbenaceae,Stachytarpheta sprucei,,0,7,,7,7,0,0,0,0,0,0,outro plastidial; ETS; ITS1 ou 5.8S,,só outros locos
+angiospermas,Verbenaceae,Stachytarpheta tuberculata,EN,0,8,,8,8,0,0,0,0,0,0,outro plastidial; ETS; ITS1 ou 5.8S,,só outros locos
+angiospermas,Verbenaceae,Stachytarpheta villosa,,0,8,,8,8,0,0,0,0,0,0,outro plastidial; ETS; ITS1 ou 5.8S,,só outros locos
+angiospermas,Violaceae,Paypayrola guianensis,,0,3,,3,3,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Violaceae,Pombalia lanata,,0,1,,1,1,0,0,0,0,0,0,mRNA ou transcrito,,só outros locos
+angiospermas,Violaceae,Rinorea pectinosquamata,,0,6,,6,6,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Vochysiaceae,Callisthene castellanosii,,0,1,,1,1,0,0,0,0,0,0,ITS1 ou 5.8S,,só outros locos
+angiospermas,Vochysiaceae,Callisthene major,,0,2,,2,2,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Vochysiaceae,Erisma arietinum,CR,0,2,,2,2,0,0,0,0,0,0,ITS1 ou 5.8S; outro plastidial,,só outros locos
+angiospermas,Vochysiaceae,Qualea cryptantha,,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Vochysiaceae,Qualea dinizii,,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Vochysiaceae,Qualea hannekesaskiarum,EN,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Vochysiaceae,Qualea insignis,VU,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Vochysiaceae,Qualea magna,EN,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Vochysiaceae,Ruizterania esmeraldae,,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Vochysiaceae,Ruizterania retusa,,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Vochysiaceae,Ruizterania wittrockii,,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Vochysiaceae,Vochysia angustifolia,,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Vochysiaceae,Vochysia assua,VU,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Vochysiaceae,Vochysia bifalcata,,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Vochysiaceae,Vochysia catingae,,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Vochysiaceae,Vochysia cinnamomea,,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Vochysiaceae,Vochysia dasyantha,,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Vochysiaceae,Vochysia elliptica,,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Vochysiaceae,Vochysia emarginata,,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Vochysiaceae,Vochysia gardneri,,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Vochysiaceae,Vochysia grandis,,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Vochysiaceae,Vochysia maxima,,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Vochysiaceae,Vochysia microphylla,,0,2,,2,2,0,0,0,0,0,0,ITS1 ou 5.8S; outro plastidial,,só outros locos
+angiospermas,Vochysiaceae,Vochysia riedeliana,,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Vochysiaceae,Vochysia rufa,,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Vochysiaceae,Vochysia rufescens,VU,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Vochysiaceae,Vochysia splendens,,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Xyridaceae,Abolboda americana,,0,1,,1,1,0,0,0,0,0,0,rDNA 18S/26S,,só outros locos
+angiospermas,Xyridaceae,Xyris anceps,,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Xyridaceae,Xyris setigera,,0,3,,3,3,0,0,0,0,0,0,rDNA 18S/26S,,só outros locos
+angiospermas,Xyridaceae,Xyris surinamensis,,0,3,,3,3,0,0,0,0,0,0,rDNA 18S/26S,,só outros locos
+gimnospermas,Zamiaceae,Zamia amazonum,,0,20,,20,20,0,0,0,0,0,0,outro nuclear; outro plastidial,,só outros locos
+samambaias,Aspleniaceae,Asplenium uniseriale,,0,3,,3,3,0,0,0,1,0,0,outro plastidial,,só o espaçador trnL-trnF
+samambaias,Cyatheaceae,Cyathea hirsuta,,0,2,,2,2,0,0,0,0,0,0,outro plastidial,,só outros locos
+samambaias,Dryopteridaceae,Bolbitis serratifolia,,0,7,,7,7,0,0,0,3,0,0,outro plastidial,,só o espaçador trnL-trnF
+samambaias,Dryopteridaceae,Elaphoglossum acutum,,0,3,,3,3,0,0,0,1,0,0,outro plastidial,,só o espaçador trnL-trnF
+samambaias,Dryopteridaceae,Elaphoglossum amazonicum,,0,3,,3,3,0,0,0,1,0,0,outro plastidial,,só o espaçador trnL-trnF
+samambaias,Dryopteridaceae,Elaphoglossum amorimii,,0,3,,3,3,0,0,0,1,0,0,outro plastidial,,só o espaçador trnL-trnF
+samambaias,Dryopteridaceae,Elaphoglossum beaurepairei,,0,6,,6,6,0,0,0,2,0,0,outro plastidial,,só o espaçador trnL-trnF
+samambaias,Dryopteridaceae,Elaphoglossum boragineum,,0,2,,2,2,0,0,0,1,0,0,outro plastidial,,só o espaçador trnL-trnF
+samambaias,Dryopteridaceae,Elaphoglossum didymoglossoides,,0,1,,1,1,0,0,0,1,0,0,outro plastidial,,só o espaçador trnL-trnF
+samambaias,Dryopteridaceae,Elaphoglossum glaziovii,,0,3,,3,3,0,0,0,1,0,0,outro plastidial,,só o espaçador trnL-trnF
+samambaias,Dryopteridaceae,Elaphoglossum horridulum,,0,2,,2,2,0,0,0,1,0,0,outro plastidial,,só o espaçador trnL-trnF
+samambaias,Dryopteridaceae,Elaphoglossum lagesianum,,0,3,,3,3,0,0,0,0,0,0,outro plastidial,,só outros locos
+samambaias,Dryopteridaceae,Elaphoglossum langsdorffii,,0,3,,3,3,0,0,0,1,0,0,outro plastidial,,só o espaçador trnL-trnF
+samambaias,Dryopteridaceae,Elaphoglossum lineare,,0,2,,2,2,0,0,0,1,0,0,outro plastidial,,só o espaçador trnL-trnF
+samambaias,Dryopteridaceae,Elaphoglossum miersii,,0,3,,3,3,0,0,0,1,0,0,outro plastidial,,só o espaçador trnL-trnF
+samambaias,Dryopteridaceae,Elaphoglossum mollissimum,,0,3,,3,3,0,0,0,2,0,0,outro plastidial,,só o espaçador trnL-trnF
+samambaias,Dryopteridaceae,Elaphoglossum muscosum,,0,4,,4,4,0,0,0,0,0,0,outro plastidial,,só outros locos
+samambaias,Dryopteridaceae,Elaphoglossum organense,,0,3,,3,3,0,0,0,1,0,0,outro plastidial,,só o espaçador trnL-trnF
+samambaias,Dryopteridaceae,Elaphoglossum pteropus,,0,2,,2,2,0,0,0,1,0,0,outro plastidial,,só o espaçador trnL-trnF
+samambaias,Dryopteridaceae,Elaphoglossum raywaense,,0,4,,4,4,0,0,0,1,0,0,outro plastidial,,só o espaçador trnL-trnF
+samambaias,Dryopteridaceae,Elaphoglossum scolopendrifolium,,0,5,,5,5,0,0,0,2,0,0,outro plastidial,,só o espaçador trnL-trnF
+samambaias,Dryopteridaceae,Elaphoglossum tenuiculum,,0,10,,10,10,0,0,0,1,0,0,outro plastidial,,só o espaçador trnL-trnF
+samambaias,Dryopteridaceae,Elaphoglossum ulei,,0,3,,3,3,0,0,0,1,0,0,outro plastidial,,só o espaçador trnL-trnF
+samambaias,Dryopteridaceae,Elaphoglossum vagans,,0,3,,3,3,0,0,0,1,0,0,outro plastidial,,só o espaçador trnL-trnF
+samambaias,Dryopteridaceae,Elaphoglossum viscidum,,0,6,,6,6,0,0,0,0,0,0,outro plastidial,,só outros locos
+samambaias,Dryopteridaceae,Megalastrum eugenii,,0,21,,21,21,0,0,0,4,0,0,outro plastidial,,só o espaçador trnL-trnF
+samambaias,Dryopteridaceae,Megalastrum indusiatum,,0,3,,3,3,0,0,0,1,0,0,outro plastidial,,só o espaçador trnL-trnF
+samambaias,Dryopteridaceae,Parapolystichum acutum,,0,3,,3,3,0,0,0,1,0,0,outro plastidial; outro nuclear,,só o espaçador trnL-trnF
+samambaias,Dryopteridaceae,Polybotrya sorbifolia,,0,4,,4,4,0,0,0,2,0,0,outro plastidial,,só o espaçador trnL-trnF
+samambaias,Hymenophyllaceae,Hymenophyllum bradeanum,,0,2,,2,2,0,0,0,0,0,0,outro plastidial,,só outros locos
+samambaias,Hymenophyllaceae,Hymenophyllum crispum,,0,2,,2,2,0,0,0,0,0,0,outro plastidial,,só outros locos
+samambaias,Hymenophyllaceae,Hymenophyllum delicatulum,,0,2,,2,2,0,0,0,0,0,0,outro plastidial,,só outros locos
+samambaias,Hymenophyllaceae,Hymenophyllum megachilum,,0,6,,6,6,0,0,0,0,0,0,outro plastidial,,só outros locos
+samambaias,Hymenophyllaceae,Hymenophyllum plumosum,,1,2,,2,2,0,0,0,0,0,0,outro plastidial,ITS,só outros locos
+samambaias,Hymenophyllaceae,Hymenophyllum rufum,,0,2,,2,2,0,0,0,0,0,0,outro plastidial,,só outros locos
+samambaias,Hymenophyllaceae,Hymenophyllum trichomanoides,,0,2,,2,2,0,0,0,0,0,0,mitocondrial,,só outros locos
+samambaias,Hymenophyllaceae,Hymenophyllum trichophyllum,,0,2,,2,2,0,0,0,0,0,0,outro plastidial,,só outros locos
+samambaias,Hymenophyllaceae,Hymenophyllum venustum,,0,2,,2,2,0,0,0,0,0,0,outro plastidial,,só outros locos
+samambaias,Hymenophyllaceae,Hymenophyllum vestitum,,0,8,,8,8,0,0,0,0,0,0,mRNA ou transcrito; outro plastidial,,só outros locos
+samambaias,Lindsaeaceae,Lindsaea cyclophylla,,0,2,,2,2,0,0,0,1,0,0,outro plastidial,,só o espaçador trnL-trnF
+samambaias,Lindsaeaceae,Lindsaea jamesoniiformis,,0,5,,5,5,0,0,0,1,0,0,outro plastidial,,só o espaçador trnL-trnF
+samambaias,Lindsaeaceae,Lindsaea meifolia,,0,2,,2,2,0,0,0,1,0,0,outro plastidial,,só o espaçador trnL-trnF
+samambaias,Lindsaeaceae,Lindsaea ovoidea,,0,5,,5,5,0,0,0,1,0,0,outro plastidial,,só o espaçador trnL-trnF
+samambaias,Lindsaeaceae,Lindsaea parvula,,0,5,,5,5,0,0,0,1,0,0,outro plastidial,,só o espaçador trnL-trnF
+samambaias,Lindsaeaceae,Lindsaea rigidiuscula,,0,8,,8,8,0,0,0,2,0,0,outro plastidial,,só o espaçador trnL-trnF
+samambaias,Lindsaeaceae,Lindsaea semilunata,,0,5,,5,5,0,0,0,1,0,0,outro plastidial,,só o espaçador trnL-trnF
+samambaias,Lycopodiaceae,Phlegmariurus acerosus,,0,4,,4,4,0,0,0,1,0,0,outro plastidial,,só o espaçador trnL-trnF
+samambaias,Lycopodiaceae,Phlegmariurus comans,,0,1,,1,1,0,0,0,1,0,0,outro plastidial,,só o espaçador trnL-trnF
+samambaias,Lycopodiaceae,Phlegmariurus fontinaloides,,0,1,,1,1,0,0,0,1,0,0,outro plastidial,,só o espaçador trnL-trnF
+samambaias,Lycopodiaceae,Phlegmariurus mandiocanus,,0,4,,4,4,0,0,0,1,0,0,outro plastidial,,só o espaçador trnL-trnF
+samambaias,Lycopodiaceae,Phlegmariurus mollicomus,EN,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+samambaias,Lycopodiaceae,Phlegmariurus quadrifariatus,,0,4,,4,4,0,0,0,1,0,0,outro plastidial,,só o espaçador trnL-trnF
+samambaias,Lycopodiaceae,Phlegmariurus silveirae,,0,3,,3,3,0,0,0,1,0,0,outro plastidial,,só o espaçador trnL-trnF
+samambaias,Osmundaceae,Osmunda spectabilis,,0,1,,1,1,0,0,0,0,0,0,outro nuclear,,só outros locos
+samambaias,Polypodiaceae,Pecluma robusta,,0,1,,1,1,0,0,0,1,0,0,outro plastidial,,só o espaçador trnL-trnF
+samambaias,Pteridaceae,Adiantum pseudotinctum,,0,7,,7,7,0,0,0,0,0,0,outro plastidial,,só outros locos
+samambaias,Pteridaceae,Jamesonia insignis,EN,0,2,,2,2,0,0,0,0,0,0,ETS; outro plastidial,,só outros locos
+samambaias,Pteridaceae,Jamesonia rufescens,CR,0,6,,6,6,0,0,0,0,0,0,ETS; outro plastidial,,só outros locos
+samambaias,Salviniaceae,Salvinia biloba,,0,1,,1,1,0,0,0,0,0,0,outro nuclear,,só outros locos
+samambaias,Thelypteridaceae,Amauropelta opposita,,0,2,,2,2,0,0,0,1,0,0,outro plastidial,,só o espaçador trnL-trnF
+samambaias,Thelypteridaceae,Goniopteris schunkei,,0,2,,2,2,0,0,0,0,0,0,outro plastidial,,só outros locos
+samambaias,Thelypteridaceae,Steiropteris polypodioides,,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Begoniaceae,Begonia perdusenii,EN,0,3,,3,3,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Bromeliaceae,Alcantarea robertokautskyi,,0,9,,9,9,1,0,1,0,0,0,outro plastidial; outro nuclear,,só matK-like ou rbcL-like
+angiospermas,Bromeliaceae,Dyckia mellobarretoi,,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+angiospermas,Bromeliaceae,Fosterella batistiana,,0,4,,4,4,0,0,0,0,0,0,outro nuclear; outro plastidial,,só outros locos
+angiospermas,Bromeliaceae,Vriesea segadasviannae,,0,3,,3,3,0,0,0,0,0,0,outro plastidial; outro nuclear,,só outros locos
+angiospermas,Cyperaceae,Cyperus corneliiostenii,,0,3,,3,3,0,0,0,0,0,0,ETS; outro nuclear; outro plastidial,,só outros locos
+angiospermas,Fabaceae,Cratylia hypargyrea,,0,2,,2,2,0,0,0,0,0,0,ETS,,só outros locos
+angiospermas,Orchidaceae,Cyrtopodium paludicolum,,0,1,,1,1,0,0,0,0,0,0,outro nuclear,,só outros locos
+angiospermas,Rubiaceae,Standleya kuhlmanni,EN,0,1,,1,1,0,0,0,0,0,0,outro plastidial,,só outros locos
+samambaias,Cyatheaceae,Cyathea abreviata,,0,2,,2,2,0,0,0,0,0,0,outro plastidial,,só outros locos

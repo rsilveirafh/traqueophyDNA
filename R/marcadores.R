@@ -98,7 +98,10 @@ FILTRO <- paste(c(
   '"internal transcribed spacer 1"[Title]', '"internal transcribed spacer 2"[Title]',
   "ITS1*[Title]", "ITS2*[Title]", '"5.8S"[Title]',
   "(plastid[Filter] AND genome[Title])", "(chloroplast[Title] AND genome[Title])",
-  '(plastid[Filter] AND "complete sequence"[Title] AND 50000:300000[SLEN])'
+  # títulos que não dizem o gene: vale a anotação (conferência de 2026-12-03)
+  "(plastid[Filter] AND sequence[Title] AND 50000:300000[SLEN])",
+  '(plastid[Filter] AND plastid[Title] AND "partial sequence"[Title] AND 5000:50000[SLEN])',
+  '"ETS-18S-ITS1-5.8S-ITS2-26S"[Title]', '"18S-ITS1-5.8S-ITS2-26S"[Title]', '"18S-ITS1-5.8S-ITS2-28S"[Title]'
 ), collapse = " OR ")
 
 MARC <- c("rbcL", "matK", "ITS2", "trnL")
@@ -109,6 +112,8 @@ ic <- function(x, r) str_detect(x, regex(r, ignore_case = TRUE))
 
 classifica_titulo <- function(titulo) {
   pla <- ic(titulo, RE_PLASTOMA) & !ic(titulo, "mitochondri|nuclear genome")
+  # "chloroplast sequence" e "plastid, partial sequence" sem gene no título: parciais
+  pla <- pla | (ic(titulo, "(chloroplast|plastid)( DNA)?,?( partial)? sequence") & !ic(titulo, "genes?\\b|spacer|intron|complete|mitochondri"))
   # "nearly complete" e "complete, partial sequence" ficam como parciais (vale a anotação)
   completo <- pla & ic(titulo, "complete") & !ic(titulo, "partial|nearly complete")
   # sem os espaçadores (atpB-rbcL, trnL-trnF, rpl32-trnL...), o que sobra são os genes
