@@ -171,7 +171,9 @@ de regra, não DNA novo: `eventos.csv` voltou a ter só o cabeçalho. Detalhes e
 - [ ] **Regra para qualquer consulta ao BOLD, daqui em diante:** no máximo 15 por minuto (1 a cada
       4 s), para ficar com folga abaixo dos 20. Nada de retry automático em 403 ou 429: parar no
       primeiro. Validação ou checagem em lote (muitas espécies) usa os Data Packages, não a API.
-      O pipeline semanal (2 consultas) está dentro do limite.
+      O pipeline semanal não chama mais a API (só com `BOLD_API=1`), desde 2026-12-03: naquele dia
+      ela respondeu ao IP local (2 consultas), o resumo da API trocou o do Data Package e 13
+      espécies perderam o DNA; desfeito antes de publicar.
       - [x] `scripts/confere_amostra.R`: era `req_throttle(rate = 1 / 3)`, exatamente 20 por
             minuto. Agora `1 / 4` (2026-11-06).
       - [x] `R/bold.R` (pipeline semanal): sem novas tentativas e com `req_throttle(rate = 1 / 4)`
@@ -224,3 +226,9 @@ GenBank; os eventos ("ganhou DNA") só contam quem já tinha sido consultado ant
 - [x] **Outra grafia no NCBI ou no BOLD:** 74 candidatas julgadas, 51 confirmadas e levadas para os
       nomes buscados (`data-raw/grafias.csv`) em 2026-12-03. Espécie nova ou nome novo no NCBI: rodar
       `scripts/grafias.R` de vez em quando (o julgamento é à mão).
+- [x] **SRA:** quando o prazo da coleta acabava, as consultas vencidas não refeitas eram apagadas de
+      `data/sra.csv` (482 espécies perderiam a marca "só dados brutos"). Corrigido em 2026-12-03 em
+      `R/sra.R`, antes de publicar: a vencida fica com o valor anterior.
+- [x] **Eventos falsos na capa:** as 13 do Data Package e as 51 das grafias saíram como "ganhou DNA" em
+      2026-12-03; eram efeito de regra. `eventos.csv` voltou a ter só o cabeçalho, como em 2026-11-05.
+      Depois de mudar regra ou nomes buscados, conferir `eventos.csv` antes de publicar.

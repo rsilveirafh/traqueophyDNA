@@ -29,6 +29,12 @@ monta_cobertura <- function(especies, bold_cob, genbank, generos, sra = NULL, no
   if (!"wcvp_junta_com" %in% names(x)) x$wcvp_junta_com <- NA_character_
   if (!"sinonimos_ffb" %in% names(x)) x$sinonimos_ffb <- NA_character_
   x$no_ncbi <- if (is.null(nomes_ncbi)) NA else x$especie %in% nomes_ncbi$especie
+  # só no BOLD, e o GenBank dá a mesma sequência (acesso) a outra espécie da lista: "a verificar"
+  # (decisão de 2026-12-03). Deixa de valer se a espécie ganhar registro no GenBank ou no BOLD.
+  bo <- ler_csv("data-raw/bold_outra_especie.csv", col_types = cols(n_bold = col_integer(), .default = col_character()))
+  if (is.null(bo)) bo <- tibble(especie = character(), outra = character(), n_bold = integer())
+  x <- left_join(x, select(bo, especie, bold_outra = outra, bold_outra_n = n_bold), by = "especie") |>
+    mutate(bold_outra = if_else(coalesce(n_genbank, 0L) == 0 & n_bold <= bold_outra_n, bold_outra, NA_character_))
   x$n_sinonimos <- ifelse(is.na(x$sinonimos), 0L, lengths(strsplit(x$sinonimos, ";")))
 
   x |>
@@ -36,14 +42,15 @@ monta_cobertura <- function(especies, bold_cob, genbank, generos, sra = NULL, no
       # com DNA = sob o nome da lista, outra combinação do mesmo epíteto (inclusive
       # os infraespecíficos) ou um sinônimo da Flora e Funga (validação, 2026-11-05)
       dna_comb = coalesce(n_bold_comb, 0L) > 0 | coalesce(n_genbank_comb, 0L) > 0,
-      dna_nome = dna_comb | coalesce(n_bold_ffb, 0L) > 0 | coalesce(n_genbank_ffb, 0L) > 0,
-      so_comb = dna_comb & !(coalesce(n_bold_nome, 0L) > 0 | coalesce(n_genbank_nome, 0L) > 0),
+      dna_nome = (dna_comb | coalesce(n_bold_ffb, 0L) > 0 | coalesce(n_genbank_ffb, 0L) > 0) & is.na(bold_outra),
+      so_comb = dna_comb & is.na(bold_outra) & !(coalesce(n_bold_nome, 0L) > 0 | coalesce(n_genbank_nome, 0L) > 0),
       so_ffb = dna_nome & !dna_comb,
       dna_qualquer = coalesce(n_bold, 0L) > 0 | coalesce(n_genbank, 0L) > 0,
       motivos = pmap_chr(
-        list(dna_nome, dna_qualquer, wcvp_situacao, bold_sinonimos_com_dado, n_genbank),
-        function(dn, dq, ws, bs, ng) {
+        list(dna_nome, dna_qualquer, wcvp_situacao, bold_sinonimos_com_dado, n_genbank, bold_outra),
+        function(dn, dq, ws, bs, ng, bo) {
           if (isTRUE(dn)) return(NA_character_)
+          if (!is.na(bo)) return(paste0("só no BOLD, e o GenBank dá a mesma sequência a ", gsub(";", ", ", bo)))
           m <- character()
           # nomes só do WCVP: sinônimo global, às vezes um conceito mais amplo
           if (isTRUE(dq)) m <- c(m, paste0("há sequências só sob sinônimo do WCVP (pode ser um conceito mais amplo da espécie)",

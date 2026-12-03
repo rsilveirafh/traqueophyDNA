@@ -173,6 +173,7 @@ Achyrocline luisiana,Achyrocline luisiana,3730434,scientific name,Achyrocline lu
 Achyrocline marchiorii,Achyrocline marchiorii,3730436,scientific name,Achyrocline marchiorii,2026-12-03
 Achyrocline ribasiana,Achyrocline ribasiana,3730439,scientific name,Achyrocline ribasiana,2026-12-03
 Achyrocline satureioides,Achyrocline satureioides,3030045,synonym,Achyrocline saturejoides,2026-12-03
+Achyrocline satureioides,Achyrocline saturejoides,3030045,scientific name,Achyrocline saturejoides,2026-12-03
 Achyrocline tombadorensis,Achyrocline tombadorensis,3730442,scientific name,Achyrocline tombadorensis,2026-12-03
 Achyrocline vargasiana,Achyrocline macella,3730435,scientific name,Achyrocline macella,2026-12-03
 Achyrocline vargasiana,Achyrocline turneri,1754100,synonym,Achyrocline vargasiana,2026-12-03
@@ -739,6 +740,8 @@ Adiantopsis senae,Adiantum senae,1520886,synonym,Adiantopsis senae,2026-12-03
 Adiantopsis timida,Adiantopsis timida,1107914,scientific name,Adiantopsis timida,2026-12-03
 Adiantopsis trifurcata,Adiantopsis trifurcata,1107915,scientific name,Adiantopsis trifurcata,2026-12-03
 Adiantopsis trifurcata,Cheilanthes trifurcata,1107915,synonym,Adiantopsis trifurcata,2026-12-03
+Adiantopsis tweediana,Adiantopsis tweedieana,1107917,scientific name,Adiantopsis tweedieana,2026-12-03
+Adiantopsis tweediana,Cheilanthes tweedieana,1107917,synonym,Adiantopsis tweedieana,2026-12-03
 Adiantum abscissum,Adiantum abscissum,2420084,scientific name,Adiantum abscissum,2026-12-03
 Adiantum adiantoides,Adiantum adiantoides,1481294,scientific name,Adiantum adiantoides,2026-12-03
 Adiantum adiantoides,Hewardia adiantoides,1481294,synonym,Adiantum adiantoides,2026-12-03
@@ -1015,7 +1018,9 @@ Aechmea ramosa,Aechmea ramosa,714019,scientific name,Aechmea ramosa,2026-12-03
 Aechmea ramusculosa,Aechmea ramusculosa,3740916,scientific name,Aechmea ramusculosa,2026-12-03
 Aechmea recurvata,Aechmea recurvata,714020,scientific name,Aechmea recurvata,2026-12-03
 Aechmea recurvipetala,Aechmea recurvipetala,3740918,scientific name,Aechmea recurvipetala,2026-12-03
+Aechmea roberto-seidelii,Aechmea guaraparaiensis,2819536,scientific name,Aechmea guaraparaiensis,2026-12-03
 Aechmea roberto-seidelii,Aechmea roberto-seidelii,1506198,scientific name,Aechmea roberto-seidelii,2026-12-03
+Aechmea roberto-seidelii,Pothuava guaraparaiensis,2819536,synonym,Aechmea guaraparaiensis,2026-12-03
 Aechmea rodriguesiana,Aechmea meeana,2815876,scientific name,Aechmea meeana,2026-12-03
 Aechmea rodriguesiana,Aechmea rodriguesiana,2461566,scientific name,Aechmea rodriguesiana,2026-12-03
 Aechmea rodriguesiana,Gravisia rodriguesiana,2461566,synonym,Aechmea rodriguesiana,2026-12-03
@@ -2765,6 +2770,7 @@ Anthodiscus obovatus,Anthodiscus obovatus,3751118,scientific name,Anthodiscus ob
 Anthodiscus peruanus,Anthodiscus peruanus,1241919,scientific name,Anthodiscus peruanus,2026-12-03
 Anthodon decussatus,Anthodon decussatum,1009566,scientific name,Anthodon decussatum,2026-12-03
 Anthodon decussatus,Anthodon decussatus,3751120,scientific name,Anthodon decussatus,2026-12-03
+Anthodon decussatus,Anthodon panamense,1504164,scientific name,Anthodon panamense,2026-12-03
 Anthurium acutum,Anthurium acutum,3751199,scientific name,Anthurium acutum,2026-12-03
 Anthurium alcatrazense,Anthurium alcatrazense,3751211,scientific name,Anthurium alcatrazense,2026-12-03
 Anthurium alegrense,Anthurium alegrense,3751213,scientific name,Anthurium alegrense,2026-12-03
@@ -3533,6 +3539,7 @@ Asemeia ovata,Hebecarpa ovata,3450819,scientific name,Hebecarpa ovata,2026-12-03
 Asemeia ovata,Polygala costaricensis,690775,synonym,Hebecarpa costaricensis,2026-12-03
 Asemeia ovata,Polygala decumbens,3090488,scientific name,Polygala decumbens,2026-12-03
 Asemeia ovata,Polygala ovata,3450819,synonym,Hebecarpa ovata,2026-12-03
+Asemeia ovata,Polygala planellasi,690810,scientific name,Polygala planellasi,2026-12-03
 Asemeia ovata,Polygala planellasii,690810,synonym,Polygala planellasi,2026-12-03
 Asemeia parietaria,Asemeia parietaria,3450820,scientific name,Asemeia parietaria,2026-12-03
 Asemeia parietaria,Polygala parietaria,3450820,synonym,Asemeia parietaria,2026-12-03
@@ -4029,6 +4036,7 @@ Austroblechnum lehmannii,Austroblechnum lehmannii,1546105,scientific name,Austro
 Austroblechnum lehmannii,Blechnum lehmannii,1546105,synonym,Austroblechnum lehmannii,2026-12-03
 Austroblechnum penna-marina,Austroblechnum penna-marina,393582,synonym,Blechnum penna-marina,2026-12-03
 Austroblechnum penna-marina,Blechnum penna-marina,393582,scientific name,Blechnum penna-marina,2026-12-03
+Austroblechnum penna-marina,Blechnum pennamarina,393582,synonym,Blechnum penna-marina,2026-12-03
 Austroblechnum penna-marina,Polypodium penna-marina,393582,synonym,Blechnum penna-marina,2026-12-03
 Austroblechnum squamipes,Austroblechnum squamipes,1816514,scientific name,Austroblechnum squamipes,2026-12-03
 Austroblechnum squamipes,Blechnum lanceolatum var. squamipes,1816514,synonym,Austroblechnum squamipes,2026-12-03
@@ -4605,6 +4613,8 @@ Barbacenia damaziana,Barbacenia damaziana,3760432,scientific name,Barbacenia dam
 Barbacenia delicatula,Barbacenia delicatula,3373624,scientific name,Barbacenia delicatula,2026-12-03
 Barbacenia ensifolia,Barbacenia ensifolia,3760433,scientific name,Barbacenia ensifolia,2026-12-03
 Barbacenia exscapa,Barbacenia exscapa,3373625,scientific name,Barbacenia exscapa,2026-12-03
+Barbacenia fannieae,Barbacenia fanniae,145247,scientific name,Barbacenia fanniae,2026-12-03
+Barbacenia fannieae,Pleurostima fanniae,145247,synonym,Barbacenia fanniae,2026-12-03
 Barbacenia filamentifera,Barbacenia filamentifera,145236,scientific name,Barbacenia filamentifera,2026-12-03
 Barbacenia flava,Barbacenia bishopii,1051457,synonym,Barbacenia flava,2026-12-03
 Barbacenia flava,Barbacenia flava,1051457,scientific name,Barbacenia flava,2026-12-03
@@ -4983,6 +4993,7 @@ Begonia russelliana,Begonia russelliana,2717013,scientific name,Begonia russelli
 Begonia salesopolensis,Begonia salesopolensis,1979713,scientific name,Begonia salesopolensis,2026-12-03
 Begonia sanguinea,Begonia sanguinea,1684049,scientific name,Begonia sanguinea,2026-12-03
 Begonia santoslimae,Begonia kautskyana,1684018,scientific name,Begonia kautskyana,2026-12-03
+Begonia santoslimae,Begonia santos-limae,2592824,scientific name,Begonia santos-limae,2026-12-03
 Begonia saxicola,Begonia saxicola,1977227,scientific name,Begonia saxicola,2026-12-03
 Begonia scharffii,Begonia scharffiana,1979715,scientific name,Begonia scharffiana,2026-12-03
 Begonia scharffii,Begonia scharffii,1684051,scientific name,Begonia scharffii,2026-12-03
@@ -5318,6 +5329,7 @@ Billbergia chlorantha,Billbergia chlorantha,1506204,scientific name,Billbergia c
 Billbergia dasilvae,Billbergia dasilvae,3761809,scientific name,Billbergia dasilvae,2026-12-03
 Billbergia decora,Billbergia decora,326783,scientific name,Billbergia decora,2026-12-03
 Billbergia distachia,Billbergia distachia,1093647,synonym,Billbergia distachya,2026-12-03
+Billbergia distachia,Billbergia distachya,1093647,scientific name,Billbergia distachya,2026-12-03
 Billbergia elegans,Billbergia elegans,714040,scientific name,Billbergia elegans,2026-12-03
 Billbergia euphemiae,Billbergia euphemiae,693537,scientific name,Billbergia euphemiae,2026-12-03
 Billbergia euphemiae,Billbergia euphemiae var. nudiflora,2704199,scientific name,Billbergia euphemiae var. nudiflora,2026-12-03
@@ -7215,6 +7227,7 @@ Capanemia carinata,Capanemia gehrtii,2703805,scientific name,Capanemia gehrtii,2
 Capanemia micromera,Capanemia micromera,2703806,scientific name,Capanemia micromera,2026-12-03
 Capanemia superflua,Capanemia superflua,154664,scientific name,Capanemia superflua,2026-12-03
 Capanemia superflua,Oncidium superfluum,154664,synonym,Capanemia superflua,2026-12-03
+Capanemia therezae,Capanemia theresae,2703807,scientific name,Capanemia theresae,2026-12-03
 Capanemia therezae,Capanemia therezae,2703807,equivalent name,Capanemia theresae,2026-12-03
 Caperonia buettneriacea,Caperonia buettneriacea,3768447,scientific name,Caperonia buettneriacea,2026-12-03
 Caperonia castaneifolia,Caperonia angustissima,3768446,scientific name,Caperonia angustissima,2026-12-03
@@ -7474,6 +7487,7 @@ Casearia hirsuta,Casearia hirsuta,3768932,scientific name,Casearia hirsuta,2026-
 Casearia killipii,Casearia killipii,312402,synonym,Neoptychocarpus killipii,2026-12-03
 Casearia killipii,Ptychocarpus killipii,312402,synonym,Neoptychocarpus killipii,2026-12-03
 Casearia lasiophylla,Casearia lasiophylla,2072224,scientific name,Casearia lasiophylla,2026-12-03
+Casearia luetzelburgii,Casearia luetzelbergii,2743222,scientific name,Casearia luetzelbergii,2026-12-03
 Casearia manausensis,Casearia manausensis,2780151,scientific name,Casearia manausensis,2026-12-03
 Casearia mariquitensis,Casearia mariquitensis,2780152,scientific name,Casearia mariquitensis,2026-12-03
 Casearia melliodora,Casearia melliodora,3768956,scientific name,Casearia melliodora,2026-12-03
@@ -9144,6 +9158,7 @@ Chascolytrum brachychaetum,Briza brachychaete,511976,synonym,Chascolytrum brachy
 Chascolytrum brachychaetum,Chascolytrum brachychaetum,511976,scientific name,Chascolytrum brachychaetum,2026-12-03
 Chascolytrum brachychaetum,Poidium brachychaetum,511976,synonym,Chascolytrum brachychaetum,2026-12-03
 Chascolytrum brasilense,Chascolytrum brasilense,2665941,scientific name,Chascolytrum brasilense,2026-12-03
+Chascolytrum brasilense,Chascolytrum brasiliense,2665941,equivalent name,Chascolytrum brasilense,2026-12-03
 Chascolytrum brizoides,Briza brizoides,391962,synonym,Chascolytrum brizoides,2026-12-03
 Chascolytrum brizoides,Calotheca brizoidea,391962,synonym,Chascolytrum brizoides,2026-12-03
 Chascolytrum brizoides,Calotheca brizoides,391962,synonym,Chascolytrum brizoides,2026-12-03
@@ -9555,6 +9570,7 @@ Chromolaena margaritensis,Chromolaena margaritensis,3774262,scientific name,Chro
 Chromolaena margaritensis,Eupatorium margaritense,3774262,synonym,Chromolaena margaritensis,2026-12-03
 Chromolaena mattogrossensis,Chromolaena mattogrossensis,3774263,scientific name,Chromolaena mattogrossensis,2026-12-03
 Chromolaena mattogrossensis,Eupatorium mattogrossense,3774263,synonym,Chromolaena mattogrossensis,2026-12-03
+Chromolaena maximiliani,Chromolaena maximilianii,1887444,scientific name,Chromolaena maximilianii,2026-12-03
 Chromolaena maximiliani,Eupatorium maximiliani,1887444,synonym,Chromolaena maximilianii,2026-12-03
 Chromolaena minasgeraesensis,Chromolaena minasgeraesensis,3774265,scientific name,Chromolaena minasgeraesensis,2026-12-03
 Chromolaena minasgeraesensis,Eupatorium minasgeraesense,3774265,synonym,Chromolaena minasgeraesensis,2026-12-03
@@ -10205,6 +10221,7 @@ Clowesia amazonica,Clowesia amazonica,1775389,scientific name,Clowesia amazonica
 Clowesia amazonica,Clowesia scurra,2811211,scientific name,Clowesia scurra,2026-12-03
 Clowesia warczewiczii,Catasetum scurra,2811211,synonym,Clowesia scurra,2026-12-03
 Clowesia warczewiczii,Clowesia warczewiczii,493934,synonym,Clowesia warczewitzii,2026-12-03
+Clowesia warczewiczii,Clowesia warczewitzii,493934,scientific name,Clowesia warczewitzii,2026-12-03
 Clusia aemygdioi,Clusia aemygdioi,2767524,scientific name,Clusia aemygdioi,2026-12-03
 Clusia amabilis,Clusia amabilis,3778519,scientific name,Clusia amabilis,2026-12-03
 Clusia amazonica,Clusia amazonica,156461,scientific name,Clusia amazonica,2026-12-03
@@ -11107,6 +11124,7 @@ Costus guanaiensis,Costus tarmicus,329247,synonym,Costus guanaiensis var. tarmic
 Costus guanaiensis,Costus ulei,3783105,scientific name,Costus ulei,2026-12-03
 Costus juruanus,Costus juruanus,2926113,scientific name,Costus juruanus,2026-12-03
 Costus lasius,Costus lasius,328769,scientific name,Costus lasius,2026-12-03
+Costus longibracteolatus,Costus longebracteolatus,328776,synonym,Costus longibracteolatus,2026-12-03
 Costus longibracteolatus,Costus longibracteolatus,328776,scientific name,Costus longibracteolatus,2026-12-03
 Costus prancei,Costus prancei,3237234,scientific name,Costus prancei,2026-12-03
 Costus pseudospiralis,Costus pseudospiralis,2976786,scientific name,Costus pseudospiralis,2026-12-03
@@ -13067,6 +13085,7 @@ Dalechampia clausseniana,Dalechampia clausseniana,3788837,scientific name,Dalech
 Dalechampia convolvuloides,Dalechampia convolvuloides,687725,scientific name,Dalechampia convolvuloides,2026-12-03
 Dalechampia coriacea,Dalechampia coriacea,687726,scientific name,Dalechampia coriacea,2026-12-03
 Dalechampia cujabensis,Dalechampia cujabensis,687727,synonym,Dalechampia cuyabensis,2026-12-03
+Dalechampia cujabensis,Dalechampia cuyabensis,687727,scientific name,Dalechampia cuyabensis,2026-12-03
 Dalechampia dioscoreifolia,Dalechampia dioscoreifolia,687730,scientific name,Dalechampia dioscoreifolia,2026-12-03
 Dalechampia dioscoreifolia,Dalechampia dioscoreifolia var. pubescens,687773,scientific name,Dalechampia dioscoreifolia var. pubescens,2026-12-03
 Dalechampia erythrostyla,Dalechampia erythrostyla,3788872,scientific name,Dalechampia erythrostyla,2026-12-03
@@ -15194,6 +15213,7 @@ Dyckia maracasensis,Dyckia maracasensis,1520630,scientific name,Dyckia maracasen
 Dyckia maracasensis,Dyckia milagrensis,1520633,scientific name,Dyckia milagrensis,2026-12-03
 Dyckia maranhensis,Dyckia maranhensis,3796221,scientific name,Dyckia maranhensis,2026-12-03
 Dyckia maritima,Dyckia maritima,1323226,scientific name,Dyckia maritima,2026-12-03
+Dyckia marnierlapostollei,Dyckia marnier-lapostollei,692702,scientific name,Dyckia marnier-lapostollei,2026-12-03
 Dyckia marnierlapostollei,Dyckia marnierlapostollei var. estevesii,1225089,synonym,Dyckia marnier-lapostollei var. estevesii,2026-12-03
 Dyckia martinellii,Dyckia martinellii,2518446,scientific name,Dyckia martinellii,2026-12-03
 Dyckia mauriziae,Dyckia mauriziae,3796222,scientific name,Dyckia mauriziae,2026-12-03
@@ -15647,6 +15667,7 @@ Eleocharis nigrescens,Eleocharis nigrescens,863299,scientific name,Eleocharis ni
 Eleocharis nudipes,Eleocharis nudipes,863344,scientific name,Eleocharis nudipes,2026-12-03
 Eleocharis nudipes,Isolepis nudipes,863344,synonym,Eleocharis nudipes,2026-12-03
 Eleocharis obpyriformis,Eleocharis obpyriformis,3797692,scientific name,Eleocharis obpyriformis,2026-12-03
+Eleocharis obtusetrigona,Eleocharis obtusitrigona,679959,scientific name,Eleocharis obtusitrigona,2026-12-03
 Eleocharis obtusetrigona,Limnochloa obtusitrigona,679959,synonym,Eleocharis obtusitrigona,2026-12-03
 Eleocharis olivaceonux,Eleocharis olivaceonux,3797695,scientific name,Eleocharis olivaceonux,2026-12-03
 Eleocharis pachystyla,Eleocharis pachystyla,863346,scientific name,Eleocharis pachystyla,2026-12-03
@@ -16921,6 +16942,7 @@ Eugenia andiraana,Eugenia andiraana,3805052,scientific name,Eugenia andiraana,20
 Eugenia angelyana,Eugenia angelyana,3805053,scientific name,Eugenia angelyana,2026-12-03
 Eugenia angustissima,Eugenia angustissima,2083126,scientific name,Eugenia angustissima,2026-12-03
 Eugenia anisomischa,Eugenia anisomischa,3805054,scientific name,Eugenia anisomischa,2026-12-03
+Eugenia anomala,Hexachlamys emerichii,1231858,scientific name,Hexachlamys emerichii,2026-12-03
 Eugenia anomala,Hexachlamys humilis,1231861,synonym,Eugenia humilis,2026-12-03
 Eugenia anomala,Hexachlamys toledoi,3805857,synonym,Eugenia toledoi,2026-12-03
 Eugenia anthropophaga,Eugenia anthropophaga,3805057,scientific name,Eugenia anthropophaga,2026-12-03
@@ -16938,6 +16960,7 @@ Eugenia aubletiana,Calycorectes bergii,1937581,synonym,Eugenia neolatifolia,2026
 Eugenia augustana,Eugenia augustana,3805079,scientific name,Eugenia augustana,2026-12-03
 Eugenia aurata,Eugenia aurata,1924173,scientific name,Eugenia aurata,2026-12-03
 Eugenia azeda,Eugenia azeda,3805083,scientific name,Eugenia azeda,2026-12-03
+Eugenia azuruensis,Eugenia azurensis,2083127,scientific name,Eugenia azurensis,2026-12-03
 Eugenia bacopari,Eugenia bacopari,1231844,scientific name,Eugenia bacopari,2026-12-03
 Eugenia badia,Eugenia badia,3805084,scientific name,Eugenia badia,2026-12-03
 Eugenia bahiana,Eugenia bahiana,3805085,scientific name,Eugenia bahiana,2026-12-03
@@ -17358,6 +17381,7 @@ Eugenia sulcata,Eugenia sulcata,375225,scientific name,Eugenia sulcata,2026-12-0
 Eugenia sulcatifolia,Eugenia sulcatifolia,3805822,scientific name,Eugenia sulcatifolia,2026-12-03
 Eugenia superba,Eugenia superba,3805825,scientific name,Eugenia superba,2026-12-03
 Eugenia supraaxillaris,Eugenia convexinervia,1453375,scientific name,Eugenia convexinervia,2026-12-03
+Eugenia supraaxillaris,Eugenia supra-axillaris,1924184,synonym,Eugenia supraaxillaris,2026-12-03
 Eugenia supraaxillaris,Eugenia supraaxillaris,1924184,scientific name,Eugenia supraaxillaris,2026-12-03
 Eugenia tenuiflora,Eugenia tenuiflora,3805835,scientific name,Eugenia tenuiflora,2026-12-03
 Eugenia tenuipedunculata,Eugenia brevistyla,1453371,scientific name,Eugenia brevistyla,2026-12-03
@@ -17466,6 +17490,7 @@ Euphorbia comosa,Euphorbia comosa,212872,scientific name,Euphorbia comosa,2026-1
 Euphorbia comosa,Euphorbia lupulina,457254,scientific name,Euphorbia lupulina,2026-12-03
 Euphorbia crossadenia,Euphorbia crossadenia,212873,scientific name,Euphorbia crossadenia,2026-12-03
 Euphorbia dioeca,Chamaesyce dioeca,1046452,synonym,Euphorbia dioeca,2026-12-03
+Euphorbia dioeca,Chamaesyce dioica,1046452,synonym,Euphorbia dioeca,2026-12-03
 Euphorbia dioeca,Euphorbia dioeca,1046452,scientific name,Euphorbia dioeca,2026-12-03
 Euphorbia elodes,Euphorbia elodes,1281350,scientific name,Euphorbia elodes,2026-12-03
 Euphorbia goyazensis,Euphorbia goyazensis,1194363,scientific name,Euphorbia goyazensis,2026-12-03
@@ -19266,6 +19291,7 @@ Gomesa hydrophila,Gomesa hydrophila,585885,scientific name,Gomesa hydrophila,202
 Gomesa hydrophila,Oncidium chapadense,3813139,synonym,Gomesa chapadensis,2026-12-03
 Gomesa hydrophila,Oncidium hydrophilum,585885,synonym,Gomesa hydrophila,2026-12-03
 Gomesa imperatoris-maximiliani,Gomesa imperatoris-maximiliani,590502,scientific name,Gomesa imperatoris-maximiliani,2026-12-03
+Gomesa imperatoris-maximiliani,Gomesa imperatorismaximiliani,590502,equivalent name,Gomesa imperatoris-maximiliani,2026-12-03
 Gomesa imperatoris-maximiliani,Oncidium crispum,590502,synonym,Gomesa imperatoris-maximiliani,2026-12-03
 Gomesa imperatoris-maximiliani,Oncidium imperatoris-maximiliani,590502,synonym,Gomesa imperatoris-maximiliani,2026-12-03
 Gomesa itapetingensis,Gomesa itapetingensis,3813160,scientific name,Gomesa itapetingensis,2026-12-03
@@ -19738,6 +19764,8 @@ Grazielia nummularia,Eupatorium nummularia,3813792,synonym,Grazielia nummularia,
 Grazielia nummularia,Grazielia nummularia,3813792,scientific name,Grazielia nummularia,2026-12-03
 Grazielia schultzii,Grazielia schultzii,3813793,scientific name,Grazielia schultzii,2026-12-03
 Grazielia serrata,Grazielia serrata,1745069,scientific name,Grazielia serrata,2026-12-03
+Grazielodendron rio-docensis,Grazielodendron rio-docense,114989,synonym,Grazielodendron riodocense,2026-12-03
+Grazielodendron rio-docensis,Grazielodendron riodocense,114989,scientific name,Grazielodendron riodocense,2026-12-03
 Griffinia alba,Griffinia alba,2175703,scientific name,Griffinia alba,2026-12-03
 Griffinia albolineata,Griffinia albolineata,3741445,scientific name,Griffinia albolineata,2026-12-03
 Griffinia angustifolia,Griffinia angustifolia,3741446,scientific name,Griffinia angustifolia,2026-12-03
@@ -20530,6 +20558,7 @@ Handroanthus vellosoi,Tabebuia vellosoi,2364053,synonym,Handroanthus vellosoi,20
 Hapalorchis cymbirostris,Hapalorchis cymbirostris,3816170,scientific name,Hapalorchis cymbirostris,2026-12-03
 Hapalorchis lineatus,Cyclopogon stenoglossus,3787004,scientific name,Cyclopogon stenoglossus,2026-12-03
 Hapalorchis lineatus,Hapalorchis cheirostyloides,3816169,scientific name,Hapalorchis cheirostyloides,2026-12-03
+Hapalorchis lineatus,Hapalorchis lineata,683361,scientific name,Hapalorchis lineata,2026-12-03
 Hapalorchis lineatus,Hapalorchis lineatus,683361,synonym,Hapalorchis lineata,2026-12-03
 Hapalorchis lineatus,Spiranthes lineata,683361,synonym,Hapalorchis lineata,2026-12-03
 Hapalorchis micranthus,Cyclopogon micranthus,2067440,scientific name,Cyclopogon micranthus,2026-12-03
@@ -20575,6 +20604,7 @@ Hatiora herminiae,Hatiora herminiae,722784,scientific name,Hatiora herminiae,202
 Hatiora salicornioides,Hatiora salicornioides,154428,scientific name,Hatiora salicornioides,2026-12-03
 Hatiora salicornioides,Hatiora salicornoides,154428,synonym,Hatiora salicornioides,2026-12-03
 Hatiora salicornioides,Rhipsalis salicornioides,154428,synonym,Hatiora salicornioides,2026-12-03
+Hatiora salicornioides,Rhipsalis salicornoides,154428,synonym,Hatiora salicornioides,2026-12-03
 Hatschbachiella polyclada,Eupatorium polycladum,1745074,synonym,Hatschbachiella polyclada,2026-12-03
 Hatschbachiella polyclada,Hatschbachiella polyclada,1745074,scientific name,Hatschbachiella polyclada,2026-12-03
 Hatschbachiella tweedieana,Eupatorium steviifolium,3378885,synonym,Austroeupatorium steviifolium,2026-12-03
@@ -20594,6 +20624,7 @@ Hebanthe erianthos,Iresine erianthos,1004392,synonym,Hebanthe erianthos,2026-12-
 Hebanthe erianthos,Pfaffia paniculata,451948,synonym,Hebanthe paniculata,2026-12-03
 Hebanthe grandiflora,Hebanthe grandiflora,451947,scientific name,Hebanthe grandiflora,2026-12-03
 Hebanthe grandiflora,Iresine grandiflora,451947,synonym,Hebanthe grandiflora,2026-12-03
+Hebanthe occidentallis,Hebanthe occidentalis,240069,scientific name,Hebanthe occidentalis,2026-12-03
 Hebanthe occidentallis,Pfaffia occidentalis,240069,synonym,Hebanthe occidentalis,2026-12-03
 Hebanthe reticulata,Gomphrena reticulata,3816359,synonym,Hebanthe reticulata,2026-12-03
 Hebanthe reticulata,Hebanthe reticulata,3816359,scientific name,Hebanthe reticulata,2026-12-03
@@ -20686,6 +20717,7 @@ Heliconia farinosa,Heliconia farinosa,1932226,scientific name,Heliconia farinosa
 Heliconia farinosa,Heliconia sampaioana,1932226,synonym,Heliconia farinosa,2026-12-03
 Heliconia farinosa,Heliconia velloziana,1932311,scientific name,Heliconia velloziana,2026-12-03
 Heliconia hirsuta,Heliconia hirsuta,1765302,scientific name,Heliconia hirsuta,2026-12-03
+Heliconia julianii,Heliconia juliani,1932240,scientific name,Heliconia juliani,2026-12-03
 Heliconia julianii,Heliconia lasiorachis,1932246,scientific name,Heliconia lasiorachis,2026-12-03
 Heliconia julianii,Heliconia velutina,1932312,scientific name,Heliconia velutina,2026-12-03
 Heliconia juruana,Heliconia juruana,1932241,scientific name,Heliconia juruana,2026-12-03
@@ -21804,6 +21836,7 @@ Hymenolobium alagoanum,Hymenolobium alagoanum,588928,scientific name,Hymenolobiu
 Hymenolobium excelsum,Hymenolobium excelsum,132447,scientific name,Hymenolobium excelsum,2026-12-03
 Hymenolobium flavum,Hymenolobium flavum,588929,scientific name,Hymenolobium flavum,2026-12-03
 Hymenolobium grazielanum,Hymenolobium grazielanum,1231545,scientific name,Hymenolobium grazielanum,2026-12-03
+Hymenolobium heringerianum,Hymenolobium heringeranum,1231546,scientific name,Hymenolobium heringeranum,2026-12-03
 Hymenolobium heringerianum,Hymenolobium heringerianum,1231546,synonym,Hymenolobium heringeranum,2026-12-03
 Hymenolobium heterocarpum,Hymenolobium heterocarpum,1231547,scientific name,Hymenolobium heterocarpum,2026-12-03
 Hymenolobium janeirense,Hymenolobium janeirense,1231548,scientific name,Hymenolobium janeirense,2026-12-03
@@ -22351,6 +22384,7 @@ Ilex suber,Ilex suber,3827089,scientific name,Ilex suber,2026-12-03
 Ilex taubertiana,Ilex taubertiana,224368,scientific name,Ilex taubertiana,2026-12-03
 Ilex theezans,Ilex friburgensis,3826907,scientific name,Ilex friburgensis,2026-12-03
 Ilex theezans,Ilex theezans,185555,synonym,Ilex theizans,2026-12-03
+Ilex theezans,Ilex theizans,185555,scientific name,Ilex theizans,2026-12-03
 Ilex trichothyrsa,Ilex trichothyrsa,504114,scientific name,Ilex trichothyrsa,2026-12-03
 Ilex uleana,Ilex uleana,3827110,scientific name,Ilex uleana,2026-12-03
 Imeria memorabilis,Eupatorium memorabile,1745082,synonym,Imeria memorabilis,2026-12-03
@@ -22391,6 +22425,7 @@ Inga bifoliolata,Inga bifoliolata,3828138,scientific name,Inga bifoliolata,2026-
 Inga blanchetiana,Inga blanchetiana,2793459,scientific name,Inga blanchetiana,2026-12-03
 Inga bollandii,Inga bollandii,3393866,scientific name,Inga bollandii,2026-12-03
 Inga bourgoni,Inga bourgoni,486052,synonym,Inga bourgonii,2026-12-03
+Inga bourgoni,Inga bourgonii,486052,scientific name,Inga bourgonii,2026-12-03
 Inga brachyrhachis,Inga brachyrhachis,1964169,scientific name,Inga brachyrhachis,2026-12-03
 Inga brachystachys,Inga brachystachys,597306,scientific name,Inga brachystachys,2026-12-03
 Inga brevipes,Inga brevipes,668908,scientific name,Inga brevipes,2026-12-03
@@ -22666,6 +22701,7 @@ Ipomoea malpighipila,Ipomoea malpighipila,2613447,scientific name,Ipomoea malpig
 Ipomoea malvaeoides,Ipomoea malvaeoides,2607139,scientific name,Ipomoea malvaeoides,2026-12-03
 Ipomoea malvaeoides,Ipomoea revoluta,3828485,scientific name,Ipomoea revoluta,2026-12-03
 Ipomoea malvaviscoides,Ipomoea malvaviscoides,3828433,scientific name,Ipomoea malvaviscoides,2026-12-03
+Ipomoea marabaensis,Ipomoea marabensis,2029530,scientific name,Ipomoea marabensis,2026-12-03
 Ipomoea maranhensis,Ipomoea maranhensis,3828434,scientific name,Ipomoea maranhensis,2026-12-03
 Ipomoea marcellia,Ipomoea marcellia,2607140,scientific name,Ipomoea marcellia,2026-12-03
 Ipomoea maurandioides,Ipomoea maurandioides,2575954,scientific name,Ipomoea maurandioides,2026-12-03
@@ -23114,6 +23150,7 @@ Jatropha dissecta,Jatropha dissecta,3829680,scientific name,Jatropha dissecta,20
 Jatropha dissecta,Jatropha gossypiifolia var. dissecta,3829680,synonym,Jatropha dissecta,2026-12-03
 Jatropha elliptica,Adenoropium ellipticum,2833433,synonym,Jatropha elliptica,2026-12-03
 Jatropha elliptica,Jatropha elliptica,2833433,scientific name,Jatropha elliptica,2026-12-03
+Jatropha gossypiifolia,Jatropha gossypifolia,454931,synonym,Jatropha gossypiifolia,2026-12-03
 Jatropha gossypiifolia,Jatropha gossypiifolia,454931,scientific name,Jatropha gossypiifolia,2026-12-03
 Jatropha grossidentata,Jatropha grossidentata,3366561,scientific name,Jatropha grossidentata,2026-12-03
 Jatropha isabellei,Jatropha isabellei,3829700,scientific name,Jatropha isabellei,2026-12-03
@@ -23374,6 +23411,7 @@ Justicia parahyba,Justicia parahyba,3830594,scientific name,Justicia parahyba,20
 Justicia pectoralis,Dianthera pectoralis,2899643,scientific name,Dianthera pectoralis,2026-12-03
 Justicia pectoralis,Justicia pectoralis,2899643,synonym,Dianthera pectoralis,2026-12-03
 Justicia pectoralis,Justicia pectoralis var. stenophylla,2907127,synonym,[Justicia] pectoralis var. stenophylla,2026-12-03
+Justicia phaeocarpa,Harpochilus phacocarpus,1603654,synonym,Justicia phaeocarpa,2026-12-03
 Justicia phaeocarpa,Justicia phaeocarpa,1603654,scientific name,Justicia phaeocarpa,2026-12-03
 Justicia phyllocalyx,Justicia phyllocalyx,2038545,scientific name,Justicia phyllocalyx,2026-12-03
 Justicia phyllocalyx,Poikilacanthus humilis,3868027,scientific name,Poikilacanthus humilis,2026-12-03
@@ -23725,6 +23763,7 @@ Lafoensia punicifolia,Lafoensia punicifolia,681451,scientific name,Lafoensia pun
 Lafoensia vandelliana,Lafoensia vandelliana,3833258,scientific name,Lafoensia vandelliana,2026-12-03
 Lagascea mollis,Lagascea mollis,1475413,scientific name,Lagascea mollis,2026-12-03
 Lagenocarpus adamantinus,Lagenocarpus tristis,2770527,scientific name,Lagenocarpus tristis,2026-12-03
+Lagenocarpus albo-niger,Lagenocarpus alboniger,306628,scientific name,Lagenocarpus alboniger,2026-12-03
 Lagenocarpus albo-niger,Scleria albonigra,306628,synonym,Lagenocarpus alboniger,2026-12-03
 Lagenocarpus albo-niger,Scleria tristis,2770527,synonym,Lagenocarpus tristis,2026-12-03
 Lagenocarpus bracteosus,Lagenocarpus bracteosus,2770530,scientific name,Lagenocarpus bracteosus,2026-12-03
@@ -23772,6 +23811,7 @@ Lankesterella caespitosa,Hetaeria caespitosa,3833488,synonym,Lankesterella caesp
 Lankesterella caespitosa,Lankesterella caespitosa,3833488,scientific name,Lankesterella caespitosa,2026-12-03
 Lankesterella caespitosa,Lankesterella salehi,3833493,scientific name,Lankesterella salehi,2026-12-03
 Lankesterella ceracifolia,Lankesterella ceracifolia,683362,scientific name,Lankesterella ceracifolia,2026-12-03
+Lankesterella gnoma,Lankesterella gnomus,426905,scientific name,Lankesterella gnomus,2026-12-03
 Lankesterella gnoma,Stenorrhynchos gnomus,426905,synonym,Lankesterella gnomus,2026-12-03
 Lankesterella longicollis,Lankesterella longicollis,3833490,scientific name,Lankesterella longicollis,2026-12-03
 Lankesterella longicollis,Stenorrhynchos longicolle,3833490,synonym,Lankesterella longicollis,2026-12-03
@@ -24311,6 +24351,7 @@ Leandra rufescens,Miconia asperiuscula,3028411,scientific name,Miconia asperiusc
 Leandra rufescens,Tschudya asperiuscula,3028411,synonym,Miconia asperiuscula,2026-12-03
 Leandra rufescens,Tschudya rufescens,3028411,synonym,Miconia asperiuscula,2026-12-03
 Leandra sabiaensis,Leandra sabiaensis,427201,synonym,Miconia sabiaensis,2026-12-03
+Leandra sabiaensis,Leandra sabianensis,427201,synonym,Miconia sabiaensis,2026-12-03
 Leandra sabiaensis,Miconia sabiaensis,427201,scientific name,Miconia sabiaensis,2026-12-03
 Leandra salicina,Leandra salicina,476998,synonym,Miconia salicina,2026-12-03
 Leandra salicina,Melastoma salicinum,476998,synonym,Miconia salicina,2026-12-03
@@ -25419,6 +25460,7 @@ Lophophytum bolivianum,Lophophytum mirabile subsp. bolivianum,1813629,scientific
 Lophophytum mirabile,Lophophytum mirabile,1718259,scientific name,Lophophytum mirabile,2026-12-03
 Lophophytum mirabile,Lophophytum mirabile subsp. mirabile,1718260,scientific name,Lophophytum mirabile subsp. mirabile,2026-12-03
 Lophophytum pyramidale,Archimedea pyramidalis,2983325,synonym,Lophophytum pyramidale,2026-12-03
+Lophophytum pyramidale,Lophophytum leandri,1618140,scientific name,Lophophytum leandri,2026-12-03
 Lophophytum pyramidale,Lophophytum leandrii,1618140,equivalent name,Lophophytum leandri,2026-12-03
 Lophophytum pyramidale,Lophophytum pyramidale,2983325,scientific name,Lophophytum pyramidale,2026-12-03
 Lophophytum rizzoi,Lophophytum rizzoi,3776888,scientific name,Lophophytum rizzoi,2026-12-03
@@ -25540,6 +25582,8 @@ Ludwigia peruviana,Ludwigia peruviana,22661,scientific name,Ludwigia peruviana,2
 Ludwigia pseudonarcissus,Ludwigia pseudonarcissus,1892885,scientific name,Ludwigia pseudonarcissus,2026-12-03
 Ludwigia quadrangularis,Ludwigia quadrangularis,1892886,scientific name,Ludwigia quadrangularis,2026-12-03
 Ludwigia rigida,Ludwigia rigida,1570333,scientific name,Ludwigia rigida,2026-12-03
+Ludwigia sedioides,Jussiaea sedoides,1241828,synonym,Ludwigia sedoides,2026-12-03
+Ludwigia sedioides,Ludwigia sedoides,1241828,scientific name,Ludwigia sedoides,2026-12-03
 Ludwigia sericea,Ludwigia sericea,1852355,scientific name,Ludwigia sericea,2026-12-03
 Ludwigia tomentosa,Jussiaea tomentosa,3842280,synonym,Ludwigia tomentosa,2026-12-03
 Ludwigia tomentosa,Ludwigia tomentosa,3842280,scientific name,Ludwigia tomentosa,2026-12-03
@@ -25563,6 +25607,7 @@ Lueheopsis rosea,Luehea rosea,2321299,synonym,Lueheopsis rosea,2026-12-03
 Lueheopsis rosea,Lueheopsis rosea,2321299,scientific name,Lueheopsis rosea,2026-12-03
 Lueheopsis schultesii,Luehea altheiflora,3842293,synonym,Lueheopsis althaeiflora,2026-12-03
 Luetzelburgia amazonica,Luetzelburgia amazonica,1226394,scientific name,Luetzelburgia amazonica,2026-12-03
+Luetzelburgia andradelimae,Luetzelburgia andrade-limae,1224778,scientific name,Luetzelburgia andrade-limae,2026-12-03
 Luetzelburgia andradelimae,Luetzelburgia andradelimae,1224778,equivalent name,Luetzelburgia andrade-limae,2026-12-03
 Luetzelburgia auriculata,Luetzelburgia auriculata,149660,scientific name,Luetzelburgia auriculata,2026-12-03
 Luetzelburgia bahiensis,Luetzelburgia bahiensis,212698,scientific name,Luetzelburgia bahiensis,2026-12-03
@@ -25765,6 +25810,7 @@ Lycianthes repens,Solanum violifolium,1792590,scientific name,Solanum violifoliu
 Lycianthes stenoloba,Lycianthes stenoloba,3842827,scientific name,Lycianthes stenoloba,2026-12-03
 Lycianthes stenoloba,Solanum stenolobum,3842827,synonym,Lycianthes stenoloba,2026-12-03
 Lycium boerhaaviifolium,Grabowskia duplicata,127631,scientific name,Grabowskia duplicata,2026-12-03
+Lycium boerhaaviifolium,Lycium boerhaviifolium,127630,synonym,Grabowskia boerhaviifolia,2026-12-03
 Lycium cestroides,Lycium cestroides,33116,scientific name,Lycium cestroides,2026-12-03
 Lycium glomeratum,Lycium glomeratum,3754311,scientific name,Lycium glomeratum,2026-12-03
 Lycium glomeratum,Lycium morongii,112875,scientific name,Lycium morongii,2026-12-03
@@ -25964,6 +26010,7 @@ Machaerium punctatum,Nissolia punctata,1963801,synonym,Machaerium punctatum,2026
 Machaerium quinata,Machaerium quinata,1889011,scientific name,Machaerium quinata,2026-12-03
 Machaerium reticulatum,Machaerium reticulatum,3089706,scientific name,Machaerium reticulatum,2026-12-03
 Machaerium robsonianum,Machaerium robsonianum,3473918,scientific name,Machaerium robsonianum,2026-12-03
+Machaerium robsonianum,Machaerium robsonnianum,1954622,scientific name,Machaerium robsonnianum,2026-12-03
 Machaerium ruddianum,Machaerium ruddianum,1954623,scientific name,Machaerium ruddianum,2026-12-03
 Machaerium salzmannii,Machaerium salzmannii,1963802,scientific name,Machaerium salzmannii,2026-12-03
 Machaerium scleroxylon,Machaerium scleroxylon,225113,scientific name,Machaerium scleroxylon,2026-12-03
@@ -26115,6 +26162,7 @@ Macropsychanthus glaber,Macropsychanthus glaber,124593,scientific name,Macropsyc
 Macropsychanthus grandiflorus,Dioclea grandiflora,3837,synonym,Macropsychanthus grandiflorus,2026-12-03
 Macropsychanthus grandiflorus,Macropsychanthus grandiflorus,3837,scientific name,Macropsychanthus grandiflorus,2026-12-03
 Macropsychanthus grandistipula,Dioclea grandistipula,1457462,synonym,Macropsychanthus grandistipulus,2026-12-03
+Macropsychanthus grandistipula,Macropsychanthus grandistipulus,1457462,scientific name,Macropsychanthus grandistipulus,2026-12-03
 Macropsychanthus huberi,Dioclea huberi,2795307,scientific name,Dioclea huberi,2026-12-03
 Macropsychanthus huberi,Macropsychanthus huberi,2795307,synonym,Dioclea huberi,2026-12-03
 Macropsychanthus latifolius,Dioclea latifolia,1457465,synonym,Macropsychanthus latifolius,2026-12-03
@@ -26154,6 +26202,7 @@ Macroptilium erythroloma,Macroptilium erythroloma,77317,scientific name,Macropti
 Macroptilium erythroloma,Phaseolus erythroloma,77317,synonym,Macroptilium erythroloma,2026-12-03
 Macroptilium gracile,Macroptilium gracile,260884,scientific name,Macroptilium gracile,2026-12-03
 Macroptilium gracile,Macroptilium longepedunculatum,260886,synonym,Macroptilium gracile var. longepedunculatum,2026-12-03
+Macroptilium gracile,Macroptilium longipedunculatum,260886,synonym,Macroptilium gracile var. longepedunculatum,2026-12-03
 Macroptilium gracile,Phaseolus campestris,3843463,synonym,Macroptilium campestre,2026-12-03
 Macroptilium gracile,Phaseolus gracilis,260884,synonym,Macroptilium gracile,2026-12-03
 Macroptilium gracile,Phaseolus longepedunculatus,260886,synonym,Macroptilium gracile var. longepedunculatum,2026-12-03
@@ -27172,6 +27221,7 @@ Maxillaria paranaensis,Maxillaria paranaensis,2171571,scientific name,Maxillaria
 Maxillaria parkeri,Maxillaria loretoensis,429159,scientific name,Maxillaria loretoensis,2026-12-03
 Maxillaria parkeri,Maxillaria multiflora,350306,scientific name,Maxillaria multiflora,2026-12-03
 Maxillaria parkeri,Maxillaria parkeri,3896347,scientific name,Maxillaria parkeri,2026-12-03
+Maxillaria parkeri,Maxillaria parkerii,350323,scientific name,Maxillaria parkerii,2026-12-03
 Maxillaria parviflora,Camaridium micranthum,350324,synonym,Maxillaria parviflora,2026-12-03
 Maxillaria parviflora,Camaridium vestitum,350324,synonym,Maxillaria parviflora,2026-12-03
 Maxillaria parviflora,Maxillaria conferta,350193,scientific name,Maxillaria conferta,2026-12-03
@@ -27218,6 +27268,7 @@ Maxillaria schultesii,Maxillaria schultesii,3896404,scientific name,Maxillaria s
 Maxillaria schunkeana,Brasiliorchis schunkeana,350364,synonym,Maxillaria schunkeana,2026-12-03
 Maxillaria schunkeana,Maxillaria schunkeana,350364,scientific name,Maxillaria schunkeana,2026-12-03
 Maxillaria scorpioidea,Maxillaria scorpioidea,350365,scientific name,Maxillaria scorpioidea,2026-12-03
+Maxillaria scorpioidea,Maxillaria scorpoidea,350365,synonym,Maxillaria scorpioidea,2026-12-03
 Maxillaria silvana,Maxillaria silvana,350369,scientific name,Maxillaria silvana,2026-12-03
 Maxillaria splendens,Maxillaria splendens,350371,scientific name,Maxillaria splendens,2026-12-03
 Maxillaria subrepens,Maxillaria danielae,350410,scientific name,Maxillaria danielae,2026-12-03
@@ -27374,6 +27425,7 @@ Melicoccus lepidopetalus,Melicoccus lepidopetalus,557011,scientific name,Melicoc
 Melicoccus oliviformis,Melicoccus oliviformis,3848105,scientific name,Melicoccus oliviformis,2026-12-03
 Melicoccus pedicellaris,Melicoccus pedicellaris,597320,scientific name,Melicoccus pedicellaris,2026-12-03
 Melidiscus giganteus,Cleome viridiflora,202656,scientific name,Cleome viridiflora,2026-12-03
+Melidiscus giganteus,Melidiscus gigantea,860696,scientific name,Melidiscus gigantea,2026-12-03
 Meliosma chartacea,Meliosma chartacea,1705938,scientific name,Meliosma chartacea,2026-12-03
 Meliosma itatiaiae,Meliosma itatiaiae,3848266,scientific name,Meliosma itatiaiae,2026-12-03
 Meliosma sellowii,Meliosma sellowii,2072263,scientific name,Meliosma sellowii,2026-12-03
@@ -27762,6 +27814,7 @@ Mickelia lindigii,Chrysodium lindigii,2769821,synonym,Mickelia lindigii,2026-12-
 Mickelia lindigii,Mickelia lindigii,2769821,scientific name,Mickelia lindigii,2026-12-03
 Mickelia nicotianifolia,Acrostichum nicotianifolium,449825,synonym,Mickelia nicotianifolia,2026-12-03
 Mickelia nicotianifolia,Aglaomorpha acuminata,194886,scientific name,Aglaomorpha acuminata,2026-12-03
+Mickelia nicotianifolia,Anapausia nicotianifolia,449825,synonym,Mickelia nicotianifolia,2026-12-03
 Mickelia nicotianifolia,Anapausia nicotianifolium,449825,synonym,Mickelia nicotianifolia,2026-12-03
 Mickelia nicotianifolia,Bolbitis nicotianifolia,449825,synonym,Mickelia nicotianifolia,2026-12-03
 Mickelia nicotianifolia,Gymnopteris acuminata,194886,synonym,Aglaomorpha acuminata,2026-12-03
@@ -29045,6 +29098,7 @@ Mimosa morroensis,Mimosa morroensis,1075662,scientific name,Mimosa morroensis,20
 Mimosa multiceps,Mimosa multiceps,2922684,scientific name,Mimosa multiceps,2026-12-03
 Mimosa multiplex,Mimosa multiplex,3851477,scientific name,Mimosa multiplex,2026-12-03
 Mimosa myriadenia,Entada myriadenia,397626,synonym,Mimosa myriadena,2026-12-03
+Mimosa myriadenia,Mimosa myriadena,397626,scientific name,Mimosa myriadena,2026-12-03
 Mimosa myriadenia,Mimosa myriadenia,397626,synonym,Mimosa myriadena,2026-12-03
 Mimosa myriadenia,Mimosa myriadenia var. dispersa,399179,synonym,Mimosa myriadena var. dispersa,2026-12-03
 Mimosa myriadenia,Mimosa myriadenia var. punctulata,648410,scientific name,Mimosa myriadenia var. punctulata,2026-12-03
@@ -29387,6 +29441,7 @@ Mnesithea subgibbosa,Rhytachne subgibbosa,3777047,scientific name,Rhytachne subg
 Mnesithea subgibbosa,Rottboellia loricata subsp. subgibbosa,3777047,synonym,Rhytachne subgibbosa,2026-12-03
 Modiola caroliniana,Modiola caroliniana,217319,scientific name,Modiola caroliniana,2026-12-03
 Modiolastrum lateritium,Modiolastrum lateritium,217321,synonym,Modiolastrum lateritum,2026-12-03
+Modiolastrum lateritium,Modiolastrum lateritum,217321,scientific name,Modiolastrum lateritum,2026-12-03
 Modiolastrum malvifolium,Modiola malvifolia,3851772,synonym,Modiolastrum malvifolium,2026-12-03
 Modiolastrum malvifolium,Modiolastrum malvifolium,3851772,scientific name,Modiolastrum malvifolium,2026-12-03
 Modiolastrum palustre,Malvastrum palustre,3851773,synonym,Modiolastrum palustre,2026-12-03
@@ -29980,8 +30035,10 @@ Muellera virgilioides,Lonchocarpus virgilioides,2004881,synonym,Muellera virgili
 Muellera virgilioides,Muellera virgilioides,2004881,scientific name,Muellera virgilioides,2026-12-03
 Muellera virgilioides,Sphinctolobium virgilioides,2004881,synonym,Muellera virgilioides,2026-12-03
 Muhlenbergia beyrichiana,Muhlenbergia beyrichiana,751691,scientific name,Muhlenbergia beyrichiana,2026-12-03
+Muhlenbergia beyrichiana,Muhlenbergia beyrichianum,751691,synonym,Muhlenbergia beyrichiana,2026-12-03
 Muhlenbergia beyrichiana,Pereilema beyrichianum,751691,synonym,Muhlenbergia beyrichiana,2026-12-03
 Muhlenbergia bryophila,Aegopogon bryophilus,798083,synonym,Muhlenbergia bryophilus,2026-12-03
+Muhlenbergia bryophila,Muhlenbergia bryophilus,798083,scientific name,Muhlenbergia bryophilus,2026-12-03
 Muhlenbergia cenchroides,Aegopogon cenchroides,160573,synonym,Muhlenbergia cenchroides,2026-12-03
 Muhlenbergia cenchroides,Aegopogon geminiflorus var. breviglumis,2914766,synonym,Muhlenbergia brevigluma,2026-12-03
 Muhlenbergia cenchroides,Muhlenbergia brevigluma,2914766,scientific name,Muhlenbergia brevigluma,2026-12-03
@@ -30214,6 +30271,7 @@ Myrcia corticosa,Calyptranthes corticosa,3853327,synonym,Myrcia corticosa,2026-1
 Myrcia corticosa,Myrcia corticosa,3853327,scientific name,Myrcia corticosa,2026-12-03
 Myrcia costeira,Myrcia costeira,1842106,scientific name,Myrcia costeira,2026-12-03
 Myrcia coumete,Eugenia coumete,1134154,synonym,Myrcia coumete,2026-12-03
+Myrcia coumete,Myrcia coumeta,1134154,equivalent name,Myrcia coumete,2026-12-03
 Myrcia coumete,Myrcia coumete,1134154,scientific name,Myrcia coumete,2026-12-03
 Myrcia crassa,Myrcia crassa,3853328,scientific name,Myrcia crassa,2026-12-03
 Myrcia crebra,Calyptranthes crebra,3853330,synonym,Myrcia crebra,2026-12-03
@@ -31217,7 +31275,9 @@ Neomarica northiana,Trimezia northiana,152736,synonym,Neomarica northiana,2026-1
 Neomarica pardina,Trimezia pardina,3890482,scientific name,Trimezia pardina,2026-12-03
 Neomarica portosecurensis,Trimezia portosecurensis,3890483,scientific name,Trimezia portosecurensis,2026-12-03
 Neomarica sabinei,Neomarica fluminensis,1201178,scientific name,Neomarica fluminensis,2026-12-03
+Neomarica sabinei,Neomarica sabini,2507957,scientific name,Neomarica sabini,2026-12-03
 Neomarica sabinei,Trimezia fluminensis,1201178,synonym,Neomarica fluminensis,2026-12-03
+Neomarica sabinei,Trimezia sabini,2507957,synonym,Neomarica sabini,2026-12-03
 Neomarica sancti-vicentei,Neomarica sancti-vicentei,2507958,scientific name,Neomarica sancti-vicentei,2026-12-03
 Neomarica sergipensis,Neomarica sergipensis,3890487,synonym,Trimezia sergipensis,2026-12-03
 Neomarica sergipensis,Trimezia sergipensis,3890487,scientific name,Trimezia sergipensis,2026-12-03
@@ -31464,6 +31524,7 @@ Nidularium mangaratibense,Nidularium mangaratibense,3855309,scientific name,Nidu
 Nidularium marigoi,Nidularium marigoi,2708195,scientific name,Nidularium marigoi,2026-12-03
 Nidularium minutum,Nidularium minutum,3855310,scientific name,Nidularium minutum,2026-12-03
 Nidularium organense,Nidularium organense,3855311,scientific name,Nidularium organense,2026-12-03
+Nidularium picinguabensis,Nidularium picinguabense,1506236,scientific name,Nidularium picinguabense,2026-12-03
 Nidularium picinguabensis,Nidularium picinguabensis,1506236,synonym,Nidularium picinguabense,2026-12-03
 Nidularium procerum,Nidularium procerum,326797,scientific name,Nidularium procerum,2026-12-03
 Nidularium purpureum,Nidularium purpureum,2704207,scientific name,Nidularium purpureum,2026-12-03
@@ -31535,6 +31596,7 @@ Niphidium crassifolium,Polypodium crassifolium,85332,synonym,Niphidium crassifol
 Niphidium crassifolium,Serpocaulon giganteum,349420,scientific name,Serpocaulon giganteum,2026-12-03
 Nissolia acutifolia,Nissolia acutifolia,3855340,scientific name,Nissolia acutifolia,2026-12-03
 Nissolia acutifolia,Rhadinocarpus acutifolius,3855340,synonym,Nissolia acutifolia,2026-12-03
+Nissolia blanchetiana,Chaetocalyx blanchetiana,114980,equivalent name,Nissolia blanchetiana,2026-12-03
 Nissolia blanchetiana,Chaetocalyx blanchetianus,114980,synonym,Nissolia blanchetiana,2026-12-03
 Nissolia blanchetiana,Isodesmia blanchetiana,114980,synonym,Nissolia blanchetiana,2026-12-03
 Nissolia blanchetiana,Nissolia blanchetiana,114980,scientific name,Nissolia blanchetiana,2026-12-03
@@ -31545,6 +31607,7 @@ Nissolia brasiliensis,Rhadinocarpus brasiliensis,105937,synonym,Nissolia brasili
 Nissolia klugii,Chaetocalyx klugii,105939,synonym,Nissolia klugii,2026-12-03
 Nissolia klugii,Nissolia klugii,105939,scientific name,Nissolia klugii,2026-12-03
 Nissolia longiflora,Chaetocalyx glaziovii,105938,scientific name,Chaetocalyx glaziovii,2026-12-03
+Nissolia longiflora,Chaetocalyx longiflora,228100,equivalent name,Nissolia longiflora,2026-12-03
 Nissolia longiflora,Chaetocalyx longiflorus,228100,synonym,Nissolia longiflora,2026-12-03
 Nissolia longiflora,Nissolia longiflora,228100,scientific name,Nissolia longiflora,2026-12-03
 Nissolia nigricans,Chaetocalyx nigricans,105940,synonym,Nissolia nigricans,2026-12-03
@@ -32372,6 +32435,7 @@ Opuntia monacantha,Opuntia arechavaletae,1041197,scientific name,Opuntia arechav
 Opuntia monacantha,Opuntia monacantha,1041249,scientific name,Opuntia monacantha,2026-12-03
 Opuntia monacantha,Opuntia monacantha f. jejuensis,3019334,scientific name,Opuntia monacantha f. jejuensis,2026-12-03
 Opuntia retrorsa,Opuntia retrorsa,1041262,scientific name,Opuntia retrorsa,2026-12-03
+Opuntia rioplatense,Opuntia rioplatensis,2982173,scientific name,Opuntia rioplatensis,2026-12-03
 Orectanthe sceptrum,Abolboda sceptrum,75439,synonym,Orectanthe sceptrum,2026-12-03
 Orectanthe sceptrum,Orectanthe sceptrum,75439,scientific name,Orectanthe sceptrum,2026-12-03
 Oreopanax capitatus,Aralia capitata,230590,synonym,Oreopanax capitatus,2026-12-03
@@ -32440,6 +32504,7 @@ Ormosia williamsii,Ormosia williamsii,1993854,scientific name,Ormosia williamsii
 Ornithocephalus bicornis,Ornithocephalus bicornis,588005,scientific name,Ornithocephalus bicornis,2026-12-03
 Ornithocephalus ciliatus,Ornithocephalus ciliatus,3858631,scientific name,Ornithocephalus ciliatus,2026-12-03
 Ornithocephalus ciliatus,Ornithocephalus kruegeri,363344,scientific name,Ornithocephalus kruegeri,2026-12-03
+Ornithocephalus ciliatus,Ornithocephalus kruegerii,363344,synonym,Ornithocephalus kruegeri,2026-12-03
 Ornithocephalus cujeticola,Ornithocephalus cujeticola,2035718,scientific name,Ornithocephalus cujeticola,2026-12-03
 Ornithocephalus gladiatus,Ornithocephalus falcatus,3858637,scientific name,Ornithocephalus falcatus,2026-12-03
 Ornithocephalus gladiatus,Ornithocephalus gladiatus,2984299,scientific name,Ornithocephalus gladiatus,2026-12-03
@@ -34175,6 +34240,7 @@ Parodia horstii,Parodia horstii,182827,scientific name,Parodia horstii,2026-12-0
 Parodia ibicuiensis,Notocactus ibicuiensis,3860227,synonym,Parodia ibicuiensis,2026-12-03
 Parodia ibicuiensis,Parodia ibicuiensis,3860227,scientific name,Parodia ibicuiensis,2026-12-03
 Parodia langsdorfii,Parodia langsdorfii,182828,synonym,Parodia langsdorffii,2026-12-03
+Parodia leninghausii,Parodia lenninghausii,182822,scientific name,Parodia lenninghausii,2026-12-03
 Parodia linkii,Cactus linkii,3860229,synonym,Parodia linkii,2026-12-03
 Parodia linkii,Parodia linkii,3860229,scientific name,Parodia linkii,2026-12-03
 Parodia magnifica,Parodia magnifica,153886,scientific name,Parodia magnifica,2026-12-03
@@ -34717,6 +34783,7 @@ Paullinia caloptera,Paullinia subnuda,3860782,scientific name,Paullinia subnuda,
 Paullinia capreolata,Enourea capreolata,3449082,synonym,Paullinia capreolata,2026-12-03
 Paullinia capreolata,Enourea faginea,557020,synonym,Paullinia faginea,2026-12-03
 Paullinia capreolata,Paullinia capreolata,3449082,scientific name,Paullinia capreolata,2026-12-03
+Paullinia carpopoda,Paullinia carpopodea,2607557,scientific name,Paullinia carpopodea,2026-12-03
 Paullinia castaneifolia,Paullinia castaneifolia,3860731,scientific name,Paullinia castaneifolia,2026-12-03
 Paullinia cearensis,Paullinia cearensis,3449128,scientific name,Paullinia cearensis,2026-12-03
 Paullinia cidii,Paullinia cidii,3860732,scientific name,Paullinia cidii,2026-12-03
@@ -35170,6 +35237,7 @@ Peperomia albopilosa,Peperomia albopilosa,3862323,scientific name,Peperomia albo
 Peperomia alegrensis,Peperomia alegrensis,3862326,scientific name,Peperomia alegrensis,2026-12-03
 Peperomia angustata,Peperomia angustata,1719492,scientific name,Peperomia angustata,2026-12-03
 Peperomia angustata,Peperomia longespicata,352186,synonym,Peperomia longispicata,2026-12-03
+Peperomia angustata,Peperomia longispicata,352186,scientific name,Peperomia longispicata,2026-12-03
 Peperomia apiahyensis,Peperomia apiahyensis,3862337,scientific name,Peperomia apiahyensis,2026-12-03
 Peperomia arifolia,Peperomia arifolia,1719495,scientific name,Peperomia arifolia,2026-12-03
 Peperomia armondii,Peperomia armondii,3862349,scientific name,Peperomia armondii,2026-12-03
@@ -35257,6 +35325,7 @@ Peperomia lancifolia,Peperomia lancifolia,352185,scientific name,Peperomia lanci
 Peperomia loefgrenii,Peperomia loefgrenii,3862784,scientific name,Peperomia loefgrenii,2026-12-03
 Peperomia loxensis,Peperomia loxensis,3862790,scientific name,Peperomia loxensis,2026-12-03
 Peperomia lyman-smithii,Peperomia lyman-smithii,3862792,scientific name,Peperomia lyman-smithii,2026-12-03
+Peperomia macrostachyos,Peperomia macrostachya,352187,synonym,Peperomia macrostachyos,2026-12-03
 Peperomia macrostachyos,Peperomia macrostachyos,352187,scientific name,Peperomia macrostachyos,2026-12-03
 Peperomia macrostachyos,Piper macrostachyon,352187,synonym,Peperomia macrostachyos,2026-12-03
 Peperomia magnoliifolia,Peperomia magnoliifolia,352188,scientific name,Peperomia magnoliifolia,2026-12-03
@@ -38656,6 +38725,7 @@ Pseudognaphalium gaudichaudianum,Pseudognaphalium cabrerae,1754171,synonym,Pseud
 Pseudognaphalium gaudichaudianum,Pseudognaphalium gaudichaudianum,1754171,scientific name,Pseudognaphalium gaudichaudianum,2026-12-03
 Pseudognaphalium leucopeplum,Gnaphalium leucopeplum,1754172,synonym,Pseudognaphalium leucopeplum,2026-12-03
 Pseudognaphalium leucopeplum,Pseudognaphalium leucopeplum,1754172,scientific name,Pseudognaphalium leucopeplum,2026-12-03
+Pseudognaphalium luteoalbum,Gnaphalium luteo-album,59425,equivalent name,Pseudognaphalium luteoalbum,2026-12-03
 Pseudognaphalium luteoalbum,Gnaphalium luteoalbum,59425,synonym,Pseudognaphalium luteoalbum,2026-12-03
 Pseudognaphalium luteoalbum,Helichrysum luteoalbum,59425,synonym,Pseudognaphalium luteoalbum,2026-12-03
 Pseudognaphalium luteoalbum,Laphangium luteoalbum,59425,synonym,Pseudognaphalium luteoalbum,2026-12-03
@@ -39186,6 +39256,7 @@ Pterolepis cearensis,Pterolepis cearensis,3871465,scientific name,Pterolepis cea
 Pterolepis glomerata,Pterolepis glomerata,113477,scientific name,Pterolepis glomerata,2026-12-03
 Pterolepis haplostemona,Pterolepis haplostemona,3871466,scientific name,Pterolepis haplostemona,2026-12-03
 Pterolepis parnassiifolia,Osbeckia parnassifolia,1160593,synonym,Pterolepis parnassifolia,2026-12-03
+Pterolepis parnassiifolia,Pterolepis parnassifolia,1160593,scientific name,Pterolepis parnassifolia,2026-12-03
 Pterolepis parnassiifolia,Pterolepis parnassiifolia,3871467,scientific name,Pterolepis parnassiifolia,2026-12-03
 Pterolepis perpusilla,Pterolepis perpusilla,3871468,scientific name,Pterolepis perpusilla,2026-12-03
 Pterolepis piatensis,Pterolepis parnassiifolia var. piatensis,3871469,synonym,Pterolepis piatensis,2026-12-03
@@ -39534,6 +39605,7 @@ Remijia kuhlmannii,Remijia kuhlmannii,3874166,scientific name,Remijia kuhlmannii
 Remijia longifolia,Remijia longifolia,3874168,scientific name,Remijia longifolia,2026-12-03
 Remijia macrocnemia,Cinchona macrocnemia,273805,synonym,Remijia macrocnemia,2026-12-03
 Remijia macrocnemia,Remijia macrocnemia,273805,scientific name,Remijia macrocnemia,2026-12-03
+Remijia macrocnemia,Remijia macronemia,273805,equivalent name,Remijia macrocnemia,2026-12-03
 Remijia maguirei,Remijia maguirei,3874170,scientific name,Remijia maguirei,2026-12-03
 Remijia morilloi,Remijia morilloi,3874172,scientific name,Remijia morilloi,2026-12-03
 Remijia pacimonica,Remijia pacimonica,273806,scientific name,Remijia pacimonica,2026-12-03
@@ -40390,6 +40462,7 @@ Rudgea lanceifolia,Rudgea lanceifolia,3876778,scientific name,Rudgea lanceifolia
 Rudgea longiflora,Rudgea goyazensis,3876757,scientific name,Rudgea goyazensis,2026-12-03
 Rudgea longiflora,Rudgea longiflora,3876781,scientific name,Rudgea longiflora,2026-12-03
 Rudgea longipes,Rudgea longipes,3876782,scientific name,Rudgea longipes,2026-12-03
+Rudgea loretensis,Rudgea lorentensis,58382,synonym,Rudgea loretensis,2026-12-03
 Rudgea loretensis,Rudgea loretensis,58382,scientific name,Rudgea loretensis,2026-12-03
 Rudgea macrophylla,Rudgea macrophylla,3876784,scientific name,Rudgea macrophylla,2026-12-03
 Rudgea malpighiacea,Rudgea malpighiacea,3876786,scientific name,Rudgea malpighiacea,2026-12-03
@@ -40530,6 +40603,7 @@ Ruellia amplexicaulis,Ruellia amplexicaulis,440922,scientific name,Ruellia ample
 Ruellia angustiflora,Ruellia angustiflora,440924,scientific name,Ruellia angustiflora,2026-12-03
 Ruellia angustiflora,Stephanophysum angustiflorum,440924,synonym,Ruellia angustiflora,2026-12-03
 Ruellia angustior,Ruellia angustior,3036805,scientific name,Ruellia angustior,2026-12-03
+Ruellia angustior,Ruellia salviifolius,441020,scientific name,Ruellia salviifolius,2026-12-03
 Ruellia angustior,Stemonacanthus angustior,3036805,synonym,Ruellia angustior,2026-12-03
 Ruellia asperula,Ruellia asperula,440926,scientific name,Ruellia asperula,2026-12-03
 Ruellia bahiensis,Dipteracanthus bahiensis,3036807,synonym,Ruellia bahiensis,2026-12-03
@@ -40619,6 +40693,7 @@ Ruellia schottiana,Ruellia makoyana,3036840,scientific name,Ruellia makoyana,202
 Ruellia simplex,Ruellia brittoniana,440931,scientific name,Ruellia brittoniana,2026-12-03
 Ruellia simplex,Ruellia coerulea,440936,scientific name,Ruellia coerulea,2026-12-03
 Ruellia simplex,Ruellia simplex,1176413,scientific name,Ruellia simplex,2026-12-03
+Ruellia simplex,Ruellia tweediana,693382,scientific name,Ruellia tweediana,2026-12-03
 Ruellia solitaria,Ruellia confinis,258577,synonym,Hemigraphis confinis,2026-12-03
 Ruellia solitaria,Ruellia solitaria,3036857,scientific name,Ruellia solitaria,2026-12-03
 Ruellia sprucei,Ruellia sprucei,3036859,scientific name,Ruellia sprucei,2026-12-03
@@ -41329,6 +41404,7 @@ Schnella riedeliana,Bauhinia riedeliana,3091455,synonym,Schnella riedeliana,2026
 Schnella riedeliana,Schnella riedeliana,3091455,scientific name,Schnella riedeliana,2026-12-03
 Schnella rutilans,Bauhinia rutilans,3091456,synonym,Schnella rutilans,2026-12-03
 Schnella rutilans,Schnella rutilans,3091456,scientific name,Schnella rutilans,2026-12-03
+Schnella siqueiraei,Schnella siqueirae,597277,scientific name,Schnella siqueirae,2026-12-03
 Schnella smilacina,Caulotretus smilacinus,3091458,synonym,Schnella smilacina,2026-12-03
 Schnella smilacina,Schnella smilacina,3091458,scientific name,Schnella smilacina,2026-12-03
 Schnella splendens,Bauhinia splendens,3091452,synonym,Schnella splendens,2026-12-03
@@ -42152,6 +42228,7 @@ Serjania grammatophora,Serjania grammatophora,3449119,scientific name,Serjania g
 Serjania grandifolia,Serjania grandifolia,1972048,scientific name,Serjania grandifolia,2026-12-03
 Serjania hatschbachii,Serjania hatschbachii,3449197,scientific name,Serjania hatschbachii,2026-12-03
 Serjania hebecarpa,Serjania hebecarpa,3377612,scientific name,Serjania hebecarpa,2026-12-03
+Serjania ichthyoctona,Serjania ichthyctona,1972049,scientific name,Serjania ichthyctona,2026-12-03
 Serjania inscripta,Serjania inscripta,3449177,scientific name,Serjania inscripta,2026-12-03
 Serjania lancistipula,Serjania lancistipula,3449121,scientific name,Serjania lancistipula,2026-12-03
 Serjania laruotteana,Serjania laruotteana,2687286,scientific name,Serjania laruotteana,2026-12-03
@@ -42601,6 +42678,7 @@ Siphoneugena crassifolia,Siphoneugena crassifolia,3880478,scientific name,Siphon
 Siphoneugena delicata,Siphoneugena delicata,3880479,scientific name,Siphoneugena delicata,2026-12-03
 Siphoneugena densiflora,Siphoneugena densiflora,420630,scientific name,Siphoneugena densiflora,2026-12-03
 Siphoneugena dussii,Siphoneugena dussii,2602893,scientific name,Siphoneugena dussii,2026-12-03
+Siphoneugena guilfoyleiana,Siphoneugena guilfoyleana,375279,scientific name,Siphoneugena guilfoyleana,2026-12-03
 Siphoneugena guilfoyleiana,Siphoneugena guilfoyleiana,375279,synonym,Siphoneugena guilfoyleana,2026-12-03
 Siphoneugena kiaerskoviana,Paramitranthes kiaerskoviana,3880481,synonym,Siphoneugena kiaerskoviana,2026-12-03
 Siphoneugena kiaerskoviana,Siphoneugena kiaerskoviana,3880481,scientific name,Siphoneugena kiaerskoviana,2026-12-03
@@ -43125,6 +43203,7 @@ Solanum sendtnerianum,Solanum sendtnerianum,652128,scientific name,Solanum sendt
 Solanum sessilantherum,Solanum sessilantherum,3832059,scientific name,Solanum sessilantherum,2026-12-03
 Solanum sessile,Solanum sessile,1529048,scientific name,Solanum sessile,2026-12-03
 Solanum sessiliflorum,Solanum sessiliflorum,227721,scientific name,Solanum sessiliflorum,2026-12-03
+Solanum sisymbriifolium,Solanum sisymbrifolium,205582,synonym,Solanum sisymbriifolium,2026-12-03
 Solanum sisymbriifolium,Solanum sisymbriifolium,205582,scientific name,Solanum sisymbriifolium,2026-12-03
 Solanum sooretamum,Solanum sooretamum,3832065,scientific name,Solanum sooretamum,2026-12-03
 Solanum spissifolium,Solanum spissifolium,3832066,scientific name,Solanum spissifolium,2026-12-03
@@ -43405,6 +43484,7 @@ Spigelia flemmingiana,Spigelia flemmingiana,3881959,scientific name,Spigelia fle
 Spigelia flemmingiana,Spigelia luciatlantica,3881972,scientific name,Spigelia luciatlantica,2026-12-03
 Spigelia genuflexa,Spigelia genuflexa,1051507,scientific name,Spigelia genuflexa,2026-12-03
 Spigelia gracilis,Spigelia gracilis,3881961,scientific name,Spigelia gracilis,2026-12-03
+Spigelia hamellioides,Spigelia hamelioides,1051508,scientific name,Spigelia hamelioides,2026-12-03
 Spigelia hamellioides,Spigelia hamellioides,1051508,synonym,Spigelia hamelioides,2026-12-03
 Spigelia insignis,Spigelia insignis,3881967,scientific name,Spigelia insignis,2026-12-03
 Spigelia kleinii,Spigelia hatschbachii,3881963,scientific name,Spigelia hatschbachii,2026-12-03
@@ -45014,6 +45094,7 @@ Tabernaemontana siphilitica,Echites siphiliticus,141538,synonym,Tabernaemontana 
 Tabernaemontana siphilitica,Tabernaemontana siphilitica,141538,scientific name,Tabernaemontana siphilitica,2026-12-03
 Tabernaemontana solanifolia,Tabernaemontana solanifolia,761098,scientific name,Tabernaemontana solanifolia,2026-12-03
 Tabernaemontana undulata,Anartia meyeri,1186235,scientific name,Anartia meyeri,2026-12-03
+Tabernaemontana undulata,Anartia meyerii,1186235,synonym,Anartia meyeri,2026-12-03
 Tabernaemontana undulata,Bonafousia undulata,761101,synonym,Tabernaemontana undulata,2026-12-03
 Tabernaemontana undulata,Tabernaemontana meyeri,1186235,synonym,Anartia meyeri,2026-12-03
 Tabernaemontana undulata,Tabernaemontana undulata,761101,scientific name,Tabernaemontana undulata,2026-12-03
@@ -45473,6 +45554,7 @@ Ternstroemia urophora,Ternstroemia urophora,3887339,scientific name,Ternstroemia
 Ternstroemia venosa,Ternstroemia atlantica,3887226,scientific name,Ternstroemia atlantica,2026-12-03
 Ternstroemia venosa,Ternstroemia brasiliensis,1472326,scientific name,Ternstroemia brasiliensis,2026-12-03
 Terpsichore aspleniifolia,Polypodium asplenifolium,1080219,synonym,Terpsichore asplenifolia,2026-12-03
+Terpsichore aspleniifolia,Terpsichore asplenifolia,1080219,scientific name,Terpsichore asplenifolia,2026-12-03
 Terpsichore aspleniifolia,Terpsichore aspleniifolia,1080219,synonym,Terpsichore asplenifolia,2026-12-03
 Terpsichore chrysleri,Ctenopteris chrysleri,1578157,synonym,Terpsichore chrysleri,2026-12-03
 Terpsichore chrysleri,Terpsichore chrysleri,1578157,scientific name,Terpsichore chrysleri,2026-12-03
@@ -45637,6 +45719,7 @@ Thinouia compressa,Thinouia compressa,3449091,scientific name,Thinouia compressa
 Thinouia mucronata,Thinouia mucronata,1972057,scientific name,Thinouia mucronata,2026-12-03
 Thinouia myriantha,Thinouia myriantha,1504219,scientific name,Thinouia myriantha,2026-12-03
 Thinouia obliqua,Thinouia obliqua,2761045,scientific name,Thinouia obliqua,2026-12-03
+Thinouia paraguayensis,Thinouia paraguaiensis,3377622,scientific name,Thinouia paraguaiensis,2026-12-03
 Thinouia restingae,Thinouia restingae,1972058,scientific name,Thinouia restingae,2026-12-03
 Thinouia scandens,Thinouia scandens,3449207,scientific name,Thinouia scandens,2026-12-03
 Thinouia scandens,Thouinia scandens,3449207,synonym,Thinouia scandens,2026-12-03
@@ -46108,6 +46191,7 @@ Trattinnickia peruviana,Trattinnickia peruviana,3397540,scientific name,Trattinn
 Trattinnickia rhoifolia,Trattinnickia rhoifolia,2896612,scientific name,Trattinnickia rhoifolia,2026-12-03
 Trattinnickia zickeliana,Trattinnickia zickeliana,3869136,scientific name,Trattinnickia zickeliana,2026-12-03
 Trema micranthum,Rhamnus micrantha,28954,synonym,Trema micranthum,2026-12-03
+Trema micranthum,Trema micrantha,28954,equivalent name,Trema micranthum,2026-12-03
 Trema micranthum,Trema micranthum,28954,scientific name,Trema micranthum,2026-12-03
 Trembleya acuminata,Microlicia acuminifolia,2740656,scientific name,Microlicia acuminifolia,2026-12-03
 Trembleya acuminata,Trembleya acuminata,2740656,synonym,Microlicia acuminifolia,2026-12-03
@@ -46717,6 +46801,7 @@ Turpinia occidentalis,Turpinia occidentalis,125004,scientific name,Turpinia occi
 Turpinia occidentalis,Turpinia paniculata,365383,scientific name,Turpinia paniculata,2026-12-03
 Tyleria silvana,Tyleria silvana,1501082,scientific name,Tyleria silvana,2026-12-03
 Tylopsacas cuneata,Episcia cuneata,102258,synonym,Tylopsacas cuneatum,2026-12-03
+Tylopsacas cuneata,Tylopsacas cuneatum,102258,scientific name,Tylopsacas cuneatum,2026-12-03
 Tynanthus cognatus,Bignonia cognata,354062,synonym,Tynanthus cognatus,2026-12-03
 Tynanthus cognatus,Tynanthus cognatus,354062,scientific name,Tynanthus cognatus,2026-12-03
 Tynanthus cognatus,Tynanthus elegans,354062,synonym,Tynanthus cognatus,2026-12-03
@@ -47239,6 +47324,8 @@ Vellozia goiasensis,Vellozia goiasensis,3373659,scientific name,Vellozia goiasen
 Vellozia graminea,Vellozia graminea,2282394,scientific name,Vellozia graminea,2026-12-03
 Vellozia graminea,Vellozia laevis,3892215,scientific name,Vellozia laevis,2026-12-03
 Vellozia graminea,Vellozia macedonis,3892218,scientific name,Vellozia macedonis,2026-12-03
+Vellozia graomogolensis,Vellozia grao-mogulensis,3373660,scientific name,Vellozia grao-mogulensis,2026-12-03
+Vellozia graomogolensis,Vellozia graomogulensis,3373660,synonym,Vellozia grao-mogulensis,2026-12-03
 Vellozia grisea,Vellozia grisea,3892210,scientific name,Vellozia grisea,2026-12-03
 Vellozia gurkenii,Vellozia gurkenii,3892211,scientific name,Vellozia gurkenii,2026-12-03
 Vellozia hatschbachii,Vellozia hatschbachii,1051482,scientific name,Vellozia hatschbachii,2026-12-03
@@ -47992,6 +48079,7 @@ Waltheria brachypetala,Waltheria brachypetala,3030243,scientific name,Waltheria 
 Waltheria bracteosa,Waltheria bracteosa,3893453,scientific name,Waltheria bracteosa,2026-12-03
 Waltheria capitata,Waltheria glazioviana,3893467,scientific name,Waltheria glazioviana,2026-12-03
 Waltheria carpinifolia,Waltheria carpinifolia,3893456,scientific name,Waltheria carpinifolia,2026-12-03
+Waltheria cinerascens,Waltheria cinerescens,2743312,scientific name,Waltheria cinerescens,2026-12-03
 Waltheria cinerascens,Waltheria lantanaefolia,3030244,synonym,Waltheria lantanifolia,2026-12-03
 Waltheria collina,Waltheria collina,3893457,scientific name,Waltheria collina,2026-12-03
 Waltheria communis,Waltheria communis,3893458,scientific name,Waltheria communis,2026-12-03
@@ -48764,6 +48852,7 @@ Zygia latifolia,Zygia latifolia var. controversa,2555524,scientific name,Zygia l
 Zygia latifolia,Zygia latifolia var. latifolia,2555525,scientific name,Zygia latifolia var. latifolia,2026-12-03
 Zygia longifolia,Pithecellobium longifolium,1129496,synonym,Zygia longifolia,2026-12-03
 Zygia longifolia,Zygia longifolia,1129496,scientific name,Zygia longifolia,2026-12-03
+Zygia macbridii,Zygia macbridei,1954707,scientific name,Zygia macbridei,2026-12-03
 Zygia morongii,Zygia morongii,2555526,scientific name,Zygia morongii,2026-12-03
 Zygia odoratissima,Pithecellobium odoratissimum,3894907,synonym,Zygia odoratissima,2026-12-03
 Zygia odoratissima,Zygia odoratissima,3894907,scientific name,Zygia odoratissima,2026-12-03
