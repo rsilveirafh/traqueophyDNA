@@ -45,10 +45,8 @@ risco da **falsa órfã**: o banco usa um nome antigo); a coluna `observacao` di
   conhece entram na consulta [Organism] do GenBank e do SRA (`data/ncbi_taxonomia.csv`).
 - **BOLD Systems**: registros com sequência por nome, do Data Package público (Parquet, CC BY-SA 4.0),
   por `scripts/bold_pacote.R`, rodado à mão quando sai pacote novo (`data/cache/bold_tracheophyta.csv`).
-  A coleta semanal tenta antes
-  `GET https://portal.boldsystems.org/api/summary?query=tax:phylum:Tracheophyta&fields=species&reduce=false`
-  (uma chamada; outra com `;geo:country/ocean:Brazil`), que responde 403 no GitHub Actions desde
-  novembro de 2026, e usa o último arquivo salvo.
+  A API (`GET https://portal.boldsystems.org/api/summary?query=tax:phylum:Tracheophyta&fields=species&reduce=false`)
+  só é usada com `BOLD_API=1`.
 - **NCBI E-utilities**: `esearch.fcgi?db=nuccore&term=("Gênero epíteto"[Organism] OR ...)&rettype=count`
   e o mesmo em `db=sra`. Sem chave: 3 req/s; com `NCBI_API_KEY`: 10 req/s.
 - **iNaturalist**: foto (licença Creative Commons) das espécies sem DNA.

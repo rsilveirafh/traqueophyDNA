@@ -44,7 +44,10 @@ atualiza_sra <- function(especies, nomes_ncbi, destino = "data/sra.csv", dias_va
   }
   novos <- bind_rows(novos)
   if (nrow(novos)) novos <- filter(novos, !is.na(n_sra))   # falha volta na próxima
-  out <- bind_rows(validos, novos, fora) |> arrange(especie)
+  # vencidas que o prazo não deixou consultar (ou que falharam) ficam com o valor anterior
+  vencidas <- cache |> filter(!is.na(n_sra)) |> semi_join(alvo, by = c("especie", "termo")) |>
+    anti_join(bind_rows(validos, novos), by = "especie")
+  out <- bind_rows(validos, novos, vencidas, fora) |> arrange(especie)
   gravar_csv(out, destino)
   out
 }

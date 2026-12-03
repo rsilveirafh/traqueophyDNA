@@ -13,6 +13,8 @@
 # (um 429 repetido piora o bloqueio); se falhar, vale o último resultado bom.
 # Desde 2026-11 a API responde 403 no GitHub Actions: o último resultado bom vem do
 # Data Package do BOLD, gerado na máquina local por scripts/bold_pacote.R.
+# Desde 2026-12-03 a API só é chamada com BOLD_API=1: quando ela respondeu (fora do Actions),
+# trocou o resumo do pacote pelo dela, e 13 espécies com sequência viraram "sem DNA".
 
 BOLD_URL <- "https://portal.boldsystems.org/api/summary"
 BOLD_TAXON <- "tax:phylum:Tracheophyta"
@@ -32,6 +34,10 @@ bold_resumo <- function(consulta, brasil = FALSE) {
 # Devolve: nome, n_bold, n_bold_br.
 atualiza_bold <- function(consulta = BOLD_TAXON, pasta = "data/cache") {
   arq <- file.path(pasta, "bold_tracheophyta.csv")
+  if (Sys.getenv("BOLD_API") != "1" && file.exists(arq)) {
+    msg("BOLD: usando o resumo do Data Package (", arq, ")")
+    return(ler_csv(arq))
+  }
   msg("BOLD: ", consulta)
   tryCatch({
     g <- bold_resumo(consulta)
