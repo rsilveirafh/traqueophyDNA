@@ -1,0 +1,113 @@
+especie,situacao,categoria_ameaca,ameacada,nome_buscado,nome_banco,fonte,tipo,n,veredito,comentario
+Begonia perdusenii,sem DNA,EN,TRUE,Begonia perdusenii,Begonia per-dusenii,NCBI,hífen,3,mesma espécie,
+Begonia toledoana,sem DNA,EN,TRUE,Begonia toledoana,Begonia toledana,NCBI,1 letra,4,outra espécie,"B. toledana, colombiana"
+Eugenia martinelli,sem DNA,EN,TRUE,Eugenia martinelli,Eugenia martinellii,NCBI,1 letra,5,mesma espécie,
+Hippeastrum reginae,a verificar,EN,TRUE,Hippeastrum alberti,Hippeastrum albertii,NCBI,1 letra,2,a verificar,H. albertii: plastoma sem voucher
+Hochreutinera hasslerana,sem DNA,EN,TRUE,Hochreutinera hasslerana,Hochreutinera hassleriana,NCBI,1 letra,3,mesma espécie,
+Hochreutinera hasslerana,sem DNA,EN,TRUE,Hochreutinera hasslerana,Hochreutinera hassleriana,BOLD,1 letra,1,mesma espécie,
+Hochreutinera hasslerana,sem DNA,EN,TRUE,Abutilon hassleranum,Abutilon hasslerianum,NCBI,1 letra,3,mesma espécie,
+Lychnocephalus sellovii,sem DNA,EN,TRUE,Lychnocephalus sellovii,Lychnocephalus sellowii,NCBI,1 letra,4,mesma espécie,
+Lychnocephalus sellovii,sem DNA,EN,TRUE,Lychnophora sellovii,Lychnophora sellowii,NCBI,1 letra,4,mesma espécie,
+Microtea papilosa,sem DNA,VU,TRUE,Microtea papilosa,Microtea papillosa,NCBI,1 letra,1,mesma espécie,
+Pitcairnia burlemarxii,sem DNA,CR,TRUE,Pitcairnia burlemarxii,Pitcairnia burle-marxii,NCBI,hífen,2,mesma espécie,
+Pitcairnia burlemarxii,sem DNA,CR,TRUE,Pitcairnia burlemarxii,Pitcairnia burle-marxii,BOLD,hífen,1,mesma espécie,
+Rokautskyia robertokautskyi,sem DNA,CR,TRUE,Rokautskyia robertokautskyi,Rokautskyia roberto-kautskyi,NCBI,hífen,6,mesma espécie,
+Rokautskyia robertokautskyi,sem DNA,CR,TRUE,Cryptanthus robertokautskyi,Cryptanthus roberto-kautskyi,NCBI,hífen,6,mesma espécie,
+Standleya kuhlmanni,sem DNA,EN,TRUE,Standleya kuhlmanni,Standleya kuhlmannii,NCBI,1 letra,1,mesma espécie,
+Trichilia stellato-tomentosa,sem DNA,VU,TRUE,Trichilia stellato-tomentosa,Trichilia stellatotomentosa,NCBI,hífen,1,mesma espécie,
+Trichilia stellato-tomentosa,sem DNA,VU,TRUE,Trichilia stellato-tomentosa,Trichilia stellatotomentosa,BOLD,hífen,1,mesma espécie,
+Acalypha pruriens,sem DNA,,FALSE,Acalypha radicans,Acalypha radians,NCBI,1 letra,3,outra espécie,"Acalypha radians, norte-americana"
+Acalypha pruriens,sem DNA,,FALSE,Acalypha radicans,Acalypha radians,BOLD,1 letra,5,outra espécie,"Acalypha radians, norte-americana"
+Acianthera perdusenii,sem DNA,,FALSE,Acianthera perdusenii,Acianthera per-dusenii,NCBI,hífen,1,mesma espécie,
+Acianthera perdusenii,sem DNA,,FALSE,Pleurothallis perdusenii,Pleurothallis per-dusenii,NCBI,hífen,1,mesma espécie,
+Alcantarea robertokautskyi,sem DNA,,FALSE,Alcantarea robertokautskyi,Alcantarea roberto-kautskyi,NCBI,hífen,9,mesma espécie,
+Alstroemeria isabelleana,sem DNA,,FALSE,Alstroemeria isabelleana,Alstroemeria isabellana,NCBI,1 letra,20,mesma espécie,
+Alstroemeria isabelleana,sem DNA,,FALSE,Alstroemeria isabelleana,Alstroemeria isabellana,BOLD,1 letra,9,mesma espécie,
+Anthodon decussatus,sem DNA,,FALSE,Anthodon decussatus,Anthodon decussatum,NCBI,terminação,5,mesma espécie,
+Anthodon decussatus,sem DNA,,FALSE,Anthodon decussatus,Anthodon decussatum,BOLD,terminação,1,mesma espécie,
+Anthodon decussatus,sem DNA,,FALSE,Anthodon panamensis,Anthodon panamense,NCBI,terminação,7,a verificar,
+Anthurium mourae,sem DNA,,FALSE,Anthurium mourae,Anthurium morae,NCBI,1 letra,4,outra espécie,"A. morae, colombiana"
+Aristolochia claussenii,sem DNA,,FALSE,Aristolochia nummulariifolia,Aristolochia nummularifolia,NCBI,1 letra,2,a verificar,A. nummularifolia Kunth: sinônimo de identidade incerta
+Aristolochia claussenii,sem DNA,,FALSE,Aristolochia nummulariifolia,Aristolochia nummularifolia,BOLD,1 letra,1,a verificar,A. nummularifolia Kunth: sinônimo de identidade incerta
+Aristolochia stomachoides,sem DNA,,FALSE,Aristolochia stomachoides,Aristolochia stomachoidis,NCBI,1 letra,1,mesma espécie,
+Bauhinia vespertilio,sem DNA,,FALSE,Bauhinia vespertilio,Bauhinia vespertillo,NCBI,1 letra,1,mesma espécie,
+Begonia angulata,sem DNA,,FALSE,Begonia angulata,Begonia annulata,NCBI,1 letra,6,outra espécie,"B. annulata, asiática"
+Begonia angulata,sem DNA,,FALSE,Begonia angulata,Begonia annulata,BOLD,1 letra,2,outra espécie,"B. annulata, asiática"
+Cephalocarpus distichous,sem DNA,,FALSE,Cephalocarpus distichous,Cephalocarpus distichus,NCBI,1 letra,7,mesma espécie,
+Clerodendrum rusbyi,a verificar,,FALSE,Volkameria aculeata,Volkameria aculeatum,BOLD,terminação,1,a verificar,Volkameria aculeata: sinônimo de conceito amplo
+Combretum hilarianum,sem DNA,,FALSE,Combretum hilarianum,Combretum hilariana,NCBI,terminação,2,mesma espécie,
+Cratylia hypargyrea,sem DNA,,FALSE,Cratylia hypargyrea,Cratylia hypargyraea,NCBI,1 letra,2,mesma espécie,
+Crotalaria bahiensis,sem DNA,,FALSE,Crotalaria bahiensis,Crotalaria bahiaensis,NCBI,1 letra,2,mesma espécie,
+Cyanaeorchis praetermisa,sem DNA,,FALSE,Cyanaeorchis praetermisa,Cyanaeorchis praetermissa,NCBI,1 letra,3,mesma espécie,
+Cyanaeorchis praetermisa,sem DNA,,FALSE,Cyanaeorchis praetermisa,Cyanaeorchis praetermissa,BOLD,1 letra,1,mesma espécie,
+Cyathea abreviata,sem DNA,,FALSE,Cyathea abreviata,Cyathea abbreviata,NCBI,1 letra,2,mesma espécie,
+Cyperus corneliiostenii,sem DNA,,FALSE,Cyperus corneliiostenii,Cyperus cornelii-ostenii,NCBI,hífen,3,mesma espécie,
+Cyrtopodium paludicolum,sem DNA,,FALSE,Cyrtopodium paludicolum,Cyrtopodium paludicola,NCBI,terminação,1,mesma espécie,
+Dichaea anchoraelabia,sem DNA,,FALSE,Dichaea anchoraelabia,Dichaea ancoraelabia,NCBI,1 letra,7,mesma espécie,
+Dichaea anchoraelabia,sem DNA,,FALSE,Dichaea anchoraelabia,Dichaea ancoraelabia,BOLD,1 letra,4,mesma espécie,
+Dioscorea aspera,sem DNA,,FALSE,Dioscorea aspera,Dioscorea aspersa,NCBI,1 letra,17,outra espécie,"D. aspersa, asiática"
+Dioscorea aspera,sem DNA,,FALSE,Dioscorea aspera,Dioscorea aspersa,BOLD,1 letra,5,outra espécie,"D. aspersa, asiática"
+Dorstenia alberti,sem DNA,,FALSE,Dorstenia alberti,Dorstenia albertii,NCBI,1 letra,6,mesma espécie,
+Dorstenia bowmanniana,sem DNA,,FALSE,Dorstenia bowmanniana,Dorstenia bowmaniana,NCBI,1 letra,3,mesma espécie,
+Dyckia mellobarretoi,sem DNA,,FALSE,Dyckia mellobarretoi,Dyckia mello-barretoi,NCBI,hífen,1,mesma espécie,
+Eleocharis braunii,sem DNA,,FALSE,Eleocharis braunii,Eleocharis brainii,NCBI,1 letra,3,outra espécie,"E. brainii, africana"
+Eleocharis braunii,sem DNA,,FALSE,Eleocharis braunii,Eleocharis brainii,BOLD,1 letra,1,outra espécie,"E. brainii, africana"
+Erechtites hieracifolius,sem DNA,,FALSE,Erechtites hieracifolius,Erechtites hieraciifolius,NCBI,1 letra,81,mesma espécie,
+Erechtites hieracifolius,sem DNA,,FALSE,Erechtites hieracifolius,Erechtites hieracifolia,BOLD,terminação,11,mesma espécie,
+Erechtites hieracifolius,sem DNA,,FALSE,Erechtites hieracifolius,Erechtites hieraciifolius,BOLD,1 letra,19,mesma espécie,
+Euphorbia bahiensis,sem DNA,,FALSE,Euphorbia bahiensis,Euphorbia bariensis,NCBI,1 letra,1,outra espécie,"E. bariensis, Somália"
+Euphorbia bahiensis,sem DNA,,FALSE,Euphorbia bahiensis,Euphorbia bariensis,BOLD,1 letra,1,outra espécie,"E. bariensis, Somália"
+Fosterella batistiana,sem DNA,,FALSE,Fosterella batistiana,Fosterella batistana,NCBI,1 letra,4,mesma espécie,
+Graphistylis serrana,sem DNA,,FALSE,Senecio serranus,Senecio serratus,NCBI,1 letra,4,outra espécie,"Senecio serratus, africano"
+Hippeastrum velloziiflorum,sem DNA,,FALSE,Hippeastrum velloziiflorum,Hippeastrum velloziflorum,NCBI,1 letra,2,mesma espécie,
+Justicia pygmaea,sem DNA,,FALSE,Justicia catharinensis,Justicia cathaginensis,NCBI,1 letra,22,outra espécie,J. carthagenensis
+Lathyrus hookeri,sem DNA,,FALSE,Lathyrus litoralis,Lathyrus littoralis,NCBI,1 letra,9,outra espécie,"L. littoralis, norte-americana"
+Lathyrus hookeri,sem DNA,,FALSE,Lathyrus litoralis,Lathyrus littoralis,BOLD,1 letra,2,outra espécie,"L. littoralis, norte-americana"
+Lessingianthus niederleinii,sem DNA,,FALSE,Vernonia profusa,Vernonia profuga,NCBI,1 letra,5,outra espécie,Vernonia profuga
+Lessingianthus niederleinii,sem DNA,,FALSE,Vernonia profusa,Vernonia profuga,BOLD,1 letra,1,outra espécie,Vernonia profuga
+Mandevilla myriophylla,sem DNA,,FALSE,Mandevilla myriophylla,Mandevilla myriophyllum,NCBI,terminação,5,mesma espécie,
+Mandevilla myriophylla,sem DNA,,FALSE,Mandevilla myriophylla,Mandevilla myriophyllum,BOLD,terminação,1,mesma espécie,
+Mandevilla myriophylla,sem DNA,,FALSE,Dipladenia myriophylla,Dipladenia myriophyllum,NCBI,terminação,5,mesma espécie,
+Manihot sagittato-partita,sem DNA,,FALSE,Manihot sagittato-partita,Manihot sagittatopartita,NCBI,hífen,3,mesma espécie,
+Monotagma aurantispathum,sem DNA,,FALSE,Monotagma aurantispathum,Monotagma aurantiispathum,NCBI,1 letra,1,mesma espécie,
+Myriophyllum mattogrossensis,sem DNA,,FALSE,Myriophyllum mattogrossensis,Myriophyllum mattogrossense,NCBI,terminação,5,mesma espécie,
+Neoregelia chlorosticta,sem DNA,,FALSE,Billbergia chlorosticta,Billbergia chlorostica,NCBI,1 letra,15,outra espécie,Billbergia chlorostica = B. saundersii
+Neoregelia chlorosticta,sem DNA,,FALSE,Billbergia chlorosticta,Billbergia chlorostica,BOLD,1 letra,8,outra espécie,Billbergia chlorostica = B. saundersii
+Paspalum axillare,sem DNA,,FALSE,Paspalum axillare,Paspalum axilare,BOLD,1 letra,1,mesma espécie,
+Paspalum usterii,sem DNA,,FALSE,Paspalum usterii,Paspalum usteri,NCBI,1 letra,11,mesma espécie,
+Peperomia lanceolato-peltata,sem DNA,,FALSE,Peperomia lanceolato-peltata,Peperomia lanceolatopeltata,NCBI,hífen,3,mesma espécie,
+Peperomia lanceolato-peltata,sem DNA,,FALSE,Peperomia lanceolato-peltata,Peperomia lanceolatopeltata,BOLD,hífen,2,mesma espécie,
+Peperomia parcifolia,sem DNA,,FALSE,Peperomia parcifolia,Peperomia parvifolia,NCBI,1 letra,8,outra espécie,"P. parvifolia, andina"
+Peperomia parcifolia,sem DNA,,FALSE,Peperomia parcifolia,Peperomia parvifolia,BOLD,1 letra,5,outra espécie,"P. parvifolia, andina"
+Pfaffia gnaphaloides,sem DNA,,FALSE,Pfaffia gnaphaloides,Pfaffia gnaphalioides,NCBI,1 letra,4,mesma espécie,
+Pfaffia gnaphaloides,sem DNA,,FALSE,Pfaffia gnaphaloides,Pfaffia gnaphalioides,BOLD,1 letra,1,mesma espécie,
+Pfaffia gnaphaloides,sem DNA,,FALSE,Celosia gnaphaloides,Celosia gnaphalioides,NCBI,1 letra,4,mesma espécie,
+Pilea nummularifolia,sem DNA,,FALSE,Pilea nummularifolia,Pilea nummulariifolia,NCBI,1 letra,7,mesma espécie,
+Pilea nummularifolia,sem DNA,,FALSE,Pilea nummularifolia,Pilea nummulariifolia,BOLD,1 letra,1,mesma espécie,
+Piper suffrutescens,sem DNA,,FALSE,Piper suffrutescens,Piper subfrutescens,NCBI,1 letra,1,outra espécie,"P. subfrutescens, colombiana"
+Pleroma itatiaiae,sem DNA,,FALSE,Tibouchina itatiaiae,Tibouchina itatiaeae,NCBI,1 letra,4,mesma espécie,
+Pleroma penduliflorum,sem DNA,,FALSE,Pleroma penduliflorum,Pleroma penduliflora,NCBI,terminação,4,mesma espécie,
+Psychotria duckei,sem DNA,,FALSE,Psychotria duckei,Psychotria dukei,NCBI,1 letra,2,outra espécie,Notopleura dukei
+Sacoglottis mattogrossensis,sem DNA,,FALSE,Sacoglottis mattogrossensis,Sacoglottis matogrossensis,BOLD,1 letra,1,mesma espécie,
+Salvia chapadensis,sem DNA,,FALSE,Salvia chapadensis,Salvia chapalensis,NCBI,1 letra,2,outra espécie,"S. chapalensis, mexicana"
+Salvia chapadensis,sem DNA,,FALSE,Salvia chapadensis,Salvia chapalensis,BOLD,1 letra,1,outra espécie,"S. chapalensis, mexicana"
+Schinus rhoifolia,sem DNA,,FALSE,Schinus aroeira,Schinus areira,NCBI,1 letra,5,outra espécie,S. areira
+Schinus rhoifolia,sem DNA,,FALSE,Schinus aroeira,Schinus areira,BOLD,1 letra,3,outra espécie,S. areira
+Schinus weinmanniifolia,sem DNA,,FALSE,Schinus weinmanniifolia,Schinus weinmannifolia,NCBI,1 letra,1,mesma espécie,
+Senecio platensis,sem DNA,,FALSE,Senecio platensis,Senecio plattensis,NCBI,1 letra,27,outra espécie,"Packera plattensis, norte-americana"
+Smallanthus siegesbeckia,sem DNA,,FALSE,Smallanthus siegesbeckia,Smallanthus siegesbeckius,NCBI,terminação,1,mesma espécie,
+Smallanthus siegesbeckia,sem DNA,,FALSE,Smallanthus siegesbeckia,Smallanthus siegesbeckius,BOLD,terminação,1,mesma espécie,
+Solanum buddleiifolium,sem DNA,,FALSE,Solanum buddleiifolium,Solanum buddleifolium,NCBI,1 letra,3,mesma espécie,
+Solanum cassioides,sem DNA,,FALSE,Solanum canoasense,Solanum canasense,NCBI,1 letra,12,outra espécie,"S. canasense, batata silvestre andina"
+Solanum cordifolium,sem DNA,,FALSE,Solanum cordifolium,Solanum corifolium,NCBI,1 letra,6,outra espécie,S. corifolium (Austrália) e S. cornifolium
+Solanum cordifolium,sem DNA,,FALSE,Solanum cordifolium,Solanum cornifolium,NCBI,1 letra,2,outra espécie,S. corifolium (Austrália) e S. cornifolium
+Solanum cordifolium,sem DNA,,FALSE,Solanum cordifolium,Solanum corifolium,BOLD,1 letra,2,outra espécie,S. corifolium (Austrália) e S. cornifolium
+Stevia claussenii,sem DNA,,FALSE,Stevia claussenii,Stevia clausseni,NCBI,1 letra,6,mesma espécie,
+Stevia claussenii,sem DNA,,FALSE,Stevia claussenii,Stevia clausseni,BOLD,1 letra,2,mesma espécie,
+Swartzia brachyrhachis,sem DNA,,FALSE,Swartzia brachyrhachis,Swartzia brachyrachis,NCBI,1 letra,1,mesma espécie,
+Tapura tessmannii,sem DNA,,FALSE,Tapura tessmannii,Tapura tessmanii,BOLD,1 letra,1,mesma espécie,
+Vernonanthura tweediana,sem DNA,,FALSE,Vernonanthura tweediana,Vernonanthura tweedieana,NCBI,1 letra,3,mesma espécie,
+Vernonanthura tweediana,sem DNA,,FALSE,Vernonia tweediana,Vernonia tweedieana,NCBI,1 letra,3,mesma espécie,
+Vriesea segadasviannae,sem DNA,,FALSE,Vriesea segadasviannae,Vriesea segadas-viannae,NCBI,hífen,3,mesma espécie,
+Wunderlichia crulsiana,sem DNA,,FALSE,Wunderlichia crulsiana,Wunderlichia cruelsiana,NCBI,1 letra,5,mesma espécie,
+Wunderlichia crulsiana,sem DNA,,FALSE,Wunderlichia crulsiana,Wunderlichia cruelsiana,BOLD,1 letra,1,mesma espécie,

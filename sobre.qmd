@@ -99,7 +99,7 @@ não somar sequências de outra planta:
 
 | Situação | Critério |
 |---|---|
-| **com DNA** | ao menos um registro no BOLD ou no GenBank **sob o nome da lista**, sob outra combinação do **mesmo epíteto** (transferência de gênero, variedade ou subespécie; a terminação pode mudar, como *ctenophylla*/*ctenophyllum*) ou sob um **sinônimo da Flora e Funga** (a observação diz qual) |
+| **com DNA** | ao menos um registro no BOLD ou no GenBank **sob o nome da lista**, sob outra combinação do **mesmo epíteto** (transferência de gênero, variedade ou subespécie; a terminação pode mudar, como *ctenophylla*/*ctenophyllum*) sob **outra grafia** do mesmo nome, conferida uma a uma (*burlemarxii*/*burle-marxii*) ou sob um **sinônimo da Flora e Funga** (a observação diz qual) |
 | **a verificar** | sem DNA sob esses nomes, mas há sequências sob um **sinônimo do WCVP**. O WCVP às vezes trata a espécie num conceito mais amplo, e as sequências podem ser de outra população ou de outra espécie do complexo; só olhando os vouchers dá para saber |
 | **sem DNA** | nenhuma sequência depositada sob o nome e os sinônimos conhecidos |
 

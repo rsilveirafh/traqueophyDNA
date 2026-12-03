@@ -221,7 +221,6 @@ GenBank; os eventos ("ganhou DNA") só contam quem já tinha sido consultado ant
       2026-11-05). `scripts/bold_pacote.R` refaz o resumo pelo Data Package (só registros com
       sequência); rodar à mão a cada pacote novo. 13 espécies ganharam DNA; *Bauhinia acuruana*
       perdeu (registro no BOLD sem sequência).
-- [ ] **Outra grafia no NCBI ou no BOLD** (`validacao/grafias.csv`, 2026-12-03): 74 espécies fora das
-      "com DNA" têm nome parecido com registro; 9 ameaçadas já julgadas como a mesma espécie
-      (`notas/artigo-marcadores.md`). Julgar as 63 restantes e levar as confirmadas para os nomes
-      buscados do painel.
+- [x] **Outra grafia no NCBI ou no BOLD:** 74 candidatas julgadas, 51 confirmadas e levadas para os
+      nomes buscados (`data-raw/grafias.csv`) em 2026-12-03. Espécie nova ou nome novo no NCBI: rodar
+      `scripts/grafias.R` de vez em quando (o julgamento é à mão).

@@ -97,7 +97,7 @@ monta_cobertura <- function(especies, bold_cob, genbank, generos, sra = NULL, no
         so_ffb ~ paste0("DNA só sob sinônimo da Flora e Funga (",
                         map_chr(sinonimos_ffb, ~ paste(head(strsplit(coalesce(.x, ""), ";")[[1]], MAX_NOMES_OBS), collapse = ", ")),
                         ")"),
-        so_comb ~ paste0("DNA só sob outra combinação do mesmo epíteto ou nome infraespecífico (",
+        so_comb ~ paste0("DNA só sob outra combinação ou grafia do mesmo epíteto, ou nome infraespecífico (",
                          map2_chr(especie, sinonimos, ~ paste(head(mesmo_epiteto(.x, strsplit(coalesce(.y, ""), ";")[[1]]), MAX_NOMES_OBS), collapse = ", ")),
                          ")"),
         TRUE ~ motivos

@@ -483,7 +483,7 @@ angiospermas,Asteraceae,Lomatozona artemisiifolia,EN,TRUE,com DNA,,0,0,1,0,TRUE,
 angiospermas,Asteraceae,Lulia nervosa,EN,TRUE,com DNA,,0,0,2,1,TRUE,espécie,TRUE,FALSE,TRUE,FALSE
 angiospermas,Asteraceae,Lychnocephalus humillimus,CR,TRUE,com DNA,,0,0,1,0,TRUE,espécie,TRUE,FALSE,TRUE,TRUE
 angiospermas,Asteraceae,Lychnocephalus mellobarretoi,EN,TRUE,com DNA,,0,0,1,0,TRUE,espécie,TRUE,FALSE,TRUE,TRUE
-angiospermas,Asteraceae,Lychnocephalus sellovii,EN,TRUE,sem DNA,0,0,0,0,0,TRUE,espécie,FALSE,FALSE,FALSE,FALSE
+angiospermas,Asteraceae,Lychnocephalus sellovii,EN,TRUE,com DNA,,0,0,1,0,TRUE,espécie,TRUE,FALSE,TRUE,TRUE
 angiospermas,Asteraceae,Lychnocephalus tomentosus,VU,TRUE,com DNA,,0,0,2,0,TRUE,espécie,TRUE,FALSE,TRUE,TRUE
 angiospermas,Asteraceae,Lychnophora albertinioides,CR,TRUE,sem DNA,0,0,0,0,0,TRUE,espécie,FALSE,FALSE,FALSE,FALSE
 angiospermas,Asteraceae,Lychnophora brunioides,CR,TRUE,sem DNA,0,0,0,0,0,TRUE,espécie,FALSE,FALSE,FALSE,FALSE
@@ -665,7 +665,7 @@ angiospermas,Begoniaceae,Begonia olsoniae,VU,TRUE,com DNA,,0,0,0,0,TRUE,espécie
 angiospermas,Begoniaceae,Begonia organensis,EN,TRUE,sem DNA,3,0,0,0,0,TRUE,espécie,FALSE,FALSE,FALSE,FALSE
 angiospermas,Begoniaceae,Begonia paranaensis,EN,TRUE,com DNA,,0,0,0,0,TRUE,espécie,TRUE,FALSE,FALSE,FALSE
 angiospermas,Begoniaceae,Begonia paulensis,EN,TRUE,sem DNA,0,0,0,0,0,TRUE,espécie,FALSE,FALSE,FALSE,FALSE
-angiospermas,Begoniaceae,Begonia perdusenii,EN,FALSE,sem DNA,0,0,0,0,0,TRUE,espécie,FALSE,FALSE,FALSE,FALSE
+angiospermas,Begoniaceae,Begonia perdusenii,EN,FALSE,com DNA,,0,0,0,0,TRUE,espécie,TRUE,FALSE,FALSE,FALSE
 angiospermas,Begoniaceae,Begonia piresiana,CR,TRUE,sem DNA,0,0,0,0,0,TRUE,espécie,FALSE,FALSE,FALSE,FALSE
 angiospermas,Begoniaceae,Begonia pluvialis,EN,TRUE,com DNA,,0,0,0,0,TRUE,espécie,TRUE,FALSE,FALSE,FALSE
 angiospermas,Begoniaceae,Begonia polygonifolia,VU,TRUE,sem DNA,0,0,0,0,0,TRUE,espécie,FALSE,FALSE,FALSE,FALSE
@@ -879,7 +879,7 @@ angiospermas,Bromeliaceae,Orthophytum schulzianum,EN,TRUE,com DNA,,0,0,0,1,TRUE,
 angiospermas,Bromeliaceae,Orthophytum zanonii,CR,TRUE,com DNA,,0,1,0,1,TRUE,espécie,TRUE,FALSE,TRUE,TRUE
 angiospermas,Bromeliaceae,Pitcairnia albiflos,VU,TRUE,com DNA,,0,1,0,0,TRUE,espécie,TRUE,FALSE,TRUE,FALSE
 angiospermas,Bromeliaceae,Pitcairnia bradei,CR,TRUE,sem DNA,0,0,0,0,0,TRUE,espécie,FALSE,FALSE,FALSE,FALSE
-angiospermas,Bromeliaceae,Pitcairnia burlemarxii,CR,TRUE,sem DNA,0,0,0,0,0,TRUE,espécie,FALSE,FALSE,FALSE,FALSE
+angiospermas,Bromeliaceae,Pitcairnia burlemarxii,CR,TRUE,com DNA,,0,1,0,0,TRUE,espécie,TRUE,FALSE,TRUE,FALSE
 angiospermas,Bromeliaceae,Pitcairnia corcovadensis,VU,TRUE,sem DNA,0,0,0,0,0,TRUE,espécie,FALSE,FALSE,FALSE,FALSE
 angiospermas,Bromeliaceae,Pitcairnia decidua,EN,TRUE,sem DNA,0,0,0,0,0,TRUE,espécie,FALSE,FALSE,FALSE,FALSE
 angiospermas,Bromeliaceae,Pitcairnia encholirioides,EN,TRUE,com DNA,,1,2,0,0,TRUE,espécie,TRUE,FALSE,TRUE,FALSE
@@ -907,7 +907,7 @@ angiospermas,Bromeliaceae,Rokautskyia exaltata,EN,TRUE,com DNA,,0,0,0,0,TRUE,esp
 angiospermas,Bromeliaceae,Rokautskyia fernseeoides,CR,TRUE,com DNA,,0,0,0,0,TRUE,espécie,TRUE,FALSE,FALSE,FALSE
 angiospermas,Bromeliaceae,Rokautskyia odoratissima,EN,TRUE,com DNA,,0,2,0,2,TRUE,espécie,TRUE,FALSE,TRUE,TRUE
 angiospermas,Bromeliaceae,Rokautskyia pseudoscaposa,EN,TRUE,com DNA,,0,0,0,0,TRUE,espécie,TRUE,FALSE,FALSE,FALSE
-angiospermas,Bromeliaceae,Rokautskyia robertokautskyi,CR,TRUE,sem DNA,0,0,0,0,0,TRUE,espécie,FALSE,FALSE,FALSE,FALSE
+angiospermas,Bromeliaceae,Rokautskyia robertokautskyi,CR,TRUE,com DNA,,0,1,0,0,TRUE,espécie,TRUE,FALSE,TRUE,TRUE
 angiospermas,Bromeliaceae,Rokautskyia scaposa,EN,TRUE,com DNA,,1,1,0,0,TRUE,espécie,TRUE,FALSE,TRUE,TRUE
 angiospermas,Bromeliaceae,Rokautskyia whitmanii,CR,TRUE,sem DNA,0,0,0,0,0,TRUE,espécie,FALSE,FALSE,FALSE,FALSE
 angiospermas,Bromeliaceae,Sincoraea amoena,EN,TRUE,sem DNA,0,0,0,0,0,TRUE,espécie,FALSE,FALSE,FALSE,FALSE
@@ -2160,7 +2160,7 @@ angiospermas,Malvaceae,Eriotheca saxicola,CR,TRUE,com DNA,,0,0,1,0,TRUE,espécie
 angiospermas,Malvaceae,Gaya gaudichaudiana,EN,TRUE,com DNA,,0,0,1,0,TRUE,espécie,TRUE,FALSE,TRUE,FALSE
 angiospermas,Malvaceae,Gossypium mustelinum,EN,TRUE,com DNA,,8,9,6,2,TRUE,espécie,TRUE,FALSE,TRUE,FALSE
 angiospermas,Malvaceae,Hibiscus peterianus,EN,TRUE,sem DNA,4,0,0,0,0,TRUE,espécie,FALSE,FALSE,FALSE,FALSE
-angiospermas,Malvaceae,Hochreutinera hasslerana,EN,FALSE,sem DNA,0,0,0,0,0,TRUE,espécie,FALSE,FALSE,FALSE,FALSE
+angiospermas,Malvaceae,Hochreutinera hasslerana,EN,FALSE,com DNA,,0,0,1,0,TRUE,espécie,TRUE,FALSE,TRUE,FALSE
 angiospermas,Malvaceae,Mollia nitida,VU,TRUE,sem DNA,0,0,0,0,0,TRUE,espécie,FALSE,FALSE,FALSE,FALSE
 angiospermas,Malvaceae,Monteiroa smithii,EN,TRUE,sem DNA,0,0,0,0,0,TRUE,espécie,FALSE,FALSE,FALSE,FALSE
 angiospermas,Malvaceae,Pachira calophylla,EN,TRUE,com DNA,,0,0,1,0,TRUE,espécie,TRUE,FALSE,TRUE,FALSE
@@ -2394,12 +2394,12 @@ angiospermas,Meliaceae,Trichilia florbranca,CR,TRUE,com DNA,,0,0,1,0,TRUE,espéc
 angiospermas,Meliaceae,Trichilia magnifoliola,VU,TRUE,com DNA,,0,0,1,0,TRUE,espécie,TRUE,FALSE,TRUE,FALSE
 angiospermas,Meliaceae,Trichilia micropetala,EN,FALSE,sem DNA,0,0,0,0,0,TRUE,espécie,FALSE,FALSE,FALSE,FALSE
 angiospermas,Meliaceae,Trichilia minima,CR,TRUE,sem DNA,0,0,0,0,0,TRUE,espécie,FALSE,FALSE,FALSE,FALSE
-angiospermas,Meliaceae,Trichilia stellato-tomentosa,VU,FALSE,sem DNA,0,0,0,0,0,TRUE,espécie,FALSE,FALSE,FALSE,FALSE
+angiospermas,Meliaceae,Trichilia stellato-tomentosa,VU,FALSE,com DNA,,0,0,1,0,TRUE,espécie,TRUE,FALSE,TRUE,FALSE
 angiospermas,Meliaceae,Trichilia surumuensis,EN,FALSE,com DNA,,0,0,1,0,TRUE,espécie,TRUE,FALSE,TRUE,FALSE
 angiospermas,Menispermaceae,Disciphania sagittaria,EN,TRUE,sem DNA,0,0,0,0,0,TRUE,espécie,FALSE,FALSE,FALSE,FALSE
 angiospermas,Metteniusaceae,Emmotum floribundum,VU,TRUE,sem DNA,0,0,0,0,0,TRUE,espécie,FALSE,FALSE,FALSE,FALSE
 angiospermas,Microteaceae,Microtea bahiensis,EN,TRUE,sem DNA,1,0,0,0,0,TRUE,espécie,FALSE,FALSE,FALSE,FALSE
-angiospermas,Microteaceae,Microtea papilosa,VU,TRUE,sem DNA,0,0,0,0,0,TRUE,espécie,FALSE,FALSE,FALSE,FALSE
+angiospermas,Microteaceae,Microtea papilosa,VU,TRUE,com DNA,,0,1,0,0,TRUE,espécie,TRUE,FALSE,TRUE,FALSE
 angiospermas,Monimiaceae,Grazielanthus arkeocarpus,CR,TRUE,com DNA,,0,0,1,0,TRUE,espécie,TRUE,FALSE,TRUE,FALSE
 angiospermas,Monimiaceae,Macropeplus friburgensis,EN,TRUE,sem DNA,0,0,0,0,0,TRUE,espécie,FALSE,FALSE,FALSE,FALSE
 angiospermas,Monimiaceae,Macropeplus schwackeanus,VU,TRUE,sem DNA,0,0,0,0,0,TRUE,espécie,FALSE,FALSE,FALSE,FALSE
@@ -2496,7 +2496,7 @@ angiospermas,Myrtaceae,Eugenia macahensis,EN,TRUE,sem DNA,0,0,0,0,0,TRUE,espéci
 angiospermas,Myrtaceae,Eugenia macrobracteolata,EN,TRUE,com DNA,,0,0,1,0,TRUE,espécie,TRUE,FALSE,TRUE,FALSE
 angiospermas,Myrtaceae,Eugenia malacantha,VU,TRUE,com DNA,,0,0,2,0,TRUE,espécie,TRUE,FALSE,TRUE,TRUE
 angiospermas,Myrtaceae,Eugenia marambaiensis,EN,TRUE,sem DNA,0,0,0,0,0,TRUE,espécie,FALSE,FALSE,FALSE,FALSE
-angiospermas,Myrtaceae,Eugenia martinelli,EN,TRUE,sem DNA,0,0,0,0,0,TRUE,espécie,FALSE,FALSE,FALSE,FALSE
+angiospermas,Myrtaceae,Eugenia martinelli,EN,TRUE,com DNA,,0,0,1,0,TRUE,espécie,TRUE,FALSE,TRUE,TRUE
 angiospermas,Myrtaceae,Eugenia mattosii,EN,TRUE,com DNA,,0,0,2,0,TRUE,espécie,TRUE,FALSE,TRUE,TRUE
 angiospermas,Myrtaceae,Eugenia membranifolia,VU,TRUE,com DNA,,0,0,0,0,TRUE,espécie,TRUE,FALSE,FALSE,FALSE
 angiospermas,Myrtaceae,Eugenia mollicoma,CR,TRUE,sem DNA,0,0,0,0,0,TRUE,espécie,FALSE,FALSE,FALSE,FALSE
@@ -3209,7 +3209,7 @@ angiospermas,Rubiaceae,Spermacoce gracillima,EN,TRUE,sem DNA,0,0,0,0,0,TRUE,esp�
 angiospermas,Rubiaceae,Staelia hatschbachii,EN,TRUE,com DNA,,0,0,1,0,TRUE,espécie,TRUE,FALSE,TRUE,TRUE
 angiospermas,Rubiaceae,Staelia tocantinsiana,EN,TRUE,sem DNA,0,0,0,0,0,TRUE,espécie,FALSE,FALSE,FALSE,FALSE
 angiospermas,Rubiaceae,Standleya erecta,CR,TRUE,sem DNA,0,0,0,0,0,TRUE,espécie,FALSE,FALSE,FALSE,FALSE
-angiospermas,Rubiaceae,Standleya kuhlmanni,EN,TRUE,sem DNA,0,0,0,0,0,TRUE,espécie,FALSE,FALSE,FALSE,FALSE
+angiospermas,Rubiaceae,Standleya kuhlmanni,EN,TRUE,com DNA,,0,0,0,0,TRUE,espécie,TRUE,FALSE,FALSE,FALSE
 angiospermas,Rubiaceae,Standleya limae,CR,TRUE,sem DNA,0,0,0,0,0,TRUE,espécie,FALSE,FALSE,FALSE,FALSE
 angiospermas,Rubiaceae,Tapanhuacanga schwackei,VU,TRUE,com DNA,,0,0,1,0,TRUE,espécie,TRUE,FALSE,TRUE,TRUE
 angiospermas,Rubiaceae,Warszewiczia longistaminea,EN,FALSE,sem DNA,0,0,0,0,0,TRUE,espécie,FALSE,FALSE,FALSE,FALSE

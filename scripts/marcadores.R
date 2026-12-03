@@ -8,11 +8,14 @@
 #
 # Saídas: data/marcadores.csv (por espécie), data/marcadores_registros.csv.gz (acesso x espécie)
 # Uso: Rscript scripts/marcadores.R
+#      Rscript scripts/marcadores.R complemento   # só as "com DNA" que ainda não estão em
+#        data/marcadores.csv, somadas às saídas (cache próprio, um por dia)
 
 source("R/utils.R")
 source("R/marcadores.R")
 
-PARCIAL <- "data/cache/marcadores"
+COMPLEMENTO <- "complemento" %in% commandArgs(TRUE)
+PARCIAL <- if (COMPLEMENTO) file.path("data/cache/marcadores", paste0("compl_", hoje())) else "data/cache/marcadores"
 dir.create(PARCIAL, recursive = TRUE, showWarnings = FALSE)
 
 # a lista fica congelada na 1ª execução (a Action semanal muda data/cobertura.csv)
@@ -20,6 +23,7 @@ arq_alvo <- file.path(PARCIAL, "_alvo.rds")
 if (!file.exists(arq_alvo)) {
   ler_csv("data/cobertura.csv") |>
     filter(situacao == "com DNA") |>
+    filter(!COMPLEMENTO | !especie %in% ler_csv("data/marcadores.csv")$especie) |>
     select(grupo, familia, especie) |>
     left_join(select(ler_csv("data/genbank.csv"), especie, termo), by = "especie") |>
     # só no BOLD, ou táxon mais novo que a taxonomia baixada: busca pelo nome da lista
@@ -111,15 +115,24 @@ res <- res |> left_join(distinct(p6, acesso, .keep_all = TRUE), by = "acesso") |
 # 4. Saídas --------------------------------------------------------------------------
 
 COLS <- c(MARC, EXTRA, "trnL_titulo")
+# no complemento, as outras espécies ficam como estavam
+grava <- function(x, arq) {
+  if (COMPLEMENTO) {
+    ant <- readr::read_csv(arq, show_col_types = FALSE, progress = FALSE, guess_max = Inf) |>
+      filter(!especie %in% alvo$especie)
+    x <- bind_rows(ant, x)
+  }
+  gravar_csv(x, arq)
+}
 reg <- pares |>
   inner_join(res, by = "uid") |>
   mutate(criado = as.Date(criado, "%Y/%m/%d"), pais = pais_resumo,
          brasil = str_detect(coalesce(pais, ""), "^Brazil"),
          algum = if_any(all_of(MARC)))
-gravar_csv(reg |> filter(if_any(all_of(COLS))) |>
+grava(reg |> filter(if_any(all_of(COLS))) |>
              select(especie, acesso, criado, pais, brasil, all_of(COLS), plastoma, slen) |>
              arrange(especie, acesso), "data/marcadores_registros.csv.gz")
-gravar_csv(reg |> filter(titulo_like, !algum) |> select(especie, acesso, titulo),
+grava(reg |> filter(titulo_like, !algum) |> select(especie, acesso, titulo),
            "validacao/marcadores/so_like.csv")
 
 # ITS sem ITS2 no título e só o espaçador trnL-trnF: contam à parte, não em n_marcador
@@ -140,8 +153,8 @@ por_sp <- reg |>
 out <- alvo |> select(grupo, familia, especie) |>
   left_join(por_sp, by = "especie") |>
   left_join(extra, by = "especie") |>
-  mutate(across(starts_with("n_"), \(x) coalesce(x, 0L)), consultado_em = hoje())
-gravar_csv(out, "data/marcadores.csv")
+  mutate(across(starts_with("n_"), \(x) coalesce(x, 0L)), consultado_em = as.Date(hoje()))
+grava(out, "data/marcadores.csv")
 
 msg("Pronto: ", nrow(out), " espécies; sem nenhum dos 4 marcadores: ", sum(out$n_marcador == 0),
     "; com país: ", sum(!is.na(reg$pais)), " de ", nrow(reg), " registros")

@@ -1,13 +1,15 @@
 # Artigo conjunto: cobertura por marcador e por origem (plantas)
 
 Plano geral e parte dos animais: `/home/ricardo/dev/tetrapoDNA/notas/artigo-marcadores.md`.
-Aqui só as plantas. Feito em 2026-12-02, na lista de 2026-11-29 (35.207 espécies, 18.303 "com DNA").
+Aqui só as plantas. Feito em 2026-12-02 na lista de 2026-11-29 (35.207 espécies); complemento em
+2026-12-03 com as 13 que ganharam DNA no BOLD e as 51 das grafias: 18.366 "com DNA".
 
 ## Como rodar
 
 Nesta ordem (1 dentro de `systemd-inhibit`; retoma pelo cache em `data/cache/marcadores/`, fora do git):
 
 1. `scripts/marcadores.R` (GenBank; ~1h30, quase tudo busca de IDs). Funções em `R/marcadores.R`.
+   Espécie que ganhou DNA depois: `scripts/marcadores.R complemento` (minutos).
 2. `scripts/marcadores_bold.R` (BOLD, Data Package de 2026-11-27; segundos).
 3. `scripts/camadas.R` (tabela das camadas e lista das ameaçadas).
 
@@ -41,42 +43,42 @@ matK perdidos) e o teste do trnL (samambaias): nesses dois pontos ela não é in
 - Nenhuma espécie perde marcador nas duas amostras. trnL só pelo título daria 3 espécies a mais
   (40 × 38 e 33 × 32): por isso a passada confere a sequência.
 - País do esummary × registro completo: 600/600 iguais. Na passada, 51,7% dos registros com marcador
-  têm país (50.564 de 97.837): "do Brasil" é **piso**.
+  têm país (50.661 de 97.987): "do Brasil" é **piso**.
 
 ## Resultado
 
-GenBank: 109.535 registros lidos, 97.837 pares espécie × registro com marcador. BOLD: 38.108
-sequências de 10.003 espécies, 9.345 só no BOLD; 19 acessos do GenBank ganharam o Brasil pelo BOLD.
+GenBank: 109.698 registros lidos, 97.987 pares espécie × registro com marcador. BOLD: 38.191
+sequências de 10.021 espécies, 9.352 só no BOLD; 19 acessos do GenBank ganharam o Brasil pelo BOLD.
 668 sinônimos de mais de uma espécie ficaram fora do BOLD.
 
 Camadas (%):
 
 | | Espécies | 1. qualquer DNA | 2. algum dos 4 | 3. dos 4, do Brasil | rbcL | matK | ITS2 | trnL |
 |---|---|---|---|---|---|---|---|---|
-| Todas | 35.207 | 52,0 | 47,5 | 19,3 | 20,8 | 24,1 | 34,6 | 24,3 |
-| angiospermas | 33.796 | 51,4 | 46,8 | 19,0 | 19,2 | 24,6 | 35,8 | 24,2 |
-| samambaias e licófitas | 1.386 | 67,9 | 63,4 | 26,5 | 59,6 | 11,5 | 5,1 | 27,8 |
+| Todas | 35.207 | 52,2 | 47,6 | 19,3 | 20,8 | 24,2 | 34,7 | 24,4 |
+| angiospermas | 33.796 | 51,5 | 46,9 | 19,0 | 19,2 | 24,7 | 35,9 | 24,2 |
+| samambaias e licófitas | 1.386 | 68,0 | 63,4 | 26,5 | 59,6 | 11,5 | 5,1 | 27,8 |
 | gimnospermas | 25 | 72,0 | 68,0 | 16,0 | 68,0 | 56,0 | 52,0 | 36,0 |
-| Não ameaçadas | 31.507 | 52,7 | 48,3 | 19,4 | 21,9 | 24,8 | 35,2 | 24,9 |
-| **Ameaçadas (Portaria MMA 1.783/2026), espécie listada** | **3.682** | **45,8** | **40,7** | **18,5** | 12,0 | 18,2 | 30,1 | 19,5 |
-| CR (com as 2 possivelmente extintas) | 722 | 38,2 | 32,7 | 15,2 | 8,0 | 13,9 | 24,1 | 13,6 |
-| EN | 2.129 | 46,7 | 41,6 | 18,3 | 11,5 | 18,4 | 30,8 | 20,1 |
-| VU | 831 | 50,1 | 45,1 | 22,0 | 16,6 | 21,7 | 33,7 | 23,1 |
+| Não ameaçadas | 31.507 | 52,9 | 48,4 | 19,4 | 21,9 | 24,8 | 35,2 | 24,9 |
+| **Ameaçadas (Portaria MMA 1.783/2026), espécie listada** | **3.682** | **46,1** | **40,8** | **18,6** | 12,0 | 18,3 | 30,3 | 19,5 |
+| CR (com as 2 possivelmente extintas) | 722 | 38,5 | 33,0 | 15,4 | 8,0 | 14,1 | 24,1 | 13,6 |
+| EN | 2.129 | 47,0 | 41,8 | 18,4 | 11,5 | 18,4 | 31,0 | 20,1 |
+| VU | 831 | 50,3 | 45,4 | 22,0 | 16,6 | 21,8 | 33,8 | 23,1 |
 | Só infraespecífico | 18 | 66,7 | 61,1 | 27,8 | 33,3 | 22,2 | 50,0 | 33,3 |
-| Endêmicas | 20.246 | 42,9 | 38,1 | 20,1 | 11,2 | 16,9 | 28,5 | 17,9 |
-| Não endêmicas | 14.548 | 65,2 | 61,1 | 18,3 | 34,5 | 34,4 | 43,5 | 33,7 |
+| Endêmicas | 20.246 | 43,0 | 38,2 | 20,1 | 11,2 | 16,9 | 28,6 | 17,9 |
+| Não endêmicas | 14.548 | 65,4 | 61,2 | 18,4 | 34,6 | 34,5 | 43,6 | 33,7 |
 
 Leituras:
 - A camada 2 tira ~5 pontos da 1 (nos tetrápodes, ~3). A camada 3 é a grande
-  perda: só 18,5% das ameaçadas têm algum dos 4 marcadores de amostra coletada no Brasil.
-- Nenhum marcador cobre bem as plantas: o ITS2, o mais coberto, chega a 34,6%; nas samambaias ele
+  perda: só 18,6% das ameaçadas têm algum dos 4 marcadores de amostra coletada no Brasil.
+- Nenhum marcador cobre bem as plantas: o ITS2, o mais coberto, chega a 34,7%; nas samambaias ele
   falta (5,1%) e o rbcL domina (59,6%). Contraste bom para o artigo: não há um marcador só.
-- A ameaça pesa na camada 1 (45,8 × 52,7%) e na 2; na 3 a diferença some (18,5 × 19,4%).
-- As 5 "a verificar" quase não mudam (melhor caso +0,2 ponto na camada 1).
+- A ameaça pesa na camada 1 (46,1 × 52,9%) e na 2; na 3 a diferença quase some (18,6 × 19,4%).
+- As 5 "a verificar" quase não mudam (melhor caso +0,1 ponto na camada 1).
 
 ## A conferir
 
-- [ ] Espécies "com DNA" sem nenhum dos 4 marcadores: 1.594 (já com o BOLD). 107 delas têm ITS
+- [ ] Espécies "com DNA" sem nenhum dos 4 marcadores: 1.604 (já com o BOLD). 107 das 1.594 da 1ª passada têm ITS
       genérico ou só o espaçador trnL-trnF.
 - [x] 13 espécies "sem DNA" tinham rbcL ou matK no Data Package do BOLD (uma ameaçada: *Simira
       grazielae*, CR). Painel corrigido em 2026-12-03 (e *Bauhinia acuruana* virou "sem DNA": o
@@ -89,15 +91,16 @@ Leituras:
       *Pitcairnia burlemarxii* = *P. burle-marxii* no NCBI. Das 5 "a verificar", 2 são sem DNA e 3
       seguem (*Hippeastrum reginae*, *Anathallis gehrtii*, *Lagenocarpus adamantinus*). Julgamento
       assistido por IA, sem auditoria humana.
-- [ ] **Grafia:** a falsa órfã levou a procurar outras grafias em todo o painel (`scripts/grafias.R`,
-      `validacao/grafias.csv`): 74 espécies com candidato, 11 ameaçadas. Abertas as ameaçadas: **9 são
-      a mesma espécie com outra grafia e têm DNA** (*Begonia perdusenii*, *Eugenia martinelli*,
-      *Hochreutinera hasslerana*, *Lychnocephalus sellovii*, *Microtea papilosa*, *Pitcairnia
-      burlemarxii*, *Rokautskyia robertokautskyi*, *Standleya kuhlmanni*, *Trichilia
-      stellato-tomentosa*); *Begonia toledana* (Colômbia) é outra espécie; *Hippeastrum albertii*
-      segue a verificar. As 9 ainda **não** entram nas camadas (dariam +0,2 ponto na camada 1 das
-      ameaçadas). As 63 não ameaçadas não foram julgadas. Na amostra, fora a grafia, 0/99.
+- [x] **Grafia:** a falsa órfã levou a procurar outras grafias em todo o painel (`scripts/grafias.R`,
+      `validacao/grafias.csv`): 74 espécies com candidato, 11 ameaçadas, todas julgadas em 2026-12-03
+      (`validacao/grafias_julgamento.csv`). **51 são a mesma espécie (9 ameaçadas)**, 20 são outra
+      espécie e 3 seguem em dúvida (*Aristolochia claussenii*, *Clerodendrum rusbyi*, *Hippeastrum
+      reginae*). As 51 entraram nos nomes buscados (`data-raw/grafias.csv`, lido por `soma_wcvp()`) e
+      nas camadas. Na amostra, fora a grafia, 0/99 falsas órfãs. Hoje: 1.981 ameaçadas sem DNA.
+- [ ] As grafias só foram procuradas nas espécies fora das "com DNA": nas "com DNA" ainda pode faltar
+      marcador depositado sob outra grafia (camadas 2 e 3 são piso também por isso).
 - [ ] Três vasculares da Portaria sem par na lista (ver `notas/pendencias.md`): *Oocephalus piranii*,
       *Ouratea grandifolia*, *Specklinia gomesferreirae*.
 - [ ] `primeiro_marcador` é a data do primeiro depósito de um dos 4 marcadores, não do primeiro DNA.
-- [ ] Auditoria humana das expressões e das amostras.
+- [ ] Auditoria humana das expressões, das amostras e das grafias: com Teresa, quando houver a 1ª
+      versão do manuscrito (decisão de 2026-12-03).

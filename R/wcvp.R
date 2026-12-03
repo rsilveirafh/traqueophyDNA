@@ -148,7 +148,12 @@ soma_wcvp <- function(especies, wcvp) {
     tibble(especie = x$especie, nome = strsplit(coalesce(x[[col]], ""), ";")) |>
       unnest(nome) |> filter(nzchar(nome)) |> mutate(fonte = fonte)
   }
-  ffb <- longo("sinonimos_lista", "ffb")
+  # outras grafias do mesmo nome no NCBI ou no BOLD, julgadas uma a uma
+  # (validacao/grafias_julgamento.csv): valem como sinônimo da Flora e Funga
+  grafias <- ler_csv("data-raw/grafias.csv", col_types = cols(.default = col_character()))
+  ffb <- bind_rows(longo("sinonimos_lista", "ffb"),
+                   if (!is.null(grafias)) grafias |> filter(especie %in% x$especie) |> mutate(fonte = "ffb")) |>
+    distinct()
   # quem a Flora e Funga diz que é dono de cada nome (a espécie aceita ou a dona do sinônimo)
   dono <- bind_rows(tibble(nome = x$especie, dono = x$especie),
                     transmute(ffb, nome, dono = especie)) |> distinct()
