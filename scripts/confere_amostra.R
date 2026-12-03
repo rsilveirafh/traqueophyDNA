@@ -11,13 +11,14 @@
 #     de cada nome, os nomes do BOLD com a mesma raiz do epíteto.
 #   - Para as "com DNA": título e organismo dos primeiros registros do GenBank.
 #
-# Uso: Rscript scripts/confere_amostra.R
-# Saída: validacao/checagem.csv (uma linha por espécie, evidências em texto).
+# Uso: Rscript scripts/confere_amostra.R [pasta] [limite]
+# Entrada: <pasta>/amostra.csv; saída: <pasta>/checagem.csv (uma linha por espécie,
+# evidências em texto). Pasta padrão: validacao. A amostra das ameaçadas
+# (validacao/ameacadas) vem de scripts/amostra_ameacadas.R.
 
 for (f in c("utils", "genbank")) source(file.path("R", paste0(f, ".R")), encoding = "UTF-8")
 
 EUTILS <- "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/"
-BOLD <- "https://portal.boldsystems.org/api/summary"
 
 eutil <- function(rota, ...) {
   espera <- ncbi_intervalo() - (as.numeric(Sys.time()) - .ncbi_ultimo$t)
@@ -59,26 +60,23 @@ titulos_nuccore <- function(termo, n = 5) {
   paste(purrr::map_chr(ids, ~ paste0(s$result[[.x]]$accessionversion, ": ", s$result[[.x]]$title)), collapse = " || ")
 }
 
-# O BOLD bloqueou o IP (Cloudflare) depois de algumas centenas de consultas em 3 h
-# na 1ª checagem (2026-11-05). O suporte do BOLD recomenda ficar abaixo de 20 por
-# minuto (2026-11-06): no máximo 1 consulta a cada 4 s (15 por minuto), sem novas
-# tentativas, e a checagem para de consultar o BOLD no primeiro 403 ou 429.
-.bold_parou <- FALSE
-bold_conta <- function(query) {
-  if (.bold_parou) return(integer())
-  resp <- tryCatch(
-    request(BOLD) |> req_user_agent(user_agent_txt()) |> req_timeout(120) |>
-      req_throttle(rate = 1 / 4, realm = "bold") |> req_error(is_error = function(r) FALSE) |>
-      req_url_query(query = query, fields = "species", reduce = "false") |> req_perform(),
-    error = function(e) NULL)
-  if (!is.null(resp) && resp_status(resp) %in% c(403, 429)) {
-    .bold_parou <<- TRUE
-    msg("  BOLD respondeu ", resp_status(resp), ": a checagem segue sem o BOLD")
-    return(integer())
-  }
-  j <- if (is.null(resp) || resp_status(resp) >= 400) NULL else tryCatch(resp_body_json(resp), error = function(e) NULL)
-  if (is.null(j) || is.null(j$species)) return(integer())
-  unlist(j$species)
+# BOLD: contagens por nome do Data Package (data/cache/bold_tracheophyta.csv, gerado
+# por scripts/bold_pacote.R), nunca a API em lote (pendencias.md).
+bold_nomes <- ler_csv("data/cache/bold_tracheophyta.csv")
+bold_conta <- function(nome = NULL, genero = NULL) {
+  d <- if (!is.null(nome)) filter(bold_nomes, .data$nome == .env$nome) else
+    filter(bold_nomes, startsWith(.data$nome, paste0(genero, " ")))
+  setNames(d$n_bold, d$nome)
+}
+
+# organismos (com contagem) de até `n` registros do termo
+organismos_nuccore <- function(termo, n = 100) {
+  j <- eutil("esearch.fcgi", db = "nuccore", term = termo, retmax = n, retmode = "json") |> resp_body_json()
+  ids <- unlist(j$esearchresult$idlist)
+  if (!length(ids)) return(NA_character_)
+  s <- eutil("esummary.fcgi", db = "nuccore", id = paste(ids, collapse = ","), retmode = "json") |> resp_body_json()
+  t <- sort(table(purrr::map_chr(ids, ~ s$result[[.x]]$organism %||% "?")), decreasing = TRUE)
+  paste(paste0(names(t), "=", t), collapse = "; ")
 }
 
 raiz <- function(epiteto) substr(epiteto, 1, pmax(4, nchar(epiteto) - 2))
@@ -103,12 +101,16 @@ confere <- function(especie, sinonimos, familia, situacao) {
                      especie, "\"[Organism]")
   gb_epiteto <- ncbi_conta(termo_ep)
   titulos_ep <- if (isTRUE(gb_epiteto > 0) && situacao != "com DNA") titulos_nuccore(termo_ep) else NA_character_
+  org_ep <- if (isTRUE(gb_epiteto > 0) && situacao != "com DNA") organismos_nuccore(termo_ep) else NA_character_
+  termo_frase <- paste0("(", paste0('"', todos, '"', collapse = " OR "), ")")
+  org_frase <- if (isTRUE(gb_frase > 0) && situacao != "com DNA") organismos_nuccore(termo_frase) else NA_character_
+  titulos_frase <- if (isTRUE(gb_frase > 0) && situacao != "com DNA") titulos_nuccore(termo_frase) else NA_character_
   titulos_com <- if (situacao == "com DNA") titulos_nuccore(paste0('"', especie, '"[Organism]')) else NA_character_
 
   # BOLD: nome exato e parecidos no gênero
-  n_exato <- purrr::map_int(todos, ~ sum(bold_conta(paste0("tax:species:", .x))))
+  n_exato <- purrr::map_int(todos, ~ sum(bold_conta(.x)))
   generos <- unique(word(todos, 1))
-  no_genero <- unlist(purrr::map(generos, ~ bold_conta(paste0("tax:genus:", .x))))
+  no_genero <- unlist(purrr::map(generos, ~ bold_conta(genero = .x)))
   parecidos <- no_genero[str_detect(names(no_genero), fixed(raiz(epiteto))) & !names(no_genero) %in% todos]
 
   tibble(
@@ -119,14 +121,17 @@ confere <- function(especie, sinonimos, familia, situacao) {
     bold_exato = paste(paste0(todos, "=", n_exato), collapse = "; "),
     bold_total = sum(n_exato),
     bold_parecidos = if (length(parecidos)) paste(paste0(names(parecidos), "=", parecidos), collapse = "; ") else NA_character_,
-    gb_titulos_epiteto = titulos_ep,
+    gb_titulos_epiteto = titulos_ep, gb_organismos_epiteto = org_ep,
+    gb_titulos_frase = titulos_frase, gb_organismos_frase = org_frase,
     gb_titulos = titulos_com
   )
 }
 
-amostra <- ler_csv("validacao/amostra.csv", col_types = cols(.default = col_character()))
-limite <- as.integer(commandArgs(TRUE)[1])
-if (!is.na(limite)) amostra <- slice(amostra, c(1:limite, 101:(100 + limite)))
+pasta <- commandArgs(TRUE)[1]
+if (is.na(pasta)) pasta <- "validacao"
+amostra <- ler_csv(file.path(pasta, "amostra.csv"), col_types = cols(.default = col_character()))
+limite <- as.integer(commandArgs(TRUE)[2])
+if (!is.na(limite)) amostra <- head(amostra, limite)
 msg("Conferindo ", nrow(amostra), " espécies (chave NCBI: ", nzchar(ncbi_chave()), ")")
 res <- purrr::pmap(select(amostra, especie, sinonimos_buscados, familia, situacao_painel), function(especie, sinonimos_buscados, familia, situacao_painel) {
   r <- tryCatch(confere(especie, sinonimos_buscados, familia, situacao_painel),
@@ -136,5 +141,5 @@ res <- purrr::pmap(select(amostra, especie, sinonimos_buscados, familia, situaca
 }) |> bind_rows()
 out <- bind_cols(select(amostra, id, grupo, familia, especie, situacao_painel, observacao, sinonimos_buscados, n_bold, n_genbank), res) |>
   mutate(conferido_em = hoje())
-gravar_csv(out, "validacao/checagem.csv")
-msg("Pronto: validacao/checagem.csv")
+gravar_csv(out, file.path(pasta, "checagem.csv"))
+msg("Pronto: ", file.path(pasta, "checagem.csv"))

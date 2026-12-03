@@ -1,0 +1,8 @@
+especie,acesso,marcador,na_consulta,slen,titulo
+Chamaecrista desvauxii,MW681969,trnL,TRUE,958,"Chamaecrista desvauxii var. glauca voucher A.O. Souza 2147 (UB) trnL-trnF intergenic spacer region, partial sequence; chloroplast"
+Ephedra tweediana,KP788900,trnL,FALSE,667,"Ephedra tweediana voucher Ickert-Bond 1225 (ASU) trnS-psbZ intergenic spacer, partial sequence; PsbZ (psbZ) gene, complete cds; psbZ-trnG intergenic spacer and tRNA-Gly (trnG) gene, complete sequence; and tRNA-Met (trnfM) gene, partial sequence; chloroplast"
+Ephedra tweediana,KP788900,trnLF,FALSE,667,"Ephedra tweediana voucher Ickert-Bond 1225 (ASU) trnS-psbZ intergenic spacer, partial sequence; PsbZ (psbZ) gene, complete cds; psbZ-trnG intergenic spacer and tRNA-Gly (trnG) gene, complete sequence; and tRNA-Met (trnfM) gene, partial sequence; chloroplast"
+Ephedra tweediana,KP788806,trnL,TRUE,546,"Ephedra tweediana voucher Ickert-Bond 1225 (ASU) tRNA-Thr (trnT) gene, partial sequence; trnT-trnL intergenic spacer, complete sequence; and tRNA-Leu (trnL) gene, partial sequence; chloroplast"
+Ephedra tweediana,KP788806,trnLF,TRUE,546,"Ephedra tweediana voucher Ickert-Bond 1225 (ASU) tRNA-Thr (trnT) gene, partial sequence; trnT-trnL intergenic spacer, complete sequence; and tRNA-Leu (trnL) gene, partial sequence; chloroplast"
+Pteridium esculentum,FJ746568,trnL,TRUE,539,"Pteridium esculentum voucher J. A. Thomson 639 tRNA-Leu (trnL(CAA)) gene, intron; chloroplast"
+Pteridium esculentum,FJ746568,trnLF,TRUE,539,"Pteridium esculentum voucher J. A. Thomson 639 tRNA-Leu (trnL(CAA)) gene, intron; chloroplast"

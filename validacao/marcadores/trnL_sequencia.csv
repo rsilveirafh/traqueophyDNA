@@ -1,0 +1,9 @@
+especie,acesso,slen,p6,tit_trnL,tit_trnLF,gab_trnL,titulo
+Haydenoxylon urbanianum,EU328900,402,FALSE,TRUE,TRUE,FALSE,"Gymnosporia urbaniana voucher B. Mostacedo et al. 3269 tRNA-Leu (trnL) gene and trnL-trnF intergenic spacer, partial sequence; plastid"
+Haydenoxylon urbanianum,EU328865,439,FALSE,TRUE,TRUE,FALSE,"Gymnosporia urbaniana tRNA-Leu (trnL) gene and trnL-trnF intergenic spacer, partial sequence; plastid"
+Chamaecrista desvauxii,MW681969,958,TRUE,FALSE,TRUE,FALSE,"Chamaecrista desvauxii var. glauca voucher A.O. Souza 2147 (UB) trnL-trnF intergenic spacer region, partial sequence; chloroplast"
+Ephedra tweediana,KP788900,667,TRUE,FALSE,FALSE,FALSE,"Ephedra tweediana voucher Ickert-Bond 1225 (ASU) trnS-psbZ intergenic spacer, partial sequence; PsbZ (psbZ) gene, complete cds; psbZ-trnG intergenic spacer and tRNA-Gly (trnG) gene, complete sequence; and tRNA-Met (trnfM) gene, partial sequence; chloroplast"
+Ephedra tweediana,KP788806,546,TRUE,FALSE,FALSE,TRUE,"Ephedra tweediana voucher Ickert-Bond 1225 (ASU) tRNA-Thr (trnT) gene, partial sequence; trnT-trnL intergenic spacer, complete sequence; and tRNA-Leu (trnL) gene, partial sequence; chloroplast"
+Lindsaea bifida,GU478799,471,FALSE,TRUE,TRUE,TRUE,"Lindsaea bifida voucher Lehtonen 552 (TUR) tRNA-Leu (trnL) gene, partial sequence; trnL-trnF intergenic spacer, complete sequence; and tRNA-Phe (trnF) gene, partial sequence; plastid"
+Dryopteris wallichiana,OM782322,318,FALSE,TRUE,TRUE,TRUE,"Dryopteris wallichiana isolate FA319 tRNA-Leu (trnL) gene and trnL-trnF intergenic spacer, partial sequence; chloroplast"
+Pteridium esculentum,FJ746568,539,TRUE,FALSE,FALSE,FALSE,"Pteridium esculentum voucher J. A. Thomson 639 tRNA-Leu (trnL(CAA)) gene, intron; chloroplast"

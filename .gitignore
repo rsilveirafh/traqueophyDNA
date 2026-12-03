@@ -22,3 +22,7 @@ CLAUDE.md
 
 # fonte grande (20 MB), baixada a cada execução
 data-raw/flora_fungabr_dwca.zip
+
+# marcadores: respostas da NCBI em cache
+validacao/marcadores/**/cache/
+data/cache/marcadores/

@@ -210,3 +210,18 @@ GenBank; os eventos ("ganhou DNA") só contam quem já tinha sido consultado ant
 - [x] 1ª Action (disparada à mão): coleta em ~4 min (dados frescos; taxdump baixado de novo, GenBank
       e SRA sem fila), commit de dados e republicação do site. O Pages entrega `data/site.csv` com
       gzip (1 MB).
+
+## Achados da coleta de marcadores (2026-12-02)
+
+- [x] **Texto livre do NCBI com contagem falsa** (34 espécies com 72.157.589 registros, coleta de
+      2026-11-29): reconsultadas em 2026-12-03 (todas 0). `CONTA_MAXIMA` em `R/genbank.R` descarta
+      contagem absurda. A mesma trava tirou a nota de *Pterygota* (45 milhões: no NCBI o nome também é
+      dos insetos alados). Outros gêneros homônimos de animais, não conferidos.
+- [x] **BOLD defasado:** a API responde 403 ao GitHub Actions desde novembro (resumo parado em
+      2026-11-05). `scripts/bold_pacote.R` refaz o resumo pelo Data Package (só registros com
+      sequência); rodar à mão a cada pacote novo. 13 espécies ganharam DNA; *Bauhinia acuruana*
+      perdeu (registro no BOLD sem sequência).
+- [ ] **Outra grafia no NCBI ou no BOLD** (`validacao/grafias.csv`, 2026-12-03): 74 espécies fora das
+      "com DNA" têm nome parecido com registro; 9 ameaçadas já julgadas como a mesma espécie
+      (`notas/artigo-marcadores.md`). Julgar as 63 restantes e levar as confirmadas para os nomes
+      buscados do painel.
