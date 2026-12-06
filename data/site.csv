@@ -694,6 +694,7 @@ angiospermas,Amaranthaceae,Caryophyllales,Gomphrena sellowiana,Mart.,1992,TRUE,,
 angiospermas,Amaranthaceae,Caryophyllales,Gomphrena serturneroides,Suess.,1992,TRUE,,BA,Caatinga;Cerrado,Subarbusto,Terrícola,sem DNA,FALSE,0,0,0,15446,
 angiospermas,Amaranthaceae,Caryophyllales,Gomphrena vaga,Mart.,1992,FALSE,,AL;BA;CE;DF;GO;MA;MG;MS;MT;PA;PB;PE;PI;PR;RJ;RS;SC;SE;SP;TO,Amazônia;Caatinga;Cerrado;Mata Atlântica;Pampa;Pantanal,Erva,Terrícola,com DNA,FALSE,1,3,,4317,
 angiospermas,Amaranthaceae,Caryophyllales,Gomphrena virgata,Mart.,1992,TRUE,,BA;DF;GO;MG;MS;PA;PI;PR;SP;TO,Amazônia;Caatinga;Cerrado,Subarbusto,Terrícola,sem DNA,FALSE,0,0,0,15447,nomes alternativos buscados: Xeraea virgata
+angiospermas,Amaranthaceae,Caryophyllales,Guilleminea densa,(Humb. & Bonpl. ex Schult.) Moq.,2025,FALSE,,RS,Pampa,Erva,Terrícola,com DNA,FALSE,10,20,,599226,
 angiospermas,Amaranthaceae,Caryophyllales,Guilleminea fragilis,Pedersen,2000,FALSE,,MS,Pantanal,Erva,Terrícola,sem DNA,FALSE,0,0,0,130601,
 angiospermas,Amaranthaceae,Caryophyllales,Hebanthe erianthos,(Poir.) Pedersen,2008,FALSE,,AC;AM;BA;DF;ES;GO;MG;MS;MT;PA;PR;RJ;RR;RS;SC;SP,Amazônia;Caatinga;Cerrado;Mata Atlântica;Pampa;Pantanal,Arbusto;Subarbusto,Terrícola,com DNA,FALSE,5,33,,4319,
 angiospermas,Amaranthaceae,Caryophyllales,Hebanthe grandiflora,(Hook.) Borsch & Pedersen,2008,FALSE,,ES;MS;MT,Cerrado;Mata Atlântica,Arbusto,Terrícola,com DNA,FALSE,3,7,,79999,
@@ -1320,7 +1321,7 @@ angiospermas,Annonaceae,Magnoliales,Xylopia xylantha,R.E.Fr.,1937,TRUE,,AM,Amaz�
 angiospermas,Apiaceae,Apiales,Ammoselinum rosengurtii,Mathias & Constance,1950,FALSE,,RS,Pampa,Erva,Terrícola,sem DNA,FALSE,0,0,0,606736,
 angiospermas,Apiaceae,Apiales,Apium prostratum,Labill. ex Vent.,1804,FALSE,,MG;PR;RJ;RS;SC;SP,Mata Atlântica;Pampa,Erva,Terrícola,com DNA,FALSE,11,17,,103058,
 angiospermas,Apiaceae,Apiales,Bowlesia incana,Ruiz & Pav.,1802,FALSE,,PR;RS;SC;SP,Mata Atlântica;Pampa,Erva,Terrícola,com DNA,FALSE,4,6,,103093,
-angiospermas,Apiaceae,Apiales,Centella asiatica,(L.) Urb.,1879,FALSE,,AL;BA;CE;DF;ES;GO;MG;MS;PB;PE;PR;RJ;RN;RS;SC;SE;SP,Cerrado;Mata Atlântica;Pampa,Erva,Terrícola,com DNA,FALSE,43,4871,,15525,
+angiospermas,Apiaceae,Apiales,Centella asiatica,(L.) Urb.,1879,FALSE,,AL;BA;CE;DF;ES;GO;MG;MS;PB;PE;PR;RJ;RN;RS;SC;SE;SP,Cerrado;Mata Atlântica;Pampa,Erva,Terrícola,com DNA,FALSE,43,4875,,15525,
 angiospermas,Apiaceae,Apiales,Cyclospermum leptophyllum,(Pers.) Sprague ex Britton & P.Wilson,2005,FALSE,,BA;DF;ES;GO;MG;MS;PR;RJ;RS;SC;SP,Cerrado;Mata Atlântica;Pampa;Pantanal,Erva,Terrícola,com DNA,FALSE,16,38,,128000,
 angiospermas,Apiaceae,Apiales,Daucus pusillus,Michx.,1803,FALSE,,PR;RS;SC,Mata Atlântica;Pampa,Erva,Terrícola,com DNA,FALSE,14,435,,103063,
 angiospermas,Apiaceae,Apiales,Eryngium aloifolium,Mart. ex Urb.,1879,TRUE,,ES;MG;PR;RJ;SC;SP,Cerrado;Mata Atlântica,Erva,Terrícola,com DNA,FALSE,1,1,,102500,
@@ -4000,7 +4001,7 @@ angiospermas,Asteraceae,Asterales,Conocliniopsis prasiifolia,(DC.) R.M.King & H.
 angiospermas,Asteraceae,Asterales,Conyza blakei,(Cabrera) Cabrera,1953,FALSE,,PR;RS;SC,Mata Atlântica;Pampa,Subarbusto,Terrícola,com DNA,FALSE,0,1,,5279,
 angiospermas,Asteraceae,Asterales,Conyza bonariensis,(L.) Cronquist,1943,FALSE,,AC;AL;AM;AP;BA;CE;DF;ES;GO;MA;MG;MS;MT;PA;PB;PE;PI;PR;RJ;RN;RO;RR;RS;SC;SE;SP;TO,Amazônia;Caatinga;Cerrado;Mata Atlântica;Pampa;Pantanal,Subarbusto,Terrícola,com DNA,FALSE,19,270,,5280,
 angiospermas,Asteraceae,Asterales,Conyza catharinensis,Cabrera,1959,TRUE,,PR;SC,Mata Atlântica,Subarbusto,Rupícola;Terrícola,sem DNA,FALSE,0,0,0,5281,nome não encontrado no WCVP (só os sinônimos da Flora e Funga foram buscados); nenhum dos nomes está na taxonomia do NCBI; o gênero tem 695 registros no GenBank
-angiospermas,Asteraceae,Asterales,Conyza floribunda,Kunth,1820,FALSE,,AC;AM;AP;BA;DF;ES;GO;MG;MS;MT;PA;PB;PE;PR;RJ;RS;SC;SP,Amazônia;Caatinga;Cerrado;Mata Atlântica;Pampa;Pantanal,,,com DNA,FALSE,4,33,,78104,
+angiospermas,Asteraceae,Asterales,Conyza floribunda,Kunth,1820,FALSE,,AC;AM;AP;BA;DF;ES;GO;MG;MS;MT;PA;PB;PE;PR;RJ;RS;SC;SP,Amazônia;Caatinga;Cerrado;Mata Atlântica;Pampa;Pantanal,,,com DNA,FALSE,0,32,,78104,
 angiospermas,Asteraceae,Asterales,Conyza glandulitecta,Cabrera,1972,TRUE,,RS;SC,Mata Atlântica;Pampa,Subarbusto,Terrícola,sem DNA,FALSE,0,0,0,5282,nome não encontrado no WCVP (só os sinônimos da Flora e Funga foram buscados); nenhum dos nomes está na taxonomia do NCBI; o gênero tem 695 registros no GenBank
 angiospermas,Asteraceae,Asterales,Conyza laevigata,(Rich.) Pruski,1998,FALSE,,AC,Amazônia,Subarbusto,Terrícola,a verificar,FALSE,0,1,0,22212,há sequências só sob sinônimo do WCVP (pode ser um conceito mais amplo da espécie); o nome da lista é sinônimo no WCVP (o nome aceito lá também foi buscado); o gênero tem 695 registros no GenBank
 angiospermas,Asteraceae,Asterales,Conyza lorentzii,Griseb.,1879,FALSE,,RS,Pampa,Erva,,sem DNA,FALSE,0,0,0,615145,nomes alternativos buscados: Erigeron lorentzii; o nome da lista é sinônimo no WCVP (o nome aceito lá também foi buscado); o gênero tem 695 registros no GenBank
@@ -4114,7 +4115,7 @@ angiospermas,Asteraceae,Asterales,Echinocoryne stricta,(Gardner) H.Rob.,1846,TRU
 angiospermas,Asteraceae,Asterales,Echinocoryne subulata,(Baker) H.Rob.,1873,TRUE,,GO;MG;MT;PA;TO,Cerrado,Erva,Terrícola,sem DNA,FALSE,0,0,0,27044,"nomes alternativos buscados: Cacalia subulata, Vernonia subulata"
 angiospermas,Asteraceae,Asterales,Eclipta elliptica,DC.,1836,FALSE,,RS;SC,Mata Atlântica;Pampa,Erva,Terrícola,sem DNA,FALSE,0,0,0,103901,"nomes alternativos buscados: Eclipta bellidioides, Eclipta peduncularis, Ecliptica elliptica; nenhum dos nomes está na taxonomia do NCBI"
 angiospermas,Asteraceae,Asterales,Eclipta megapotamica,(Spreng.) Sch.Bip. ex S.F.Blake,1930,FALSE,,RS,Mata Atlântica;Pampa,Erva,Aquática;Terrícola,sem DNA,FALSE,0,0,0,103902,"nomes alternativos buscados: Eclipta lanceolata, Eclipta lanceolata var. longifolia, Ecliptica lanceolata, Verbesina megapotamica"
-angiospermas,Asteraceae,Asterales,Eclipta prostrata,(L.) L.,1771,FALSE,,AC;AL;AM;AP;BA;CE;DF;ES;GO;MA;MG;MS;MT;PA;PB;PE;PI;PR;RJ;RN;RO;RR;RS;SC;SE;SP;TO,Amazônia;Caatinga;Cerrado;Mata Atlântica;Pampa;Pantanal,Erva,Aquática;Terrícola,com DNA,FALSE,49,216,,16092,
+angiospermas,Asteraceae,Asterales,Eclipta prostrata,(L.) L.,1771,FALSE,,AC;AL;AM;AP;BA;CE;DF;ES;GO;MA;MG;MS;MT;PA;PB;PE;PI;PR;RJ;RN;RO;RR;RS;SC;SE;SP;TO,Amazônia;Caatinga;Cerrado;Mata Atlântica;Pampa;Pantanal,Erva,Aquática;Terrícola,com DNA,FALSE,49,217,,16092,
 angiospermas,Asteraceae,Asterales,Egletes viscosa,(L.) Less.,2007,FALSE,,AC;AL;AM;BA;CE;GO;MA;MG;MT;PA;PB;PE;PI;PR;RN;RO;SP;TO,Amazônia;Caatinga;Cerrado;Mata Atlântica,Arbusto;Subarbusto,Terrícola,com DNA,FALSE,5,16,,16094,
 angiospermas,Asteraceae,Asterales,Eirmocephala megaphylla,(Hieron.) H.Rob.,1987,FALSE,,AC,Amazônia,Arbusto,Terrícola,sem DNA,FALSE,0,0,0,621839,"nomes alternativos buscados: Vernonia digitata, Vernonia megaphylla"
 angiospermas,Asteraceae,Asterales,Eitenia polyseta,R.M.King & H.Rob.,1979,TRUE,,DF;GO,Cerrado,Subarbusto,Terrícola,com DNA,FALSE,0,2,,27046,
@@ -4163,6 +4164,7 @@ angiospermas,Asteraceae,Asterales,Eremanthus syncephalus,"(Sch.Bip.) Loeuille, S
 angiospermas,Asteraceae,Asterales,Eremanthus tomentosus,Loeuille & Bringel,2022,TRUE,,DF;GO;MG,Cerrado,Árvore,Terrícola,sem DNA,FALSE,0,0,0,633353,
 angiospermas,Asteraceae,Asterales,Eremanthus uniflorus,MacLeish & H.Schumach.,1984,TRUE,,BA;GO;MT,Cerrado,Árvore,Terrícola,com DNA,FALSE,0,4,,27066,
 angiospermas,Asteraceae,Asterales,Eremanthus veadeiroensis,H.Rob.,1984,TRUE,EN,GO,Cerrado,Árvore,Terrícola,com DNA,FALSE,1,3,,27067,
+angiospermas,Asteraceae,Asterales,Erigeron floribundus,(Kunth) Sch.Bip.,1865,FALSE,,MS,Cerrado,Erva,Terrícola,com DNA,FALSE,4,33,,643155,
 angiospermas,Asteraceae,Asterales,Eupatoriopsis hoffmanniana,Hieron.,1893,TRUE,,MG,Mata Atlântica,Subarbusto,Terrícola,com DNA,FALSE,0,4,,115043,
 angiospermas,Asteraceae,Asterales,Eupatorium clibadioides,Baker,,TRUE,,,,Arbusto;Erva,Terrícola,sem DNA,FALSE,0,0,0,636246,nome não encontrado no WCVP (só os sinônimos da Flora e Funga foram buscados); nenhum dos nomes está na taxonomia do NCBI; o gênero tem 654 registros no GenBank
 angiospermas,Asteraceae,Asterales,Eupatorium hagelundii,Matzenb.,2013,TRUE,,RS;SC,Pampa,Arbusto,Terrícola,sem DNA,FALSE,0,0,0,636261,o gênero tem 654 registros no GenBank
@@ -5210,7 +5212,7 @@ angiospermas,Asteraceae,Asterales,Stevia oligocephala,DC.,1836,TRUE,,GO;MG,Cerra
 angiospermas,Asteraceae,Asterales,Stevia ophryophylla,B.L.Rob.,2008,TRUE,,MG;MS;PR;RS;SC;SP,Cerrado;Mata Atlântica,Subarbusto,Terrícola,com DNA,FALSE,1,5,,27404,
 angiospermas,Asteraceae,Asterales,Stevia organensis,Gardner,2008,TRUE,EN,RJ,Mata Atlântica,Subarbusto,Terrícola,com DNA,FALSE,2,6,,111885,
 angiospermas,Asteraceae,Asterales,Stevia pohliana,Baker,2008,TRUE,,GO;MG;PR;SP,Cerrado;Mata Atlântica,Subarbusto,Terrícola,sem DNA,FALSE,0,0,0,16312,o gênero tem 37.759 registros no GenBank
-angiospermas,Asteraceae,Asterales,Stevia rebaudiana,(Bertoni) Bertoni,1905,FALSE,,MS,Cerrado,Subarbusto,Terrícola,com DNA,FALSE,8,37334,,111704,
+angiospermas,Asteraceae,Asterales,Stevia rebaudiana,(Bertoni) Bertoni,1905,FALSE,,MS,Cerrado,Subarbusto,Terrícola,com DNA,FALSE,8,37336,,111704,
 angiospermas,Asteraceae,Asterales,Stevia regnellii,Sch.Bip.,1849,TRUE,,MG,Mata Atlântica,Erva,Terrícola,sem DNA,FALSE,0,0,0,631792,o gênero tem 37.759 registros no GenBank
 angiospermas,Asteraceae,Asterales,Stevia resinosa,Gardner,1846,TRUE,VU,MG;RJ;SP,Cerrado,Erva,Terrícola,com DNA,FALSE,0,7,,111889,
 angiospermas,Asteraceae,Asterales,Stevia riedelii,Sch.Bip. ex Baker,1876,TRUE,EN,GO;MG;RJ;SP,Mata Atlântica,Subarbusto,Terrícola,sem DNA,FALSE,0,0,0,111890,o gênero tem 37.759 registros no GenBank
@@ -6120,7 +6122,7 @@ angiospermas,Boraginaceae,Boraginales,Thaumatocaryon sellowianum,(Cham.) I.M.Joh
 angiospermas,Boraginaceae,Boraginales,Thaumatocaryon tetraquetrum,(Cham.) I.M.Johnst.,1924,FALSE,,PR;RS;SC,Mata Atlântica;Pampa,Erva,Terrícola,com DNA,FALSE,2,6,,124002,
 angiospermas,Brassicaceae,Brassicales,Cardamine chenopodiifolia,Pers.,1806,FALSE,,PR;RS,Mata Atlântica;Pampa,Erva,Terrícola,com DNA,FALSE,0,34,,128404,
 angiospermas,Brassicaceae,Brassicales,Lepidium aletes,J.F.Macbr.,1934,FALSE,,PR;RS;SC,Mata Atlântica;Pampa,Erva,Terrícola,com DNA,FALSE,0,5,,117570,
-angiospermas,Brassicaceae,Brassicales,Lepidium bonariense,L.,1753,FALSE,,BA;PE;PR;RS;SC;SP,Caatinga;Mata Atlântica;Pampa,Erva,Terrícola,com DNA,FALSE,5,119,,117554,
+angiospermas,Brassicaceae,Brassicales,Lepidium bonariense,L.,1753,FALSE,,BA;PE;PR;RS;SC;SP,Caatinga;Mata Atlântica;Pampa,Erva,Terrícola,com DNA,FALSE,5,120,,117554,
 angiospermas,Brassicaceae,Brassicales,Rorippa bonariensis,(Poir.) Macloskie,1905,FALSE,,RS;SC,Mata Atlântica,Erva,Terrícola,com DNA,FALSE,0,51,,128408,
 angiospermas,Brassicaceae,Brassicales,Rorippa clandestina,(Spreng.) J.F. Macbr.,1938,FALSE,,BA;MG;PB;PE;RJ;RS;SC,Mata Atlântica;Pampa,Erva,Terrícola,com DNA,FALSE,0,17,,128409,
 angiospermas,Brassicaceae,Brassicales,Rorippa hilariana,(Walp.) Cabrera,1953,FALSE,,PR;RS;SC,Mata Atlântica;Pampa,Erva,Terrícola,com DNA,FALSE,0,4,,128410,
@@ -7222,6 +7224,7 @@ angiospermas,Bromeliaceae,Poales,Stigmatodon magnibracteatus,"(Leme & L.Kollmann
 angiospermas,Bromeliaceae,Poales,Stigmatodon medeirosii,D.R.Couto & Gonella,2024,TRUE,,MG,Mata Atlântica,Erva,Rupícola,sem DNA,FALSE,0,0,0,642452,
 angiospermas,Bromeliaceae,Poales,Stigmatodon minimus,D.R.Couto & Leme,2025,TRUE,,ES,Mata Atlântica,Erva,Rupícola,sem DNA,FALSE,0,0,0,642454,nenhum dos nomes está na taxonomia do NCBI
 angiospermas,Bromeliaceae,Poales,Stigmatodon multifoliatus,"(Leme & G.K.Br) Leme, G.K.Br. & Barfuss",2010,TRUE,,ES,Mata Atlântica,Erva,Rupícola,com DNA,FALSE,0,3,,603963,
+angiospermas,Bromeliaceae,Poales,Stigmatodon oleiferum,"D.R.Couto, Manhães & Leme",,TRUE,,ES,Mata Atlântica,Erva,Rupícola,sem DNA,FALSE,0,0,0,643172,nome não encontrado no WCVP (só os sinônimos da Flora e Funga foram buscados); nenhum dos nomes está na taxonomia do NCBI
 angiospermas,Bromeliaceae,Poales,Stigmatodon oliganthus,(Baker) D.R.Couto & A.F.Costa,2023,TRUE,,BA;MG,Caatinga;Cerrado,Erva,Epífita;Rupícola,com DNA,FALSE,0,198,,642422,
 angiospermas,Bromeliaceae,Poales,Stigmatodon plurifolius,"(Leme) Leme, G.K.Br. & Barfuss",1987,TRUE,,ES,Mata Atlântica,Erva,Rupícola,com DNA,FALSE,0,11,,603964,
 angiospermas,Bromeliaceae,Poales,Stigmatodon pseudoliganthus,(Philcox) D.R.Couto & A.F.Costa,2022,TRUE,,BA,Cerrado,Erva,Epífita;Rupícola,sem DNA,FALSE,0,0,0,642423,nomes alternativos buscados: Vriesea pseudoligantha
@@ -8083,7 +8086,7 @@ angiospermas,Calyceraceae,Asterales,Acicarpha tribuloides,Juss.,1803,FALSE,,PR;R
 angiospermas,Campanulaceae,Asterales,Burmeistera pallida,(Drake) E.Wimm.,1932,FALSE,,AM,Amazônia,Arbusto,Rupícola;Terrícola,sem DNA,FALSE,0,0,0,614951,"nomes alternativos buscados: Burmeistera ramosa, Burmeistera ramosa var. campii, Centropogon pallidus"
 angiospermas,Campanulaceae,Asterales,Centropogon cornutus,(L.) Druce,1914,FALSE,,AC;AL;AM;AP;BA;CE;DF;ES;GO;MA;MG;MS;MT;PA;PB;PE;RJ;RO;RR;SE;SP;TO,Amazônia;Caatinga;Cerrado;Mata Atlântica;Pantanal,Arbusto,Terrícola,com DNA,FALSE,1,17,,16681,
 angiospermas,Campanulaceae,Asterales,Hippobroma longiflora,(L.) G.Don,1834,FALSE,,AC;AL;AM;BA;CE;ES;MA;MG;PA;PE;PR;RJ;RR;SC;SP,Amazônia;Caatinga;Cerrado;Mata Atlântica,Erva,Terrícola,com DNA,FALSE,7,32,,16685,
-angiospermas,Campanulaceae,Asterales,Lobelia anceps,L.f.,1782,FALSE,,MG;PR;RJ;SP,Mata Atlântica,Erva,Terrícola,com DNA,FALSE,2,9,,47560,
+angiospermas,Campanulaceae,Asterales,Lobelia anceps,L.f.,1782,FALSE,,MG;PR;RJ;SP,Mata Atlântica,Erva,Terrícola,com DNA,FALSE,2,11,,47560,
 angiospermas,Campanulaceae,Asterales,Lobelia aquatica,Cham.,1833,FALSE,,AM;BA;DF;GO;MG;MS;MT;PA;PI;PR;RJ;RR;SC;SP;TO,Amazônia;Caatinga;Cerrado,Erva,Aquática;Terrícola,com DNA,FALSE,1,2,,16686,
 angiospermas,Campanulaceae,Asterales,Lobelia bahiana,G.P.Coelho,2025,TRUE,,BA,Caatinga;Cerrado,Erva,Terrícola,sem DNA,FALSE,0,0,0,639575,nenhum dos nomes está na taxonomia do NCBI; o gênero tem 1.688 registros no GenBank
 angiospermas,Campanulaceae,Asterales,Lobelia brasiliensis,A.O.S.Vieira & G.J.Sheph.,1998,TRUE,EN,DF;GO,Cerrado,Erva,Terrícola,sem DNA,FALSE,0,0,0,28240,o gênero tem 1.688 registros no GenBank
@@ -8407,7 +8410,7 @@ angiospermas,Chrysobalanaceae,Malpighiales,Acioa longipendula,(Pilg.) Sothers & 
 angiospermas,Chrysobalanaceae,Malpighiales,Acioa schultesii,Maguire,1951,FALSE,,AM,Amazônia,Árvore,Terrícola,sem DNA,FALSE,0,0,0,34622,
 angiospermas,Chrysobalanaceae,Malpighiales,Acioa somnolens,Maguire,1951,FALSE,,AM;AP,Amazônia,Árvore,Terrícola,sem DNA,TRUE,0,0,1,34623,"só dados brutos: 1 registro(s) de leituras no SRA, nenhuma sequência montada no BOLD ou no GenBank"
 angiospermas,Chrysobalanaceae,Malpighiales,Chrysobalanus atlanticus,Asprino & Barb.Silva,2024,TRUE,,ES,Mata Atlântica,,,com DNA,FALSE,0,1,,639615,
-angiospermas,Chrysobalanaceae,Malpighiales,Chrysobalanus icaco,L.,1753,FALSE,,AL;AM;BA;CE;ES;MA;PA;PB;PI;RJ;RN;SE;SP,Amazônia;Mata Atlântica,Arbusto;Árvore,Terrícola,com DNA,FALSE,14,211,,16759,
+angiospermas,Chrysobalanaceae,Malpighiales,Chrysobalanus icaco,L.,1753,FALSE,,AL;AM;BA;CE;ES;MA;PA;PB;PI;RJ;RN;SE;SP,Amazônia;Mata Atlântica,Arbusto;Árvore,Terrícola,com DNA,FALSE,14,215,,16759,
 angiospermas,Chrysobalanaceae,Malpighiales,Chrysobalanus prancei,I.M.Turner,2014,FALSE,,AM,Amazônia,Árvore,,sem DNA,FALSE,0,0,0,605493,nomes alternativos buscados: Chrysobalanus venezuelanus
 angiospermas,Chrysobalanaceae,Malpighiales,Couepia belemii,Prance,1972,TRUE,EN,BA;ES,Mata Atlântica,Árvore,Terrícola,com DNA,FALSE,0,5,,16762,
 angiospermas,Chrysobalanaceae,Malpighiales,Couepia bernardii,Prance,1981,FALSE,,AM,Amazônia,Árvore,Terrícola,com DNA,FALSE,0,5,,34626,
@@ -8937,7 +8940,7 @@ angiospermas,Commelinaceae,Commelinales,Buforrestia candolleana,C.B.Clarke,1881,
 angiospermas,Commelinaceae,Commelinales,Callisia ciliata,Humb.,1805,FALSE,,AM,Amazônia,Erva,Terrícola,sem DNA,FALSE,0,0,0,127697,"nomes alternativos buscados: Tradescantia elongata var. triandra, Tradescantia triandra; o WCVP trata como sinônimo de Tripogandra serrulata, aceita na Flora e Funga: os nomes do WCVP não foram buscados; nenhum dos nomes está na taxonomia do NCBI; o gênero tem 1.251 registros no GenBank"
 angiospermas,Commelinaceae,Commelinales,Callisia filiformis,(M.Martens & Galeotti) D.R.Hunt,1986,FALSE,,AL;BA;CE;MA;MS;MT;PB;PE;PI;RN;SE,Caatinga;Cerrado,Erva,Aquática;Terrícola,sem DNA,FALSE,0,0,0,16906,"nomes alternativos buscados: Aneilema poaeoides, Aneilema pooides, Leptorhoeo filiformis, Leptorhoeo tenuifolia, Tradescantia filiformis; o gênero tem 1.251 registros no GenBank"
 angiospermas,Commelinaceae,Commelinales,Callisia monandra,(Sw.) Schult.f.,1830,FALSE,,AL;BA;CE;PB;PE;PR;RJ;RS;SC;SE;SP,Caatinga;Mata Atlântica;Pampa,Erva,Terrícola,com DNA,FALSE,0,10,,16907,
-angiospermas,Commelinaceae,Commelinales,Callisia repens,(Jacq.) L.,1762,FALSE,,AL;BA;CE;ES;MG;PB;PE;PR;RJ;RN;RS;SC;SE;SP,Caatinga;Mata Atlântica;Pampa,Erva,Rupícola;Terrícola,com DNA,FALSE,1,26,,16908,
+angiospermas,Commelinaceae,Commelinales,Callisia repens,(Jacq.) L.,1762,FALSE,,AL;BA;CE;ES;MG;PB;PE;PR;RJ;RN;RS;SC;SE;SP,Caatinga;Mata Atlântica;Pampa,Erva,Rupícola;Terrícola,com DNA,FALSE,1,28,,16908,
 angiospermas,Commelinaceae,Commelinales,Commelina catharinensis,Hassemer et al.,2016,TRUE,,SC,Mata Atlântica,Erva,Terrícola,sem DNA,FALSE,0,0,0,582432,o gênero tem 1.289 registros no GenBank
 angiospermas,Commelinaceae,Commelinales,Commelina erecta,L.,1753,FALSE,,AL;AM;BA;CE;DF;ES;GO;MA;MG;MS;MT;PA;PB;PE;PI;PR;RJ;RN;RO;RS;SC;SE;SP;TO,Amazônia;Caatinga;Cerrado;Mata Atlântica;Pantanal,Erva,Rupícola;Terrícola,com DNA,FALSE,17,66,,16912,
 angiospermas,Commelinaceae,Commelinales,Commelina huntii,M.Pell.,2017,TRUE,,MG;RJ;SP,Mata Atlântica,Erva,Terrícola,sem DNA,FALSE,0,0,0,603537,o gênero tem 1.289 registros no GenBank
@@ -9365,7 +9368,7 @@ angiospermas,Convolvulaceae,Solanales,Ipomoea malvaviscoides,Meisn.,1869,TRUE,,M
 angiospermas,Convolvulaceae,Solanales,Ipomoea marabaensis,D.F.Austin & Secco,1988,TRUE,,PA;TO,Amazônia,Liana/volúvel/trepadeira,Terrícola,com DNA,FALSE,133,496,,82062,
 angiospermas,Convolvulaceae,Solanales,Ipomoea maranhensis,D.Santos & Buril,2020,TRUE,,MA,Cerrado,Liana/volúvel/trepadeira,Terrícola,sem DNA,FALSE,0,0,0,612138,o gênero tem 942.456 registros no GenBank; 2 registro(s) do gênero coletados no Brasil sem identificação até espécie no BOLD
 angiospermas,Convolvulaceae,Solanales,Ipomoea marcellia,Meisn.,1869,TRUE,,AL;BA;CE;PB;PE;RN;SE,Caatinga,Liana/volúvel/trepadeira,Terrícola,com DNA,FALSE,3,3,,17002,
-angiospermas,Convolvulaceae,Solanales,Ipomoea maurandioides,Meisn.,1869,FALSE,,BA;CE;GO;MA;MG;MS;MT;PA;PR;RS;SC;TO,Cerrado;Mata Atlântica;Pampa,Erva;Liana/volúvel/trepadeira,Terrícola,com DNA,FALSE,10,10,,106821,
+angiospermas,Convolvulaceae,Solanales,Ipomoea maurandioides,Meisn.,1869,FALSE,,BA;CE;GO;MA;MG;MS;MT;PA;PR;RS;SC;TO,Cerrado;Mata Atlântica;Pampa,Erva;Liana/volúvel/trepadeira,Terrícola,com DNA,FALSE,11,13,,106821,
 angiospermas,Convolvulaceae,Solanales,Ipomoea mauritiana,Jacq.,1790,FALSE,,AM;AP;CE;MA;MT;PA;PE;RN;RR;TO,Amazônia;Caatinga;Mata Atlântica,Liana/volúvel/trepadeira,Terrícola,com DNA,FALSE,8,28,,82064,
 angiospermas,Convolvulaceae,Solanales,Ipomoea megapotamica,Choisy,1845,FALSE,,AL;BA;CE;DF;GO;MA;MG;MS;MT;PB;PE;PI;RN;SE;SP;TO,Caatinga;Cerrado;Mata Atlântica,Liana/volúvel/trepadeira,Terrícola,com DNA,FALSE,1,5,,7049,
 angiospermas,Convolvulaceae,Solanales,Ipomoea melancholica,J.R.I.Wood & Buril,2017,TRUE,,AL;CE,Caatinga;Mata Atlântica,Liana/volúvel/trepadeira,Terrícola,sem DNA,FALSE,0,0,0,619303,o gênero tem 942.456 registros no GenBank; 2 registro(s) do gênero coletados no Brasil sem identificação até espécie no BOLD
@@ -9419,7 +9422,7 @@ angiospermas,Convolvulaceae,Solanales,Ipomoea sulina,P.P.A. Ferreira & Miotto,20
 angiospermas,Convolvulaceae,Solanales,Ipomoea syringifolia,Meisn.,1869,FALSE,,BA;CE;ES;GO;MG;MS;PR;RJ;SC;SP,Cerrado;Mata Atlântica,Liana/volúvel/trepadeira,Terrícola,com DNA,FALSE,1,1,,7067,
 angiospermas,Convolvulaceae,Solanales,Ipomoea tenera,Meisn.,1869,TRUE,,BA;CE;PB;PE;RN,Caatinga,Liana/volúvel/trepadeira,Terrícola,com DNA,FALSE,1,1,,17009,
 angiospermas,Convolvulaceae,Solanales,Ipomoea tiliacea,(Willd.) Choisy,1845,FALSE,,AC;AL;AM;BA;CE;ES;MG;PA;PB;PE;PR;RJ;RO;RR;RS;SC;SP,Amazônia;Mata Atlântica;Pampa,Liana/volúvel/trepadeira,Terrícola,com DNA,FALSE,4,28,,7068,
-angiospermas,Convolvulaceae,Solanales,Ipomoea triloba,L.,1753,FALSE,,AC;AL;AM;BA;CE;DF;ES;GO;MA;MG;MS;MT;PB;PE;PI;PR;RJ;RN;RO;RR;RS;SC;SP;TO,Amazônia;Caatinga;Cerrado;Mata Atlântica;Pampa;Pantanal,Liana/volúvel/trepadeira,Terrícola,com DNA,FALSE,12,49605,,7069,
+angiospermas,Convolvulaceae,Solanales,Ipomoea triloba,L.,1753,FALSE,,AC;AL;AM;BA;CE;DF;ES;GO;MA;MG;MS;MT;PB;PE;PI;PR;RJ;RN;RO;RR;RS;SC;SP;TO,Amazônia;Caatinga;Cerrado;Mata Atlântica;Pampa;Pantanal,Liana/volúvel/trepadeira,Terrícola,com DNA,FALSE,12,49607,,7069,
 angiospermas,Convolvulaceae,Solanales,Ipomoea uruguayensis,Meisn.,1869,FALSE,,RS,Mata Atlântica;Pampa,Liana/volúvel/trepadeira;Subarbusto,Terrícola,sem DNA,FALSE,0,0,0,106827,"nomes alternativos buscados: Ipomoea megapotamica var. pauciflora, Ipomoea riograndensis; o gênero tem 942.456 registros no GenBank; 2 registro(s) do gênero coletados no Brasil sem identificação até espécie no BOLD"
 angiospermas,Convolvulaceae,Solanales,Ipomoea veadeirosii,J.R.I. Wood & Scotland,2017,TRUE,,GO,Cerrado,Liana/volúvel/trepadeira,Terrícola,sem DNA,FALSE,0,0,0,619325,o gênero tem 942.456 registros no GenBank; 2 registro(s) do gênero coletados no Brasil sem identificação até espécie no BOLD
 angiospermas,Convolvulaceae,Solanales,Ipomoea velutinifolia,J.R.I. Wood & Scotland,2020,FALSE,,MA,Amazônia,Liana/volúvel/trepadeira,Terrícola,sem DNA,FALSE,0,0,0,619327,o gênero tem 942.456 registros no GenBank; 2 registro(s) do gênero coletados no Brasil sem identificação até espécie no BOLD
@@ -9519,7 +9522,7 @@ angiospermas,Convolvulaceae,Solanales,Operculina hamiltonii,(G.Don) D.F.Austin &
 angiospermas,Convolvulaceae,Solanales,Operculina macrocarpa,(L.) Urb.,1759,FALSE,,AL;AP;BA;CE;DF;ES;GO;MA;MG;MT;PB;PE;PI;RJ;RN;SE;SP,Amazônia;Caatinga;Cerrado;Mata Atlântica,Liana/volúvel/trepadeira,Terrícola,com DNA,FALSE,0,3,,7108,
 angiospermas,Convolvulaceae,Solanales,Operculina pteripes,(G.Don) O'Donell,1950,FALSE,,GO;MT,Cerrado,Liana/volúvel/trepadeira,Terrícola,com DNA,FALSE,3,10,,583461,
 angiospermas,Convolvulaceae,Solanales,Operculina sericantha,(Miq.) Ooststr.,1932,FALSE,,AL;AM;AP;GO;PA;RJ;RO,Amazônia;Cerrado,Liana/volúvel/trepadeira,Terrícola,com DNA,FALSE,0,2,,7109,
-angiospermas,Convolvulaceae,Solanales,Tetralocularia pennellii,O'Donell,1960,FALSE,,AC;AM;PA,Amazônia,Liana/volúvel/trepadeira,Terrícola,com DNA,FALSE,1,9,,121888,
+angiospermas,Convolvulaceae,Solanales,Tetralocularia pennellii,O'Donell,1960,FALSE,,AC;AM;PA,Amazônia,Liana/volúvel/trepadeira,Terrícola,com DNA,FALSE,1,10,,121888,
 angiospermas,Convolvulaceae,Solanales,Turbina abutiloides,(Kunth) O'Donell,1950,FALSE,,BA;DF;GO;MG;MS;MT,Cerrado,Liana/volúvel/trepadeira,Terrícola,com DNA,FALSE,2,6,,28447,"DNA só sob outra combinação ou grafia do mesmo epíteto, ou nome infraespecífico (Convolvulus abutiloides, Ipomoea abutiloides, Ipomoea abutiloides var. hartwegiana, Ipomoea abutiloides var. kunthiana, Rivea abutiloides)"
 angiospermas,Convolvulaceae,Solanales,Turbina amazonica,D.F. Austin & Staples,1991,FALSE,,AM;AP;GO;MT;PA;RO,Amazônia;Cerrado,Liana/volúvel/trepadeira,Terrícola,com DNA,FALSE,2,2,,82094,
 angiospermas,Convolvulaceae,Solanales,Turbina cordata,(Choisy) D.F.Austin & Staples,1983,TRUE,,AL;AP;BA;CE;DF;ES;GO;MG;MS;MT;PA;PB;PE;PI;PR;RJ;RN;RO;SE;SP;TO,Amazônia;Caatinga;Cerrado;Mata Atlântica,Liana/volúvel/trepadeira,Terrícola,com DNA,FALSE,3,5,,7111,
@@ -9990,8 +9993,8 @@ angiospermas,Cyperaceae,Poales,Cyperus digitatus,Roxb.,1820,FALSE,,AM;BA;CE;ES;G
 angiospermas,Cyperaceae,Poales,Cyperus distans,L.,1782,FALSE,,AM;AP;BA;CE;ES;MG;MS;PA;PB;PE;PR;RJ;RN;SC;SE;SP,Amazônia;Caatinga;Cerrado;Mata Atlântica;Pantanal,Erva,Terrícola,com DNA,FALSE,4,13,,17143,
 angiospermas,Cyperaceae,Poales,Cyperus drummondii,Torr. & Hook.,1836,FALSE,,BA;MG;RJ;RR;SP,Mata Atlântica,Erva,Terrícola,sem DNA,FALSE,0,0,0,34972,"nomes alternativos buscados: Cyperus robustus, Cyperus virens var. drummondii, Cyperus virens var. robustus; nenhum dos nomes está na taxonomia do NCBI; o gênero tem 3.973 registros no GenBank"
 angiospermas,Cyperaceae,Poales,Cyperus entrerianus,Boeckeler,1878,FALSE,,AL;BA;CE;DF;ES;GO;MG;MS;MT;PB;PE;PR;RJ;RN;RS;SC;SE;SP,Caatinga;Cerrado;Mata Atlântica;Pampa;Pantanal,Erva,Terrícola,com DNA,FALSE,1,7,,7181,
-angiospermas,Cyperaceae,Poales,Cyperus eragrostis,Lam.,1791,FALSE,,PR;RJ;RS;SC;SP,Mata Atlântica;Pampa,Erva,Terrícola,com DNA,FALSE,9,37,,28509,
-angiospermas,Cyperaceae,Poales,Cyperus exaltatus,Retz.,1789,FALSE,,AM;BA;PA;RJ,Amazônia;Mata Atlântica,Erva,Terrícola,com DNA,FALSE,5,15,,17144,
+angiospermas,Cyperaceae,Poales,Cyperus eragrostis,Lam.,1791,FALSE,,PR;RJ;RS;SC;SP,Mata Atlântica;Pampa,Erva,Terrícola,com DNA,FALSE,9,39,,28509,
+angiospermas,Cyperaceae,Poales,Cyperus exaltatus,Retz.,1789,FALSE,,AM;BA;PA;RJ,Amazônia;Mata Atlântica,Erva,Terrícola,com DNA,FALSE,5,16,,17144,
 angiospermas,Cyperaceae,Poales,Cyperus felipponei,Kük.,1936,FALSE,,RS,Pampa,Erva,Terrícola,sem DNA,FALSE,0,0,0,34973,nenhum dos nomes está na taxonomia do NCBI; o gênero tem 3.973 registros no GenBank
 angiospermas,Cyperaceae,Poales,Cyperus filifolius,Willd. ex Kunth,1837,FALSE,,AM;MT;PA;RO,Amazônia,Erva,Terrícola,sem DNA,FALSE,0,0,0,34974,nomes alternativos buscados: Cyperus nemacaulos; nenhum dos nomes está na taxonomia do NCBI; o gênero tem 3.973 registros no GenBank
 angiospermas,Cyperaceae,Poales,Cyperus flavescens,L.,1753,FALSE,,AL;AM;AP;BA;CE;GO;MG;PA;PE;PI;PR;RJ;RN;RR;RS;SC;SE;SP;TO,Amazônia;Caatinga;Cerrado;Mata Atlântica;Pampa,Erva,Terrícola,com DNA,FALSE,9,39,,17145,
@@ -10103,7 +10106,7 @@ angiospermas,Cyperaceae,Poales,Eleocharis glauca,Boeckeler,1937,FALSE,,PA,Amazô
 angiospermas,Cyperaceae,Poales,Eleocharis glaucovirens,Boeckeler,1888,TRUE,,BA;PR;RJ;SC;SP,Mata Atlântica,Erva,Aquática,sem DNA,FALSE,0,0,0,35019,nomes alternativos buscados: Scirpus glaucovirens; o gênero tem 29.810 registros no GenBank
 angiospermas,Cyperaceae,Poales,Eleocharis guaglianoniana,"J.P.R. Ferreira, Silv. Venturi & R. Trevis.",2015,TRUE,,SC,,Erva,Aquática,sem DNA,FALSE,0,0,0,606414,o gênero tem 29.810 registros no GenBank
 angiospermas,Cyperaceae,Poales,Eleocharis hatschbachii,R. Trevis.,2010,FALSE,,MS,Pantanal,Erva,Terrícola,sem DNA,FALSE,0,0,0,126777,o gênero tem 29.810 registros no GenBank
-angiospermas,Cyperaceae,Poales,Eleocharis interstincta,(Vahl) Roem. & Schult.,1817,FALSE,,AC;AL;AM;AP;BA;CE;DF;ES;GO;MA;MG;MS;MT;PA;PB;PE;PI;PR;RJ;RN;RO;RR;RS;SC;SE;SP;TO,Amazônia;Caatinga;Cerrado;Mata Atlântica;Pantanal,Erva,Aquática,com DNA,FALSE,3,73,,17192,
+angiospermas,Cyperaceae,Poales,Eleocharis interstincta,(Vahl) Roem. & Schult.,1817,FALSE,,AC;AL;AM;AP;BA;CE;DF;ES;GO;MA;MG;MS;MT;PA;PB;PE;PI;PR;RJ;RN;RO;RR;RS;SC;SE;SP;TO,Amazônia;Caatinga;Cerrado;Mata Atlântica;Pantanal,Erva,Aquática,com DNA,FALSE,3,74,,17192,
 angiospermas,Cyperaceae,Poales,Eleocharis jelskiana,Boeckeler,1874,FALSE,,MS;PR,Cerrado,Erva,Aquática,sem DNA,FALSE,0,0,0,28520,"nomes alternativos buscados: Eleocharis sagotii, Eleocharis sagotii var. glochidiata; o gênero tem 29.810 registros no GenBank"
 angiospermas,Cyperaceae,Poales,Eleocharis kleinii,Barros,1966,TRUE,,PR;RS;SC;SP,Mata Atlântica,Erva,Aquática,com DNA,FALSE,1,2,,35021,
 angiospermas,Cyperaceae,Poales,Eleocharis laeviglumis,R.Trevis. & Boldrini,2006,TRUE,,RS;SC,Mata Atlântica;Pampa,Erva,Aquática,com DNA,FALSE,1,3,,35022,
@@ -10201,7 +10204,7 @@ angiospermas,Cyperaceae,Poales,Hypolytrum strictum,Poepp. & Kunth,1837,FALSE,,AM
 angiospermas,Cyperaceae,Poales,Hypolytrum supervacuum,C.B.Clarke,1908,FALSE,,AM;AP;MT;PA;RO,Amazônia,Erva,Terrícola,sem DNA,FALSE,0,0,0,35083,nomes alternativos buscados: Mapania supervacuum
 angiospermas,Cyperaceae,Poales,Hypolytrum sylvaticum,Poepp. & Kunth ex Kunth,1837,FALSE,,AM;AP;PA;RO;RR;TO,Amazônia,Erva,Terrícola,sem DNA,FALSE,0,0,0,22623,"nomes alternativos buscados: Beera silvatica, Hypolytrum corymbosum, Hypolytrum longifolium subsp. sylvaticum, Hypolytrum punctatum; o nome da lista é sinônimo no WCVP (o nome aceito lá também foi buscado); nenhum dos nomes está na taxonomia do NCBI"
 angiospermas,Cyperaceae,Poales,Hypolytrum verticillatum,T.Koyama,1970,TRUE,,BA;ES;RJ,Mata Atlântica,Erva,Aquática;Terrícola,sem DNA,FALSE,0,0,0,7221,nomes alternativos buscados: Mapania verticillata
-angiospermas,Cyperaceae,Poales,Isolepis cernua,(Vahl) Roem. & Schult.,1817,FALSE,,RS;SC,Mata Atlântica;Pampa,Erva,Terrícola,com DNA,FALSE,18,71,,35085,
+angiospermas,Cyperaceae,Poales,Isolepis cernua,(Vahl) Roem. & Schult.,1817,FALSE,,RS;SC,Mata Atlântica;Pampa,Erva,Terrícola,com DNA,FALSE,18,73,,35085,
 angiospermas,Cyperaceae,Poales,Koyamaea neblinensis,W.W.Thomas & Davidse,1989,FALSE,,AM,Amazônia,Erva,Rupícola,sem DNA,TRUE,0,0,1,35088,"só dados brutos: 1 registro(s) de leituras no SRA, nenhuma sequência montada no BOLD ou no GenBank"
 angiospermas,Cyperaceae,Poales,Krenakia claussenii,(C.B.Clarke) S.M.Costa,2021,TRUE,,,,,,com DNA,FALSE,0,3,,635286,
 angiospermas,Cyperaceae,Poales,Krenakia comata,(Boeckeler) S.M.Costa,2021,TRUE,,,,,,com DNA,FALSE,1,3,,635287,
@@ -10496,7 +10499,7 @@ angiospermas,Cyperaceae,Poales,Trilepis ciliatifolia,T.Koyama,1969,TRUE,,ES;RJ,M
 angiospermas,Cyperaceae,Poales,Trilepis lhotzkiana,Nees ex Arn.,1834,FALSE,,AM;BA;ES;MG;PE;RJ;RR;SP,Amazônia;Caatinga;Cerrado;Mata Atlântica,Erva,Rupícola,com DNA,FALSE,2,4,,7323,
 angiospermas,Cyperaceae,Poales,Trilepis microstachya,(C.B.Clarke) H.Pfeiff.,1922,TRUE,,BA;ES;MG;RJ;SP,Mata Atlântica,Erva,Rupícola,sem DNA,FALSE,0,0,0,7324,nomes alternativos buscados: Fintelmannia microstachya
 angiospermas,Cyperaceae,Poales,Trilepis tenuis,Vitta,2002,TRUE,CR,RJ,Mata Atlântica,Erva,Rupícola,sem DNA,FALSE,0,0,0,7325,
-angiospermas,Cyrillaceae,Ericales,Cyrilla racemiflora,L.,1767,FALSE,,AM;RR,Amazônia,Arbusto;Árvore,Rupícola;Terrícola,com DNA,FALSE,10,43,,82225,
+angiospermas,Cyrillaceae,Ericales,Cyrilla racemiflora,L.,1767,FALSE,,AM;RR,Amazônia,Arbusto;Árvore,Rupícola;Terrícola,com DNA,FALSE,10,44,,82225,
 angiospermas,Dichapetalaceae,Malpighiales,Dichapetalum coelhoorum,Prance,1972,TRUE,,AM,Amazônia,Liana/volúvel/trepadeira,Terrícola,sem DNA,FALSE,0,0,0,82227,nome não encontrado no WCVP (só os sinônimos da Flora e Funga foram buscados); nenhum dos nomes está na taxonomia do NCBI
 angiospermas,Dichapetalaceae,Malpighiales,Dichapetalum froesii,Prance,1972,FALSE,,AM,Amazônia,Liana/volúvel/trepadeira,Terrícola,sem DNA,FALSE,0,0,0,82228,
 angiospermas,Dichapetalaceae,Malpighiales,Dichapetalum latifolium,Baill.,1886,FALSE,,AM,Amazônia,Liana/volúvel/trepadeira,Terrícola,sem DNA,FALSE,0,0,0,82229,"nomes alternativos buscados: Dichapetalum amazonicum, Dichapetalum scandens var. cinerascens, Dichapetalum vestitum var. cinerascens"
@@ -10842,6 +10845,8 @@ angiospermas,Ebenaceae,Ericales,Diospyros ubaita,B.Walln.,2005,TRUE,EN,BA,Mata A
 angiospermas,Ebenaceae,Ericales,Diospyros vestita,Benoist,1933,FALSE,,AM;AP;MA;MT;PA;RO,Amazônia,Árvore,Terrícola,com DNA,FALSE,0,6,,115484,
 angiospermas,Ebenaceae,Ericales,Lissocarpa benthamii,Gürke,1891,FALSE,,AM,Amazônia,Arbusto;Árvore,Terrícola,com DNA,FALSE,3,9,,84491,
 angiospermas,Ebenaceae,Ericales,Lissocarpa kating,B.Walln.,2004,FALSE,,AM,Amazônia,Árvore,Terrícola,com DNA,FALSE,2,6,,112020,
+angiospermas,Ebenaceae,Ericales,Pindorama auna,"R.L.Moura, Marc.F.Simon & N.G.Silva",2026,TRUE,,RJ,Mata Atlântica,Arbusto;Árvore,Terrícola,com DNA,FALSE,0,6,,643167,
+angiospermas,Ebenaceae,Ericales,Pindorama nawaaju,"R.L.Moura, Marc.F.Simon & M.Pappas",2026,TRUE,,BA,Mata Atlântica,Arbusto;Árvore,Terrícola,com DNA,FALSE,0,4,,643168,
 angiospermas,Ehretiaceae,Boraginales,Keraunea brasiliensis,Cheek & Sim.-Bianch.,2013,TRUE,,BA,Caatinga,Liana/volúvel/trepadeira,Terrícola,com DNA,FALSE,0,2,,129399,
 angiospermas,Ehretiaceae,Boraginales,Keraunea bullata,Moonlight & D.B.O.S.Cardoso,2023,TRUE,,BA,Mata Atlântica,Liana/volúvel/trepadeira,,sem DNA,FALSE,0,0,0,634847,
 angiospermas,Ehretiaceae,Boraginales,Keraunea capixaba,Lombardi,2014,TRUE,,ES,Mata Atlântica,Liana/volúvel/trepadeira,Terrícola,sem DNA,TRUE,0,0,1,138297,"só dados brutos: 1 registro(s) de leituras no SRA, nenhuma sequência montada no BOLD ou no GenBank"
@@ -12141,7 +12146,7 @@ angiospermas,Euphorbiaceae,Malpighiales,Croton heterocalyx,Baill.,1864,TRUE,,BA;
 angiospermas,Euphorbiaceae,Malpighiales,Croton heterodoxus,Baill.,1864,TRUE,,PR;SC;SP,Mata Atlântica,Subarbusto,Terrícola,sem DNA,FALSE,0,0,0,29207,"nomes alternativos buscados: Croton debilis, Croton leucocephalus, Oxydectes debilis, Oxydectes heterodoxa; o gênero tem 3.877 registros no GenBank; 1 registro(s) do gênero coletados no Brasil sem identificação até espécie no BOLD"
 angiospermas,Euphorbiaceae,Malpighiales,Croton hilarii,Baill.,1864,FALSE,,PR;RS;SC,Mata Atlântica;Pampa,Arbusto,Terrícola,com DNA,FALSE,1,4,,594468,
 angiospermas,Euphorbiaceae,Malpighiales,Croton hircinus,Vent.,1803,FALSE,,PE,Mata Atlântica,Arbusto,Terrícola,com DNA,FALSE,7,3,,125887,
-angiospermas,Euphorbiaceae,Malpighiales,Croton hirtus,L'Hér.,1785,FALSE,,AL;BA;CE;DF;GO;MA;MG;PA;PB;PE;PI;PR;RN;SC;SE;SP;TO,Amazônia;Caatinga;Cerrado;Mata Atlântica,Erva,Terrícola,com DNA,FALSE,5,12,,35835,
+angiospermas,Euphorbiaceae,Malpighiales,Croton hirtus,L'Hér.,1785,FALSE,,AL;BA;CE;DF;GO;MA;MG;PA;PB;PE;PI;PR;RN;SC;SE;SP;TO,Amazônia;Caatinga;Cerrado;Mata Atlântica,Erva,Terrícola,com DNA,FALSE,5,14,,35835,
 angiospermas,Euphorbiaceae,Malpighiales,Croton hoffmannii,Müll.Arg.,1865,FALSE,,RR,Amazônia,Arbusto;Árvore,Terrícola,com DNA,FALSE,4,19,,116829,
 angiospermas,Euphorbiaceae,Malpighiales,Croton hostmannii,Miq. ex Schltdl.,2008,FALSE,,PA,Amazônia;Cerrado,Subarbusto,Terrícola,com DNA,FALSE,0,4,,82457,
 angiospermas,Euphorbiaceae,Malpighiales,Croton ichthygaster,L.B.Sm. & Downs,1959,TRUE,,PR;SC,Mata Atlântica,Arbusto,Terrícola,sem DNA,FALSE,0,0,0,35836,o gênero tem 3.877 registros no GenBank; 1 registro(s) do gênero coletados no Brasil sem identificação até espécie no BOLD
@@ -12795,6 +12800,7 @@ angiospermas,Fabaceae,Fabales,Adesmia uruguaya,Arechav.,1901,FALSE,,RS,Pampa,Sub
 angiospermas,Fabaceae,Fabales,Adesmia vallsii,Miotto,1993,TRUE,,PR;SC,Mata Atlântica,Erva,Terrícola,com DNA,FALSE,0,1,,101040,
 angiospermas,Fabaceae,Fabales,Aeschynomene americana,L.,1753,FALSE,,AC;AL;AM;AP;BA;CE;DF;ES;GO;MA;MG;MS;MT;PA;PB;PE;PI;PR;RJ;RN;RO;RR;RS;SC;SE;SP;TO,Amazônia;Caatinga;Cerrado;Mata Atlântica;Pantanal,Subarbusto,Terrícola,com DNA,FALSE,14,56,,22778,
 angiospermas,Fabaceae,Fabales,Aeschynomene ciliata,Vogel,1838,FALSE,,AC;AM;AP;BA;MA;MG;MS;MT;PA;PE;PI;RJ;RR;SE;SP;TO,Amazônia;Mata Atlântica;Pantanal,Arbusto;Subarbusto,Aquática,com DNA,FALSE,1,11,,82590,
+angiospermas,Fabaceae,Fabales,Aeschynomene delmoana,"C.M.J.Mattos, S.M.deFaria & H.C.Lima",2026,TRUE,,PA,Amazônia,Arbusto;Subarbusto,Aquática;Terrícola,com DNA,FALSE,0,2,,643169,
 angiospermas,Fabaceae,Fabales,Aeschynomene denticulata,Rudd,1955,FALSE,,MS;MT;PR;RS;SC,Amazônia;Caatinga;Cerrado;Mata Atlântica;Pampa;Pantanal,Subarbusto,Aquática,com DNA,FALSE,1,12,,101042,
 angiospermas,Fabaceae,Fabales,Aeschynomene eridesii,L.L.C. Antunes & M.J. Silva,2019,TRUE,,MT;PA;TO,Cerrado,Arbusto,Aquática,com DNA,FALSE,0,1,,607643,
 angiospermas,Fabaceae,Fabales,Aeschynomene evenia,C.Wright & Sauvalle,1996,FALSE,,,,,,com DNA,FALSE,18,141,,82591,
@@ -13202,6 +13208,7 @@ angiospermas,Fabaceae,Fabales,Cerradicola heringeri,(Burkart) L.P.Queiroz,2020,T
 angiospermas,Fabaceae,Fabales,Cerradicola irwinii,(R.S.Cowan) L.P.Queiroz,2020,TRUE,,DF;GO;MG,Cerrado,Subarbusto,Terrícola,com DNA,FALSE,1,4,,617853,
 angiospermas,Fabaceae,Fabales,Cerradicola lamprophylla,(Harms) L.P.Queiroz,2020,TRUE,,DF;GO;MG;SP,Cerrado,Subarbusto,Terrícola,sem DNA,FALSE,0,0,0,617854,nomes alternativos buscados: Galactia lamprophylla
 angiospermas,Fabaceae,Fabales,Cerradicola longifolia,(Benth.) L.P.Queiroz,2020,TRUE,,GO;MG;MT,Cerrado,Subarbusto,Terrícola,com DNA,FALSE,1,9,,617855,"DNA só sob sinônimo da Flora e Funga (Collaea longifolia, Galactia hoehnei)"
+angiospermas,Fabaceae,Fabales,Cerradicola miottoae,Iganci & Bordignon,2025,TRUE,,RS,Pampa,Subarbusto,Terrícola,sem DNA,FALSE,0,0,0,643171,nenhum dos nomes está na taxonomia do NCBI
 angiospermas,Fabaceae,Fabales,Cerradicola nana,(Burkart) L.P.Queiroz,2020,TRUE,,GO,Cerrado,Subarbusto,Terrícola,sem DNA,FALSE,0,0,0,617857,nomes alternativos buscados: Galactia nana
 angiospermas,Fabaceae,Fabales,Cerradicola peduncularis,(Benth.) L.P.Queiroz,2020,TRUE,,DF;GO;MG,Cerrado,Subarbusto,Terrícola,com DNA,FALSE,0,4,,617858,
 angiospermas,Fabaceae,Fabales,Chamaecrista acosmifolia,(Mart. ex Benth.) H.S.Irwin & Barneby,1982,TRUE,,BA;GO;MA;MG;MT;PB;PI,Caatinga;Cerrado,Arbusto;Subarbusto,,com DNA,FALSE,3,15,,27830,
@@ -13735,7 +13742,7 @@ angiospermas,Fabaceae,Fabales,Desmodium affine,Schltdl.,1838,FALSE,,AC;AL;AM;AP;
 angiospermas,Fabaceae,Fabales,Desmodium album,(Schindl.) J.F. Macbr.,1934,FALSE,,MS;MT;PR;SC,Cerrado;Mata Atlântica,Arbusto,Terrícola,sem DNA,FALSE,0,0,0,123767,nomes alternativos buscados: Meibomia alba; o nome aparece em 25 registro(s) do GenBank fora do campo Organism (em geral como hospedeiro); o gênero tem 527 registros no GenBank
 angiospermas,Fabaceae,Fabales,Desmodium arechavaletae,Burkart,1939,FALSE,,MS;PR;RS;SC;SP,Mata Atlântica;Pampa,Subarbusto,Terrícola,sem DNA,FALSE,0,0,0,101070,"nomes alternativos buscados: Desmodium asperum f. lanata, Desmodium asperum f. longipetiolata, Meibomia ramosissima; o gênero tem 527 registros no GenBank"
 angiospermas,Fabaceae,Fabales,Desmodium axillare,(Sw.) DC.,1825,FALSE,,AC;AL;AM;AP;BA;CE;DF;ES;GO;MA;MG;MS;MT;PA;PB;PE;PR;RJ;RN;RO;RR;SE;SP;TO,Amazônia;Cerrado;Mata Atlântica;Pantanal,Subarbusto,Terrícola,sem DNA,TRUE,0,0,1,22933,"32 nomes alternativos buscados (Flora e Funga e WCVP); o gênero tem 527 registros no GenBank; só dados brutos: 1 registro(s) de leituras no SRA, nenhuma sequência montada no BOLD ou no GenBank"
-angiospermas,Fabaceae,Fabales,Desmodium barbatum,(L.) Benth.,1852,FALSE,,AC;AL;AM;AP;BA;CE;DF;ES;GO;MA;MG;MS;MT;PA;PB;PE;PI;PR;RJ;RN;RO;RR;RS;SC;SE;SP;TO,Amazônia;Caatinga;Cerrado;Mata Atlântica;Pampa;Pantanal,Subarbusto,Terrícola,com DNA,FALSE,12,30,,22934,
+angiospermas,Fabaceae,Fabales,Desmodium barbatum,(L.) Benth.,1852,FALSE,,AC;AL;AM;AP;BA;CE;DF;ES;GO;MA;MG;MS;MT;PA;PB;PE;PI;PR;RJ;RN;RO;RR;RS;SC;SE;SP;TO,Amazônia;Caatinga;Cerrado;Mata Atlântica;Pampa;Pantanal,Subarbusto,Terrícola,com DNA,FALSE,12,31,,22934,
 angiospermas,Fabaceae,Fabales,Desmodium cajanifolium,(Kunth) DC.,1825,FALSE,,AC;AM;BA;DF;ES;GO;MG;MS;MT;PA;PR;RJ;RO;RR;SP;TO,Amazônia;Cerrado;Mata Atlântica;Pantanal,Arbusto,Terrícola,sem DNA,TRUE,0,0,1,83055,"nomes alternativos buscados: Hedysarum cajanifolium, Meibomia cajanifolia; o nome aparece em 55 registro(s) do GenBank fora do campo Organism (em geral como hospedeiro); o gênero tem 527 registros no GenBank; só dados brutos: 1 registro(s) de leituras no SRA, nenhuma sequência montada no BOLD ou no GenBank"
 angiospermas,Fabaceae,Fabales,Desmodium craspediferum,A.M.G.Azevedo & Abruzzi de Oliveira,1982,TRUE,EN,PR;RS,Mata Atlântica;Pampa,Subarbusto,Terrícola,sem DNA,FALSE,0,0,0,101071,o gênero tem 527 registros no GenBank
 angiospermas,Fabaceae,Fabales,Desmodium cuneatum,Hook. & Arn.,1833,FALSE,,MS;PR;RS;SC;SP,Cerrado;Mata Atlântica;Pampa,Arbusto,Terrícola,com DNA,FALSE,0,2,,29610,
@@ -13935,7 +13942,7 @@ angiospermas,Fabaceae,Fabales,Goniorrhachis marginata,Taub.,2006,TRUE,,AL;BA;ES;
 angiospermas,Fabaceae,Fabales,Grazielodendron rio-docensis,H.C.Lima,1982,TRUE,EN,BA;ES;RJ,Mata Atlântica,Árvore,Terrícola,com DNA,FALSE,1,10,,79073,"DNA só sob outra combinação ou grafia do mesmo epíteto, ou nome infraespecífico (Grazielodendron rio-docense, Grazielodendron riodocense)"
 angiospermas,Fabaceae,Fabales,Guianodendron praeclarum,(Sandwith) Sch.Rodr. & A.M.G.Azevedo,2006,FALSE,,AM,Amazônia,Árvore,Terrícola,com DNA,FALSE,3,6,,109896,
 angiospermas,Fabaceae,Fabales,Guibourtia chodatiana,Hassl.,1996,FALSE,,BA;GO;MG;MS;SP,Cerrado,Árvore,Terrícola,com DNA,FALSE,0,1,,109134,
-angiospermas,Fabaceae,Fabales,Guilandina bonduc,L.,1987,FALSE,,AL;BA;CE;ES;MA;PB;PE;RJ,Mata Atlântica,Arbusto,Terrícola,com DNA,FALSE,13,134,,100887,
+angiospermas,Fabaceae,Fabales,Guilandina bonduc,L.,1987,FALSE,,AL;BA;CE;ES;MA;PB;PE;RJ,Mata Atlântica,Arbusto,Terrícola,com DNA,FALSE,13,135,,100887,
 angiospermas,Fabaceae,Fabales,Guilandina major,(Medik.) Small,1903,FALSE,,AC,Amazônia,Arbusto;Liana/volúvel/trepadeira,Terrícola,com DNA,FALSE,0,7,,109847,
 angiospermas,Fabaceae,Fabales,Gwilymia coriacea,(Benth.) A.G.Lima et al.,2022,TRUE,,BA;CE;GO;MA;MG;PI;TO,,Arbusto,,com DNA,FALSE,2,10,,623888,
 angiospermas,Fabaceae,Fabales,Gwilymia fissurata,(E.M.O.Martins) A.G.Lima et al.,2022,FALSE,,GO;MT,,,,com DNA,FALSE,2,10,,623889,
@@ -14593,7 +14600,7 @@ angiospermas,Fabaceae,Fabales,Mimosa guilandinae,(DC.) Barneby,1985,FALSE,,,,,,c
 angiospermas,Fabaceae,Fabales,Mimosa gustavoi,"T.P.Mendes, Marc.F.Simon & M.J.Silva",2022,TRUE,,GO,Cerrado,Subarbusto,Terrícola,com DNA,FALSE,0,1,,632750,
 angiospermas,Fabaceae,Fabales,Mimosa gymnas,Barneby,1991,TRUE,,PR;SP,Mata Atlântica,Subarbusto,Terrícola,com DNA,FALSE,0,3,,78908,
 angiospermas,Fabaceae,Fabales,Mimosa hapaloclada,Malme,1900,TRUE,,GO;MS;MT;TO,Cerrado,Arbusto,Terrícola,com DNA,FALSE,1,3,,31174,
-angiospermas,Fabaceae,Fabales,Mimosa hatschbachii,Barneby,1991,TRUE,EN,PR,Mata Atlântica,Arbusto,Terrícola,com DNA,FALSE,0,2,,78909,
+angiospermas,Fabaceae,Fabales,Mimosa hatschbachii,Barneby,1991,TRUE,EN,PR,Mata Atlântica,Arbusto,Terrícola,com DNA,FALSE,0,172,,78909,
 angiospermas,Fabaceae,Fabales,Mimosa hebecarpa,Benth.,1846,,,GO;MS;MT,Cerrado,Arbusto;Árvore,Terrícola,com DNA,FALSE,1,6,,31175,
 angiospermas,Fabaceae,Fabales,Mimosa heringeri,Barneby,1991,TRUE,EN,DF;GO,Cerrado,Arbusto,Terrícola,com DNA,FALSE,0,8,,31176,
 angiospermas,Fabaceae,Fabales,Mimosa hexandra,Micheli,1889,FALSE,,BA;MA;MG;MS;MT;PE;PI,Caatinga;Cerrado;Pantanal,Arbusto;Árvore,Terrícola,com DNA,FALSE,1,6,,18805,
@@ -14860,7 +14867,7 @@ angiospermas,Fabaceae,Fabales,Mora paraensis,(Ducke) Ducke,1915,TRUE,,AM;AP;PA;R
 angiospermas,Fabaceae,Fabales,Mucuna analuciana,"T.M. Moura, V.F. Mansano & A.M.G. Azevedo",2013,TRUE,,BA;GO;MG;RJ,Mata Atlântica,Liana/volúvel/trepadeira,Terrícola,sem DNA,FALSE,0,0,0,128944,nomes alternativos buscados: Mucuna altissima_var_pilosula; o gênero tem 16.225 registros no GenBank
 angiospermas,Fabaceae,Fabales,Mucuna elliptica,(Riuiz & Pav.) DC.,1825,FALSE,,AC;AM,Amazônia,Liana/volúvel/trepadeira,Terrícola,com DNA,FALSE,0,1,,128943,
 angiospermas,Fabaceae,Fabales,Mucuna japira,A.M.G.Azevedo et al.,2005,TRUE,,RJ;SP,Mata Atlântica,Liana/volúvel/trepadeira,Terrícola,com DNA,FALSE,1,2,,101155,
-angiospermas,Fabaceae,Fabales,Mucuna pruriens,(L.) DC.,1825,FALSE,,AM;BA;DF;GO;PA;PR;RJ;RO;SP;TO,Amazônia;Caatinga;Cerrado;Mata Atlântica,Liana/volúvel/trepadeira,Terrícola,com DNA,FALSE,14,15884,,83487,
+angiospermas,Fabaceae,Fabales,Mucuna pruriens,(L.) DC.,1825,FALSE,,AM;BA;DF;GO;PA;PR;RJ;RO;SP;TO,Amazônia;Caatinga;Cerrado;Mata Atlântica,Liana/volúvel/trepadeira,Terrícola,com DNA,FALSE,14,15885,,83487,
 angiospermas,Fabaceae,Fabales,Mucuna rostrata,Benth.,1859,FALSE,,AC;AM;AP;PA;RO,Amazônia,Liana/volúvel/trepadeira,Terrícola,com DNA,FALSE,0,4,,23097,
 angiospermas,Fabaceae,Fabales,Mucuna sloanei,Fawc. & Rendle,1917,FALSE,,AM;BA;CE;DF;GO;MA;MG;MS;MT;PA;PB;PE;PR;RO;SE,Amazônia;Cerrado;Mata Atlântica,Liana/volúvel/trepadeira,Terrícola,com DNA,FALSE,2,5,,29794,
 angiospermas,Fabaceae,Fabales,Mucuna urens,(L.) Medik.,1787,FALSE,,AM;AP;BA;MA;MG;MS;MT;PA;PR;RJ;RN;RO;RR;RS;SC;SP,Amazônia;Mata Atlântica,Liana/volúvel/trepadeira,Terrícola,com DNA,FALSE,0,3,,83489,
@@ -15288,7 +15295,7 @@ angiospermas,Fabaceae,Fabales,Senna nana,(Benth.) H.S.Irwin & Barneby,1982,FALSE
 angiospermas,Fabaceae,Fabales,Senna neglecta,(Vogel) H.S.Irwin & Barneby,1982,FALSE,,BA;ES;GO;MG;PR;RJ;RS;SC;SP,,Arbusto,Rupícola;Terrícola,sem DNA,FALSE,0,0,0,78777,"nomes alternativos buscados: Cassia neglecta, Cassia oblongifolia var. oligophylla, Senna neglecta var. furnicola, Senna neglecta var. grandiflora, Senna neglecta var. neglecta, Senna neglecta var. oligophylla; o gênero tem 2.303 registros no GenBank; 2 registro(s) do gênero coletados no Brasil sem identificação até espécie no BOLD"
 angiospermas,Fabaceae,Fabales,Senna oblongifolia,(Vogel) H.S.Irwin & Barneby,1982,FALSE,,AM;DF;ES;MG;PB;PR;RJ;RS;SC;TO,Amazônia;Cerrado;Mata Atlântica,Arbusto,Terrícola,sem DNA,TRUE,0,0,1,83707,"nomes alternativos buscados: Cassia oblongifolia, Cassia oblongifolia var. dawsonii; o gênero tem 2.303 registros no GenBank; só dados brutos: 1 registro(s) de leituras no SRA, nenhuma sequência montada no BOLD ou no GenBank; 2 registro(s) do gênero coletados no Brasil sem identificação até espécie no BOLD"
 angiospermas,Fabaceae,Fabales,Senna obtusifolia,(L.) H.S.Irwin & Barneby,1982,FALSE,,AC;AL;AM;BA;CE;DF;GO;MA;MG;MS;MT;PA;PB;PE;PI;PR;RJ;RN;RO;RR;RS;SC;SP;TO,Amazônia;Caatinga;Cerrado;Mata Atlântica;Pampa;Pantanal,Erva;Subarbusto,Terrícola,com DNA,FALSE,22,626,,23161,
-angiospermas,Fabaceae,Fabales,Senna occidentalis,(L.) Link,1982,FALSE,,AC;AL;AM;AP;BA;CE;DF;ES;GO;MA;MG;MS;MT;PA;PB;PE;PI;PR;RJ;RN;RO;RR;RS;SC;SE;SP;TO,Amazônia;Caatinga;Cerrado;Mata Atlântica;Pantanal,Arbusto;Subarbusto,Terrícola,com DNA,FALSE,29,158,,23162,
+angiospermas,Fabaceae,Fabales,Senna occidentalis,(L.) Link,1982,FALSE,,AC;AL;AM;AP;BA;CE;DF;ES;GO;MA;MG;MS;MT;PA;PB;PE;PI;PR;RJ;RN;RO;RR;RS;SC;SE;SP;TO,Amazônia;Caatinga;Cerrado;Mata Atlântica;Pantanal,Arbusto;Subarbusto,Terrícola,com DNA,FALSE,29,160,,23162,
 angiospermas,Fabaceae,Fabales,Senna organensis,(Glaz. ex Harms) H.S.Irwin,1982,TRUE,,ES;MG;PR;RJ;SC,Mata Atlântica,Arbusto,Terrícola,com DNA,FALSE,0,1,,78779,
 angiospermas,Fabaceae,Fabales,Senna pallida,(Vahl) H.S.Irwin & Barneby,1982,FALSE,,,,,,com DNA,FALSE,16,22,,104325,
 angiospermas,Fabaceae,Fabales,Senna paradictyon,(Vogel) H.S.Irwin,1982,FALSE,,MS;MT;SP,Cerrado,Erva,Terrícola,com DNA,FALSE,1,3,,104324,
@@ -15904,7 +15911,7 @@ angiospermas,Gesneriaceae,Lamiales,Episcia reptans,Mart.,1829,FALSE,,AM;PA,Amaz�
 angiospermas,Gesneriaceae,Lamiales,Episcia sphalera,Leeuwenb.,1958,FALSE,,AM;PA,Amazônia,Erva,Rupícola;Terrícola,com DNA,FALSE,0,10,,117552,
 angiospermas,Gesneriaceae,Lamiales,Gloxinia alterniflora,A.O.Araujo & Chautems,2010,TRUE,,MS,Cerrado,Erva,Rupícola,sem DNA,FALSE,0,0,0,122313,o nome aparece em 8 registro(s) do GenBank fora do campo Organism (em geral como hospedeiro)
 angiospermas,Gesneriaceae,Lamiales,Gloxinia erinoides,(DC.) Roalson & Boggan,2005,FALSE,,GO;MA;MG;MS;MT;PA;TO,Amazônia;Cerrado,Erva,Rupícola,com DNA,FALSE,3,22,,102182,
-angiospermas,Gesneriaceae,Lamiales,Gloxinia perennis,(L.) Fritsch,1913,FALSE,,AC;AL;AM;BA;CE;GO;MA;MG;MS;MT;PA;PE,Amazônia;Cerrado,Erva,Rupícola;Terrícola,com DNA,FALSE,3,16,,23256,
+angiospermas,Gesneriaceae,Lamiales,Gloxinia perennis,(L.) Fritsch,1913,FALSE,,AC;AL;AM;BA;CE;GO;MA;MG;MS;MT;PA;PE;RO,Amazônia;Cerrado,Erva,Rupícola;Terrícola,com DNA,FALSE,3,16,,23256,
 angiospermas,Gesneriaceae,Lamiales,Goyazia petraea,(S.M.Phillips) Wiehler,1976,TRUE,EN,MS;MT,Cerrado,Erva,Rupícola,com DNA,FALSE,2,5,,30004,
 angiospermas,Gesneriaceae,Lamiales,Goyazia rupicola,Taub.,1896,TRUE,,GO;MA;MG;PA;TO,Amazônia;Cerrado,Erva,Rupícola,com DNA,FALSE,5,22,,30005,
 angiospermas,Gesneriaceae,Lamiales,Goyazia villosa,(Gardner) R.A.Howard,1975,TRUE,,TO,Cerrado,Erva,Rupícola,com DNA,FALSE,0,1,,117556,
@@ -16215,7 +16222,7 @@ angiospermas,Hydnoraceae,Piperales,Prosopanche caatingicola,R.F. Machado & L.P. 
 angiospermas,Hydnoraceae,Piperales,Prosopanche cocuccii,"Tavares de Carvalho, Záchia & Mariath",2021,TRUE,,RS,Mata Atlântica,Erva,Parasita,sem DNA,FALSE,0,0,0,636606,
 angiospermas,Hydnoraceae,Piperales,Prosopanche demogorgoni,Funez,2019,TRUE,,SC,Mata Atlântica,Erva,Desconhecido;Parasita;Terrícola,sem DNA,FALSE,0,0,0,607929,
 angiospermas,Hydrocharitaceae,Alismatales,Apalanthe granatensis,(Humb. & Bonpl.) Planch.,1847,FALSE,,AC;AM;BA;CE;GO;MA;MG;MS;MT;PA;PB;PE;PI;RJ;RN;RR;SE;SP;TO,Amazônia;Caatinga;Cerrado;Mata Atlântica;Pantanal,Erva,Aquática,com DNA,FALSE,2,7,,17822,
-angiospermas,Hydrocharitaceae,Alismatales,Egeria densa,Planch.,1849,FALSE,,AL;BA;CE;ES;MA;MG;PB;PE;PR;RJ;RN;RS;SC;SE;SP,Caatinga;Cerrado;Mata Atlântica;Pampa,Erva,Aquática,com DNA,FALSE,19,277,,30036,
+angiospermas,Hydrocharitaceae,Alismatales,Egeria densa,Planch.,1849,FALSE,,AL;BA;CE;ES;MA;MG;PB;PE;PR;RJ;RN;RS;SC;SE;SP,Caatinga;Cerrado;Mata Atlântica;Pampa,Erva,Aquática,com DNA,FALSE,19,282,,30036,
 angiospermas,Hydrocharitaceae,Alismatales,Egeria heterostemon,S.Koehler & C.P.Bove,2001,TRUE,,,Cerrado,Erva,Aquática,sem DNA,FALSE,0,0,0,30037,nomes alternativos buscados: Elodea heterostemon; o nome da lista é sinônimo no WCVP (o nome aceito lá também foi buscado)
 angiospermas,Hydrocharitaceae,Alismatales,Egeria najas,Planch.,1849,FALSE,,MG;MS;MT;PR;SP,Caatinga;Cerrado;Mata Atlântica;Pantanal,Erva,Aquática,com DNA,FALSE,4,118,,36291,
 angiospermas,Hydrocharitaceae,Alismatales,Halophila baillonis,Asch.,1983,FALSE,,PB;PE;PI,Caatinga;Mata Atlântica,Erva,Aquática,sem DNA,TRUE,0,0,9,36295,"nomes alternativos buscados: Halophila aschersonii, Serpicula quadrifolia; o gênero tem 1.215 registros no GenBank; só dados brutos: 9 registro(s) de leituras no SRA, nenhuma sequência montada no BOLD ou no GenBank"
@@ -17245,6 +17252,7 @@ angiospermas,Lauraceae,Laurales,Licaria rigida,(Kosterm.) Kosterm.,1937,FALSE,,A
 angiospermas,Lauraceae,Laurales,Licaria rodriguesii,Kurz,2000,TRUE,,AM;PA,Amazônia,Árvore,Terrícola,com DNA,FALSE,1,2,,84299,
 angiospermas,Lauraceae,Laurales,Licaria spiritusanctensis,P.L.R.Moraes & T.D.M.Barbosa,2019,TRUE,,ES,Mata Atlântica,Árvore,,sem DNA,FALSE,0,0,0,614198,
 angiospermas,Lauraceae,Laurales,Licaria subbullata,Kosterm.,1962,FALSE,,AM;PA,Amazônia,Árvore,Terrícola,sem DNA,FALSE,0,0,0,84300,"nomes alternativos buscados: Licaria wilhelminensis, Misanteca subbullata, Misanteca wilhelminensis"
+angiospermas,Lauraceae,Laurales,Licaria triandra,(Sw.) Kosterm.,1937,FALSE,,MS,Cerrado,Árvore,Terrícola,com DNA,FALSE,3,4,,105751,
 angiospermas,Lauraceae,Laurales,Licaria vernicosa,(Mez) Kosterm.,1937,FALSE,,BA;PA,Amazônia;Mata Atlântica,Árvore,Terrícola,sem DNA,FALSE,0,0,0,17932,"nomes alternativos buscados: Acrodiclidium vernicosum, Licaria simulans, Misanteca simulans, Misanteca vernicosa, Ocotea vernicosa"
 angiospermas,Lauraceae,Laurales,Mezilaurus caatingae,van der Werff,1987,TRUE,,AM,Amazônia,Arbusto;Árvore,Terrícola,sem DNA,FALSE,0,0,0,106954,1 registro(s) do gênero coletados no Brasil sem identificação até espécie no BOLD
 angiospermas,Lauraceae,Laurales,Mezilaurus conceicionensis,"L.C.S.Assis, P.B.Meyer & F.M.Alves",2022,TRUE,,MG,,,,sem DNA,FALSE,0,0,0,630980,1 registro(s) do gênero coletados no Brasil sem identificação até espécie no BOLD
@@ -18029,10 +18037,10 @@ angiospermas,Loranthaceae,Santalales,Struthanthus syringifolius,(Mart.) Mart.,18
 angiospermas,Loranthaceae,Santalales,Struthanthus taubatensis,Eichler,1868,TRUE,,DF;ES;GO;MG;RJ;SP,Cerrado;Mata Atlântica,Erva,Hemiparasita,sem DNA,FALSE,0,0,0,8720,10 nomes alternativos buscados (Flora e Funga e WCVP); o nome aparece em 16 registro(s) do GenBank fora do campo Organism (em geral como hospedeiro)
 angiospermas,Loranthaceae,Santalales,Struthanthus uraguensis,(Hook. & Arn.) G.Don,1834,FALSE,,BA;ES;MG;MS;MT;PR;RJ;RS;SC;SP,Amazônia;Cerrado;Mata Atlântica;Pampa,Erva,Hemiparasita,sem DNA,FALSE,0,0,0,8722,12 nomes alternativos buscados (Flora e Funga e WCVP)
 angiospermas,Loranthaceae,Santalales,Tripodanthus acutifolius,(Ruiz & Pav.) Tiegh.,1895,FALSE,,BA;CE;DF;ES;GO;MG;MS;MT;PE;PR;RJ;RS;SC;SP,Caatinga;Cerrado;Mata Atlântica;Pampa,Erva,Hemiparasita,com DNA,FALSE,18,51,,8725,
-angiospermas,Lythraceae,Myrtales,Adenaria floribunda,Kunth,1823,FALSE,,AC;AM;MA;MG;MS;MT;RO;TO,Amazônia;Cerrado;Pantanal,Arbusto;Árvore,Terrícola,com DNA,FALSE,2,13,,8728,
+angiospermas,Lythraceae,Myrtales,Adenaria floribunda,Kunth,1823,FALSE,,AC;AM;MA;MG;MS;MT;RO;TO,Amazônia;Cerrado;Pantanal,Arbusto;Árvore,Terrícola,com DNA,FALSE,2,14,,8728,
 angiospermas,Lythraceae,Myrtales,Ammannia auriculata,Willd.,1803,FALSE,,AL;BA;CE;MG;MS;MT;PE;RN;TO,Cerrado;Mata Atlântica;Pantanal,Erva,Aquática;Terrícola,com DNA,FALSE,4,9,,8730,
 angiospermas,Lythraceae,Myrtales,Ammannia latifolia,L.,1753,FALSE,,AL;AP;BA;CE;ES;PA;PB;PE;PI;RN,Amazônia;Caatinga;Cerrado;Mata Atlântica,Erva,Aquática;Terrícola,com DNA,FALSE,2,6,,8732,
-angiospermas,Lythraceae,Myrtales,Ammannia maritima,"(Aubl.) S.A.Graham, P.W.Inglis & T.B.Cavalc.",2021,FALSE,,AP;BA;MA;PA;PI;SE,Amazônia;Mata Atlântica,Arbusto;Subarbusto,Aquática,com DNA,FALSE,1,10,,623468,
+angiospermas,Lythraceae,Myrtales,Ammannia maritima,"(Aubl.) S.A.Graham, P.W.Inglis & T.B.Cavalc.",2021,FALSE,,AP;BA;MA;PA;PI;SE,Amazônia;Mata Atlântica,Arbusto;Subarbusto,Aquática,com DNA,FALSE,1,11,,623468,
 angiospermas,Lythraceae,Myrtales,Cuphea acicularis,Koehne,1897,TRUE,,DF;GO,Cerrado,Subarbusto,Terrícola,com DNA,FALSE,1,6,,30282,
 angiospermas,Lythraceae,Myrtales,Cuphea acinos,A.St.-Hil.,1833,TRUE,,BA;MG,Cerrado,Subarbusto,Terrícola,com DNA,FALSE,0,4,,30283,
 angiospermas,Lythraceae,Myrtales,Cuphea adenophylla,T.B.Cavalc.,1991,TRUE,CR,MG,Cerrado,Subarbusto,Terrícola,com DNA,FALSE,0,3,,30284,
@@ -18219,7 +18227,7 @@ angiospermas,Lythraceae,Myrtales,Diplusodon rotatus,T.B. Cavalc.,2015,TRUE,,MA,C
 angiospermas,Lythraceae,Myrtales,Diplusodon rotundifolius,DC.,1828,TRUE,EN,MG,Cerrado,Subarbusto,Terrícola,com DNA,FALSE,0,4,,30388,
 angiospermas,Lythraceae,Myrtales,Diplusodon saxatilis,Lourteig,1989,TRUE,,MG,Cerrado,Subarbusto,Terrícola,sem DNA,FALSE,0,0,0,30389,
 angiospermas,Lythraceae,Myrtales,Diplusodon sessiliflorus,Koehne,1877,TRUE,,DF;GO;MG,Cerrado,Subarbusto,Terrícola,com DNA,FALSE,1,2,,30390,
-angiospermas,Lythraceae,Myrtales,Diplusodon sigillatus,Lourteig,1989,TRUE,EN,GO,Cerrado,Subarbusto,Terrícola,com DNA,FALSE,1,9,,30391,
+angiospermas,Lythraceae,Myrtales,Diplusodon sigillatus,Lourteig,1989,TRUE,EN,GO,Cerrado,Subarbusto,Terrícola,com DNA,FALSE,1,10,,30391,
 angiospermas,Lythraceae,Myrtales,Diplusodon sordidus,Koehne,1897,TRUE,,GO,Cerrado,Subarbusto,Terrícola,com DNA,FALSE,0,4,,30393,
 angiospermas,Lythraceae,Myrtales,Diplusodon speciosus,(Kunth) DC.,1828,TRUE,,MT;TO,Cerrado,Subarbusto,Terrícola,com DNA,FALSE,1,6,,30394,
 angiospermas,Lythraceae,Myrtales,Diplusodon stellatus,T.B. Cavalc.,2015,TRUE,,GO,Cerrado,Subarbusto,Terrícola,sem DNA,FALSE,0,0,0,616585,
@@ -18243,12 +18251,15 @@ angiospermas,Lythraceae,Myrtales,Diplusodon vittatus,T.B. Cavalc.,2015,TRUE,,GO,
 angiospermas,Lythraceae,Myrtales,Diplusodon vividus,T.B.Cavalc.,2022,TRUE,,MG,Cerrado,Subarbusto,Rupícola;Terrícola,sem DNA,FALSE,0,0,0,624317,
 angiospermas,Lythraceae,Myrtales,Diplusodon xerophilus,T.B.Cavalc.,2022,TRUE,,GO,Cerrado,Subarbusto,Rupícola;Terrícola,sem DNA,FALSE,0,0,0,624318,
 angiospermas,Lythraceae,Myrtales,Diplusodon xiphodon,T.B.Cavalc.,2015,TRUE,,BA,,Subarbusto,Terrícola,sem DNA,FALSE,0,0,0,616601,
-angiospermas,Lythraceae,Myrtales,Gyrosphragma latipetala,T.B.Cavalc. & Facco,2022,TRUE,,MG,Mata Atlântica,Subarbusto,Terrícola,com DNA,FALSE,0,5,,623363,
+angiospermas,Lythraceae,Myrtales,Discarpella anomala,(A.St.-Hil.) T.B.Cavalc. & Facco,2026,TRUE,,AL;BA;CE;MG;PB;PE;PI;RN;SE,Caatinga,Subarbusto,Terrícola,com DNA,FALSE,3,14,,643121,"DNA só sob outra combinação ou grafia do mesmo epíteto, ou nome infraespecífico (Lythrum anomalum, Pleurophora anomala)"
+angiospermas,Lythraceae,Myrtales,Discarpella pulchra,"(J.A.Siqueira, Cotarelli, J.F.B.Pastore & T.B.Cavalc.) T.B.Cavalc. & Facco",2026,TRUE,,PE,Caatinga,Subarbusto,Terrícola,com DNA,FALSE,0,6,,643122,"DNA só sob outra combinação ou grafia do mesmo epíteto, ou nome infraespecífico (Pleurophora pulchra)"
+angiospermas,Lythraceae,Myrtales,Discarpella saccocarpa,(Koehne) T.B.Cavalc. & Facco,2026,FALSE,,MS,Pantanal,Subarbusto,Aquática;Terrícola,com DNA,FALSE,2,10,,643123,"DNA só sob outra combinação ou grafia do mesmo epíteto, ou nome infraespecífico (Pleurophora saccocarpa, Pleurophora saccocarpa var. fiebrigii, Pleurophora saccocarpa var. glabrescens, Pleurophora saccocarpa var. hirtella, Pleurophora saccocarpa var. velutina)"
+angiospermas,Lythraceae,Myrtales,Gyrosphragma latipetala,T.B.Cavalc. & Facco,2022,TRUE,,MG,Mata Atlântica,Subarbusto,Terrícola,com DNA,FALSE,0,6,,623363,
 angiospermas,Lythraceae,Myrtales,Gyrosphragma santos-limae,(G.M.Barroso) T.B.Cavalc. & Facco,2022,TRUE,,ES;MG;RJ,Mata Atlântica,Arbusto;Subarbusto,Terrícola,com DNA,FALSE,0,5,,623364,
 angiospermas,Lythraceae,Myrtales,Heimia apetala,(Spreng.) S.A.Graham & Gandhi,2009,FALSE,,MG;PR;RS;SC;SP,Cerrado;Mata Atlântica;Pampa,Arbusto,Terrícola,com DNA,FALSE,6,18,,116910,
-angiospermas,Lythraceae,Myrtales,Heimia salicifolia,Link,1822,FALSE,,MS;RS;SC;SP,Mata Atlântica;Pampa;Pantanal,Arbusto,Terrícola,com DNA,FALSE,3,9,,8781,
+angiospermas,Lythraceae,Myrtales,Heimia salicifolia,Link,1822,FALSE,,MS;RS;SC;SP,Mata Atlântica;Pampa;Pantanal,Arbusto,Terrícola,com DNA,FALSE,3,10,,8781,
 angiospermas,Lythraceae,Myrtales,Lafoensia acuminata,Ruiz et Pav.,1826,FALSE,,RO,Amazônia,Árvore,Terrícola,com DNA,FALSE,3,6,,595072,
-angiospermas,Lythraceae,Myrtales,Lafoensia glyptocarpa,Koehne,1877,TRUE,EN,BA;PE;PI,Cerrado,Árvore,Terrícola,com DNA,FALSE,0,6,,19385,
+angiospermas,Lythraceae,Myrtales,Lafoensia glyptocarpa,Koehne,1877,TRUE,EN,BA;PE;PI,Cerrado,Árvore,Terrícola,com DNA,FALSE,0,7,,19385,
 angiospermas,Lythraceae,Myrtales,Lafoensia nummularifolia,A.St.-Hil.,1833,TRUE,VU,PR;RS;SC;SP,Cerrado;Mata Atlântica,Subarbusto,Terrícola,com DNA,FALSE,1,4,,8783,
 angiospermas,Lythraceae,Myrtales,Lafoensia pacari,A.St.-Hil.,1833,FALSE,,BA;DF;GO;MA;MG;MS;MT;PR;SP;TO,Cerrado,Árvore,Terrícola,com DNA,FALSE,1,15,,8784,
 angiospermas,Lythraceae,Myrtales,Lafoensia punicifolia,Bertero ex DC.,1826,FALSE,,AC,Amazônia,Árvore,Terrícola,com DNA,FALSE,0,5,,116409,
@@ -18256,10 +18267,7 @@ angiospermas,Lythraceae,Myrtales,Lafoensia replicata,Pohl,1827,TRUE,,GO,Cerrado,
 angiospermas,Lythraceae,Myrtales,Lafoensia vandelliana,Cham. & Schltdl.,1827,FALSE,,AC;AM;CE;GO;MA;MG;MT;PA;PR;RJ;SC;SP,Amazônia;Mata Atlântica,Árvore,Terrícola,sem DNA,FALSE,0,0,0,23478,19 nomes alternativos buscados (Flora e Funga e WCVP)
 angiospermas,Lythraceae,Myrtales,Lythrum hyssopifolia,L.,1753,FALSE,,RS;SC,Mata Atlântica;Pampa,Erva,Terrícola,com DNA,FALSE,14,29,,8786,
 angiospermas,Lythraceae,Myrtales,Lythrum maritimum,Kunth,1824,FALSE,,RS;SC,Mata Atlântica;Pampa,Erva;Subarbusto,Terrícola,com DNA,FALSE,0,1,,135252,
-angiospermas,Lythraceae,Myrtales,Physocalymma scaberrimum,Pohl,1827,FALSE,,AC;AM;DF;GO;MT;PA;RO;TO,Amazônia;Cerrado,Árvore,Terrícola,com DNA,FALSE,3,14,,23480,
-angiospermas,Lythraceae,Myrtales,Pleurophora anomala,(A.St.-Hil.) Koehne,1877,TRUE,,AL;BA;CE;MG;PB;PE;PI;RN;SE,Caatinga,Subarbusto,Terrícola,com DNA,FALSE,3,13,,8789,
-angiospermas,Lythraceae,Myrtales,Pleurophora pulchra,"J.A.Siqueira, Cotarelli, J.F.B.Pastore & T.B.Cavalc.",2015,TRUE,,PE,Caatinga,Subarbusto,Terrícola,com DNA,FALSE,0,5,,582154,
-angiospermas,Lythraceae,Myrtales,Pleurophora saccocarpa,Koehne,1882,FALSE,,MS,Pantanal,Subarbusto,Aquática;Terrícola,com DNA,FALSE,2,9,,8790,
+angiospermas,Lythraceae,Myrtales,Physocalymma scaberrimum,Pohl,1827,FALSE,,AC;AM;DF;GO;MT;PA;RO;TO,Amazônia;Cerrado,Árvore,Terrícola,com DNA,FALSE,3,15,,23480,
 angiospermas,Lythraceae,Myrtales,Rotala mexicana,Schltdl. & Cham.,1830,FALSE,,GO;MA;MS;MT;PA;RR;SP,Amazônia;Cerrado,Erva,Aquática;Terrícola,com DNA,FALSE,1,7,,8792,
 angiospermas,Magnoliaceae,Magnoliales,Magnolia amazonica,(Ducke) Govaerts,1996,FALSE,,AC;PA,Amazônia,Árvore,Terrícola,com DNA,FALSE,0,3,,36705,
 angiospermas,Magnoliaceae,Magnoliales,Magnolia ovata,(A.St.-Hil.) Spreng.,1827,TRUE,,BA;DF;ES;GO;MG;MS;MT;PR;RJ;RS;SC;SP;TO,Cerrado;Mata Atlântica,Árvore,Terrícola,com DNA,FALSE,2,41,,8795,
@@ -18295,7 +18303,7 @@ angiospermas,Malpighiaceae,Malpighiales,Banisteriopsis arborea,B.Gates,1982,TRUE
 angiospermas,Malpighiaceae,Malpighiales,Banisteriopsis argyrophylla,(A.Juss.) B.Gates,1982,FALSE,,BA;DF;GO;MG;MS;MT;SP;TO,Cerrado,Arbusto;Liana/volúvel/trepadeira;Subarbusto,Terrícola,com DNA,FALSE,2,6,,30413,
 angiospermas,Malpighiaceae,Malpighiales,Banisteriopsis basifixa,B.Gates,1982,TRUE,VU,MG;RJ;SP,Mata Atlântica,Liana/volúvel/trepadeira,Terrícola,com DNA,FALSE,0,2,,8805,
 angiospermas,Malpighiaceae,Malpighiales,Banisteriopsis byssacea,B.Gates,1982,TRUE,VU,MG,Cerrado,Arbusto,Terrícola,sem DNA,FALSE,0,0,0,101409,
-angiospermas,Malpighiaceae,Malpighiales,Banisteriopsis caapi,(Spruce ex Griseb.) Morton,1931,FALSE,,AC;AM;MT;PA;RO,Amazônia,Liana/volúvel/trepadeira,Terrícola,com DNA,FALSE,4,29,,23488,
+angiospermas,Malpighiaceae,Malpighiales,Banisteriopsis caapi,(Spruce ex Griseb.) Morton,1931,FALSE,,AC;AM;MT;PA;RO,Amazônia,Liana/volúvel/trepadeira,Terrícola,com DNA,FALSE,4,40,,23488,
 angiospermas,Malpighiaceae,Malpighiales,Banisteriopsis calcicola,B.Gates,1982,TRUE,,BA;CE;MG;PI,Caatinga;Cerrado,Liana/volúvel/trepadeira;Subarbusto,Terrícola,com DNA,FALSE,1,3,,19392,
 angiospermas,Malpighiaceae,Malpighiales,Banisteriopsis campestris,(A.Juss.) Little,1959,TRUE,,BA;DF;GO;MA;MG;MS;MT;PR;SP;TO,Caatinga;Cerrado,Arbusto;Subarbusto,Terrícola,com DNA,FALSE,0,3,,19393,
 angiospermas,Malpighiaceae,Malpighiales,Banisteriopsis cipoensis,B.Gates,1982,TRUE,EN,MG,Cerrado,Arbusto,Terrícola,sem DNA,FALSE,0,0,0,30416,
@@ -18392,7 +18400,7 @@ angiospermas,Malpighiaceae,Malpighiales,Byrsonima correifolia,A.Juss.,1833,TRUE,
 angiospermas,Malpighiaceae,Malpighiales,Byrsonima crassifolia,(L.) Kunth,1822,FALSE,,AM;AP;BA;CE;DF;ES;GO;MA;MG;MS;MT;PA;PB;PE;PI;RN;RO;RR;SP;TO,Amazônia;Caatinga;Cerrado;Mata Atlântica;Pantanal,Árvore,Terrícola,com DNA,FALSE,31,155,,19419,
 angiospermas,Malpighiaceae,Malpighiales,Byrsonima crispa,A.Juss.,1840,FALSE,,AC;AL;AM;BA;ES;MA;MG;MT;PA;PE;RJ;RO;RR,Amazônia;Mata Atlântica,Árvore,Terrícola,com DNA,FALSE,2,9,,8833,
 angiospermas,Malpighiaceae,Malpighiales,Byrsonima cuprea,Griseb.,1858,FALSE,,AM,Amazônia,Árvore,Terrícola,sem DNA,FALSE,0,0,0,84725,o gênero tem 503 registros no GenBank
-angiospermas,Malpighiaceae,Malpighiales,Byrsonima cydoniifolia,A.Juss.,1833,FALSE,,AL;BA;DF;GO;MA;MG;MS;MT;PB;PE;PI;RN;SE;SP;TO,Caatinga;Cerrado;Pantanal,Arbusto;Árvore,Terrícola,com DNA,FALSE,0,21,,19420,
+angiospermas,Malpighiaceae,Malpighiales,Byrsonima cydoniifolia,A.Juss.,1833,FALSE,,AL;BA;DF;GO;MA;MG;MS;MT;PB;PE;PI;RN;SE;SP;TO,Caatinga;Cerrado;Pantanal,Arbusto;Árvore,Terrícola,com DNA,FALSE,0,22,,19420,
 angiospermas,Malpighiaceae,Malpighiales,Byrsonima dealbata,Griseb.,1839,TRUE,,BA;GO;MG;SE,Cerrado,Arbusto,Terrícola,com DNA,FALSE,0,4,,19421,
 angiospermas,Malpighiaceae,Malpighiales,Byrsonima delicatula,Sch.Rodr. & A.S.Flores,2019,TRUE,,RR,Amazônia,Subarbusto,Terrícola,sem DNA,FALSE,0,0,0,613569,o gênero tem 503 registros no GenBank
 angiospermas,Malpighiaceae,Malpighiales,Byrsonima densa,(Poir.) DC.,1824,FALSE,,AP;MA;PA,Amazônia,Árvore,Terrícola,com DNA,FALSE,0,4,,84726,
@@ -18874,7 +18882,7 @@ angiospermas,Malvaceae,Malvales,Aguiaria excelsa,Ducke,1935,TRUE,,AM,Amazônia,�
 angiospermas,Malvaceae,Malvales,Akrosida macrophylla,(Ulbr.) Fryxell & Fuertes,1992,TRUE,EN,MG;RJ;SP,Mata Atlântica,Arbusto;Árvore,Terrícola,sem DNA,FALSE,0,0,0,9003,"nomes alternativos buscados: Abutilon claussenii, Bastardia macrophylla, Bastardia macrophylla f. lanata"
 angiospermas,Malvaceae,Malvales,Allobriquetia spicata,(Kunth) Bovini,2021,FALSE,,AM;AP;CE;ES;GO;MA;MG;MT;PA;PE;RJ;RN;RO;SP,Amazônia;Cerrado;Mata Atlântica;Pantanal,Arbusto;Subarbusto,Terrícola,com DNA,FALSE,4,6,,623292,
 angiospermas,Malvaceae,Malvales,Allosidastrum pyramidatum,"(Cav.) Krapov., Fryxell & D.M. Bates",1988,FALSE,,MT,,,Terrícola,com DNA,FALSE,12,17,,623925,
-angiospermas,Malvaceae,Malvales,Anoda cristata,(L.) Schltdl.,1837,FALSE,,RS;SC,Mata Atlântica;Pampa,Erva,Terrícola,com DNA,FALSE,2,4,,611894,
+angiospermas,Malvaceae,Malvales,Anoda cristata,(L.) Schltdl.,1837,FALSE,,RS;SC,Mata Atlântica;Pampa,Erva,Terrícola,com DNA,FALSE,2,5,,611894,
 angiospermas,Malvaceae,Malvales,Apeiba albiflora,Ducke,2002,FALSE,,AL;AP;BA;CE;MA;MT;PA;PE;RO;SE,Amazônia;Mata Atlântica,Árvore,Terrícola,sem DNA,FALSE,0,0,0,9005,"nomes alternativos buscados: Apeiba tibourbou var. krukoffii, Apeiba tibourbou var. rugosa"
 angiospermas,Malvaceae,Malvales,Apeiba glabra,Aubl.,1775,FALSE,,AP;PA;RO,Amazônia,Árvore,Terrícola,com DNA,FALSE,4,9,,23530,
 angiospermas,Malvaceae,Malvales,Apeiba membranacea,Spruce ex Benth.,1861,FALSE,,AC;AM;RO;RR,Amazônia,Árvore,Terrícola,com DNA,FALSE,3,3,,23532,
@@ -19011,7 +19019,7 @@ angiospermas,Malvaceae,Malvales,Ceiba erianthos,(Cav.) K.Schum.,1788,TRUE,,BA;DF
 angiospermas,Malvaceae,Malvales,Ceiba glaziovii,(Kuntze) K.Schum.,1898,TRUE,,BA;CE;PB;PE;RJ;RN;SE;SP,Caatinga,Árvore,Terrícola,com DNA,FALSE,0,2,,9035,
 angiospermas,Malvaceae,Malvales,Ceiba jasminodora,(A.St.-Hil.) K.Schum.,1828,TRUE,VU,MG;RJ,Cerrado,Árvore,Terrícola,com DNA,FALSE,1,3,,25738,
 angiospermas,Malvaceae,Malvales,Ceiba lupuna,P.E.Gibbs & Semir,2003,FALSE,,AC;MT,Amazônia,Árvore,Terrícola,com DNA,FALSE,0,1,,23547,
-angiospermas,Malvaceae,Malvales,Ceiba pentandra,(L.) Gaertn.,1753,FALSE,,AC;AL;AM;BA;CE;ES;MA;MT;PA;PB;PE;PI;RJ;RN;RO;RR;SP,Amazônia,Árvore,Terrícola,com DNA,FALSE,23,154,,23548,
+angiospermas,Malvaceae,Malvales,Ceiba pentandra,(L.) Gaertn.,1753,FALSE,,AC;AL;AM;BA;CE;ES;MA;MT;PA;PB;PE;PI;RJ;RN;RO;RR;SP,Amazônia,Árvore,Terrícola,com DNA,FALSE,23,156,,23548,
 angiospermas,Malvaceae,Malvales,Ceiba pubiflora,(A.St.-Hil.) K.Schum.,1828,FALSE,,BA;DF;ES;GO;MG;MS;MT;PE;PR;RJ;SP;TO,Caatinga;Cerrado;Pantanal,Árvore,Terrícola,com DNA,FALSE,0,8,,9036,
 angiospermas,Malvaceae,Malvales,Ceiba rubriflora,Carv.-Sobr. & L.P.Queiroz,2008,TRUE,EN,BA;MG,Caatinga,Árvore,Rupícola,com DNA,FALSE,0,5,,115104,
 angiospermas,Malvaceae,Malvales,Ceiba samauma,(Mart.) K.Schum.,1826,FALSE,,AC;AM;AP;MA;MS;MT;PA;RO;TO,Amazônia;Cerrado;Pantanal,Árvore,Terrícola,com DNA,FALSE,3,4,,16485,
@@ -19030,7 +19038,7 @@ angiospermas,Malvaceae,Malvales,Cienfuegosia ulmifolia,Fryxell,1967,FALSE,,RS,Pa
 angiospermas,Malvaceae,Malvales,Corchorus aestuans,L.,1759,FALSE,,AM;AP;BA;MA;PA;RO;RR,Amazônia;Mata Atlântica,Subarbusto,Terrícola,com DNA,FALSE,10,26,,21273,
 angiospermas,Malvaceae,Malvales,Corchorus argutus,Kunth,1823,FALSE,,AC;BA;GO;MA;MG;MS;MT;PR;RR;RS;SC;SP,Amazônia;Caatinga;Cerrado;Mata Atlântica;Pampa;Pantanal,Subarbusto,Terrícola,com DNA,FALSE,0,1,,9043,
 angiospermas,Malvaceae,Malvales,Corchorus hirtus,L.,1762,FALSE,,AL;AM;BA;CE;ES;GO;MA;MG;MS;MT;PA;PB;PE;PR;RJ;SE;SP,Amazônia;Caatinga;Cerrado;Mata Atlântica;Pantanal,Subarbusto,Terrícola,com DNA,FALSE,0,3,,9044,
-angiospermas,Malvaceae,Malvales,Corchorus olitorius,L.,1753,FALSE,,MG;RJ;SP,Mata Atlântica,Subarbusto,Terrícola,com DNA,FALSE,11,26914,,9045,
+angiospermas,Malvaceae,Malvales,Corchorus olitorius,L.,1753,FALSE,,MG;RJ;SP,Mata Atlântica,Subarbusto,Terrícola,com DNA,FALSE,11,26921,,9045,
 angiospermas,Malvaceae,Malvales,Corchorus orinocensis,Kunth,1823,FALSE,,AM;RO,Amazônia,Subarbusto,Terrícola,com DNA,FALSE,1,7,,85067,
 angiospermas,Malvaceae,Malvales,Eriotheca alversonii,Carv.-Sobr. & Dorr,2020,TRUE,,AL;BA,Mata Atlântica,Árvore,Terrícola,sem DNA,FALSE,0,0,0,618331,
 angiospermas,Malvaceae,Malvales,Eriotheca bahiensis,M.C.Duarte & G.L.Esteves,2011,TRUE,EN,BA,Mata Atlântica,Árvore,Terrícola,sem DNA,FALSE,0,0,0,135999,
@@ -19209,7 +19217,7 @@ angiospermas,Malvaceae,Malvales,Melochia spicata,(L.) Fryxell,1988,FALSE,,AC;AM;
 angiospermas,Malvaceae,Malvales,Melochia splendens,A.St.-Hil. & Naudin,1842,FALSE,,BA;GO;MT;PA;PI;TO,Caatinga;Cerrado,Subarbusto,Terrícola,sem DNA,FALSE,0,0,0,32890,
 angiospermas,Malvaceae,Malvales,Melochia tomentosa,L.,1759,FALSE,,AL;BA;CE;MS;MT;PB;PE;PI,Caatinga;Cerrado;Mata Atlântica,Subarbusto,Terrícola,com DNA,FALSE,5,11,,9106,
 angiospermas,Malvaceae,Malvales,Melochia ulmifolia,Benth.,1841,FALSE,,AC;AM;AP;MA;PA,Amazônia,Subarbusto,Terrícola,sem DNA,FALSE,0,0,0,85032,"nomes alternativos buscados: Melochia benthami, Melochia benthamii, Melochia carthaginensis, Melochia ramuliflora, Riedlea dichotoma, Riedlea ramuliflora"
-angiospermas,Malvaceae,Malvales,Modiola caroliniana,(L.) G.Don,1831,FALSE,,RS;SC,Mata Atlântica;Pampa,Erva,Terrícola,com DNA,FALSE,6,24,,110190,
+angiospermas,Malvaceae,Malvales,Modiola caroliniana,(L.) G.Don,1831,FALSE,,RS;SC,Mata Atlântica;Pampa,Erva,Terrícola,com DNA,FALSE,6,25,,110190,
 angiospermas,Malvaceae,Malvales,Modiolastrum lateritium,(Hook.) Krapov.,1945,FALSE,,PR;RS,Mata Atlântica;Pampa,Erva,Terrícola,com DNA,FALSE,2,6,,602849,
 angiospermas,Malvaceae,Malvales,Modiolastrum malvifolium,(Griseb.) K.Schum.,1891,FALSE,,PR;RS;SC,Mata Atlântica;Pampa,Erva,Terrícola,sem DNA,FALSE,0,0,0,110188,"nomes alternativos buscados: Malvastrum modioliforme, Malvastrum tweedyi, Malveopsis modioliformis, Modiola malvifolia"
 angiospermas,Malvaceae,Malvales,Modiolastrum palustre,(Ekman) Krapov.,1957,TRUE,,PR,Mata Atlântica,Erva,Terrícola,sem DNA,FALSE,0,0,0,605079,nomes alternativos buscados: Malvastrum palustre
@@ -19320,6 +19328,7 @@ angiospermas,Malvaceae,Malvales,Pavonia graomogoliana,Krapov.,2010,TRUE,,MG,Cerr
 angiospermas,Malvaceae,Malvales,Pavonia grazielae,Krapov.,1978,TRUE,VU,MG,Cerrado,Arbusto,Terrícola,sem DNA,FALSE,0,0,0,25759,
 angiospermas,Malvaceae,Malvales,Pavonia guerkeana,R.E.Fr.,2001,FALSE,,MG;PR;RS;SC;SP,Cerrado;Mata Atlântica,Arbusto,Terrícola,sem DNA,FALSE,0,0,0,9143,"nomes alternativos buscados: Pavonia guerkeana var. major, Pavonia guerkeana var. minor, Pavonia sagittata var. conjungens"
 angiospermas,Malvaceae,Malvales,Pavonia harleyi,Krapov.,1983,TRUE,,BA,Cerrado,Arbusto;Subarbusto,Terrícola,sem DNA,FALSE,0,0,0,9144,
+angiospermas,Malvaceae,Malvales,Pavonia hassleriana,Chodat,1901,FALSE,,MS,Cerrado,Subarbusto,Terrícola,com DNA,FALSE,0,4,,643119,
 angiospermas,Malvaceae,Malvales,Pavonia hastata,Cav.,1787,FALSE,,MS;PR;RS;SC;SP,Mata Atlântica,Arbusto;Subarbusto,Terrícola,com DNA,FALSE,0,7,,9145,
 angiospermas,Malvaceae,Malvales,Pavonia hatschbachii,Krapov.,1977,FALSE,EN,PR,Mata Atlântica,Arbusto,Terrícola,sem DNA,FALSE,0,0,0,104659,
 angiospermas,Malvaceae,Malvales,Pavonia hexaphylla,(S.Moore) Krapov.,2001,FALSE,,BA;CE;DF;GO;MG;MT;PI;SP,Caatinga;Cerrado;Mata Atlântica,Arbusto;Subarbusto,Terrícola,sem DNA,FALSE,0,0,0,9146,"nomes alternativos buscados: Pavonia kunthii var. pohlii, Pavonia mutisii var. hexaphylla"
@@ -19520,7 +19529,7 @@ angiospermas,Malvaceae,Malvales,Sida chapadensis,K.Schum.,1891,TRUE,,MG,Mata Atl
 angiospermas,Malvaceae,Malvales,Sida ciliaris,L.,1759,,,AL;SE,Caatinga;Mata Atlântica,Subarbusto,Terrícola,com DNA,FALSE,7,12,,595690,
 angiospermas,Malvaceae,Malvales,Sida confusa,Hassler,1910,FALSE,,RS;SC,Mata Atlântica;Pampa,Subarbusto,Terrícola,sem DNA,FALSE,0,0,0,623389,nomes alternativos buscados: Sida krapovickasii; nenhum dos nomes está na taxonomia do NCBI; o gênero tem 2.127 registros no GenBank
 angiospermas,Malvaceae,Malvales,Sida coradinii,Krapov.,2003,TRUE,,BA;PI,Caatinga,Subarbusto,Terrícola,sem DNA,FALSE,0,0,0,105575,nenhum dos nomes está na taxonomia do NCBI; o gênero tem 2.127 registros no GenBank
-angiospermas,Malvaceae,Malvales,Sida cordifolia,L.,1753,FALSE,,AL;AM;BA;CE;DF;ES;GO;MA;MG;MS;MT;PA;PB;PE;PI;PR;RJ;RN;RO;RR;RS;SE;SP;TO,Amazônia;Caatinga;Cerrado;Mata Atlântica;Pampa;Pantanal,Erva;Subarbusto,Terrícola,com DNA,FALSE,19,217,,9212,
+angiospermas,Malvaceae,Malvales,Sida cordifolia,L.,1753,FALSE,,AL;AM;BA;CE;DF;ES;GO;MA;MG;MS;MT;PA;PB;PE;PI;PR;RJ;RN;RO;RR;RS;SE;SP;TO,Amazônia;Caatinga;Cerrado;Mata Atlântica;Pampa;Pantanal,Erva;Subarbusto,Terrícola,com DNA,FALSE,19,219,,9212,
 angiospermas,Malvaceae,Malvales,Sida dubia,A.S.Hil. & Naud.,1842,FALSE,,RS,Mata Atlântica;Pampa,Subarbusto,Terrícola,sem DNA,FALSE,0,0,0,594102,13 nomes alternativos buscados (Flora e Funga e WCVP); nenhum dos nomes está na taxonomia do NCBI; o gênero tem 2.127 registros no GenBank
 angiospermas,Malvaceae,Malvales,Sida dureana,Krapov.,2007,TRUE,,MS,Pantanal,Subarbusto,Terrícola,com DNA,FALSE,0,3,,605311,
 angiospermas,Malvaceae,Malvales,Sida elliottii,Torrey & Gray,1838,FALSE,,PR,,Subarbusto,Terrícola,com DNA,FALSE,1,14,,604099,
@@ -19580,7 +19589,7 @@ angiospermas,Malvaceae,Malvales,Sida quaternata,Schrank,,,,,,Subarbusto,Terríco
 angiospermas,Malvaceae,Malvales,Sida ramoniana,Krapov.,2014,FALSE,,RS,Pampa,Arbusto,Terrícola,sem DNA,FALSE,0,0,0,624505,nenhum dos nomes está na taxonomia do NCBI; o gênero tem 2.127 registros no GenBank
 angiospermas,Malvaceae,Malvales,Sida regnellii,R.E.Fr.,1908,TRUE,,MG;PR;RS,Mata Atlântica;Pampa,Subarbusto,Terrícola,sem DNA,FALSE,0,0,0,9232,"nomes alternativos buscados: Sida montana f. pseudorhombifolia, Sida montana f. regnellii, Sida montana var. submutica; nenhum dos nomes está na taxonomia do NCBI; o gênero tem 2.127 registros no GenBank"
 angiospermas,Malvaceae,Malvales,Sida reitzii,Krapov.,2003,TRUE,,RJ;SC,Mata Atlântica,Arbusto;Subarbusto,Terrícola,sem DNA,FALSE,0,0,0,9233,nenhum dos nomes está na taxonomia do NCBI; o gênero tem 2.127 registros no GenBank
-angiospermas,Malvaceae,Malvales,Sida rhombifolia,L.,1753,FALSE,,AC;AL;AM;AP;BA;CE;DF;ES;GO;MA;MG;MS;MT;PA;PB;PE;PI;PR;RJ;RN;RO;RR;RS;SC;SE;SP;TO,Amazônia;Caatinga;Cerrado;Mata Atlântica;Pampa;Pantanal,Erva,Terrícola,com DNA,FALSE,52,174,,9234,
+angiospermas,Malvaceae,Malvales,Sida rhombifolia,L.,1753,FALSE,,AC;AL;AM;AP;BA;CE;DF;ES;GO;MA;MG;MS;MT;PA;PB;PE;PI;PR;RJ;RN;RO;RR;RS;SC;SE;SP;TO,Amazônia;Caatinga;Cerrado;Mata Atlântica;Pampa;Pantanal,Erva,Terrícola,com DNA,FALSE,52,175,,9234,
 angiospermas,Malvaceae,Malvales,Sida riedelii,L.,1891,FALSE,,PB;RS;SP,Mata Atlântica;Pampa,Subarbusto,Terrícola,sem DNA,FALSE,0,0,0,596136,nomes alternativos buscados: Sida riedelli; nenhum dos nomes está na taxonomia do NCBI; o gênero tem 2.127 registros no GenBank
 angiospermas,Malvaceae,Malvales,Sida rivulicola,Ulbr.,1915,FALSE,,RR,Amazônia,Subarbusto,Terrícola,sem DNA,FALSE,0,0,0,84977,nenhum dos nomes está na taxonomia do NCBI; o gênero tem 2.127 registros no GenBank
 angiospermas,Malvaceae,Malvales,Sida rubifolia,A.St.-Hil.,2007,TRUE,,MG;RS,Cerrado;Mata Atlântica;Pampa,Arbusto;Subarbusto,Terrícola,sem DNA,FALSE,0,0,0,106177,nenhum dos nomes está na taxonomia do NCBI; o gênero tem 2.127 registros no GenBank
@@ -19618,6 +19627,9 @@ angiospermas,Malvaceae,Malvales,Sphaeralcea decipiens,(A.St.Hil. & Naudin) Krapo
 angiospermas,Malvaceae,Malvales,Spirabutilon citrinum,Krapov.,2009,TRUE,,ES,Mata Atlântica,Arbusto;Subarbusto,Terrícola,sem DNA,FALSE,0,0,0,117403,
 angiospermas,Malvaceae,Malvales,Spirotheca elegans,"Carv.-Sobr., M.Machado & L.P.Queiroz",2012,TRUE,EN,BA,Caatinga,Árvore,Terrícola,com DNA,FALSE,1,2,,128897,
 angiospermas,Malvaceae,Malvales,Spirotheca rivieri,(Decne.) Ulbr.,1877,TRUE,,AL;BA;ES;MG;PR;RJ;SC;SP,Mata Atlântica,Árvore,Hemiepífita,com DNA,FALSE,1,4,,114719,
+angiospermas,Malvaceae,Malvales,Stegowaltheria bracteosa,(St.-Hil. & Naudin) T.S.Cout. & E.Pessoa,2026,TRUE,,BA;CE;GO;MA;MG;MT;PB;PE;PI;RN;TO,Caatinga;Cerrado,Erva,Terrícola,com DNA,FALSE,0,1,,643163,"DNA só sob outra combinação ou grafia do mesmo epíteto, ou nome infraespecífico (Waltheria bracteosa)"
+angiospermas,Malvaceae,Malvales,Stegowaltheria macropoda,(Turcz.) T.S.Cout. & E.Pessoa,2026,TRUE,,BA;CE;MG;PI,Caatinga;Cerrado,Erva,Terrícola,com DNA,FALSE,0,1,,643164,"DNA só sob outra combinação ou grafia do mesmo epíteto, ou nome infraespecífico (Waltheria macropoda)"
+angiospermas,Malvaceae,Malvales,Stegowaltheria operculata,(Rose) T.S.Cout. & E.Pessoa,2026,FALSE,,AL;BA;CE;GO;MA;MS;MT;PB;PE;RN;SE,Caatinga;Cerrado;Pantanal,Erva,Terrícola,com DNA,FALSE,0,1,,643165,"DNA só sob outra combinação ou grafia do mesmo epíteto, ou nome infraespecífico (Waltheria operculata)"
 angiospermas,Malvaceae,Malvales,Sterculia albidiflora,Ducke,1925,TRUE,,PA,Amazônia,Árvore,Terrícola,sem DNA,FALSE,0,0,0,79727,
 angiospermas,Malvaceae,Malvales,Sterculia apeibophylla,Ducke,1945,TRUE,,AC;AM;MT,Amazônia,Árvore,Terrícola,sem DNA,FALSE,0,0,0,23605,
 angiospermas,Malvaceae,Malvales,Sterculia apetala,(Jacq.) H.Karst.,1984,FALSE,,AC;AM;GO;PA,Amazônia;Cerrado,Árvore,Terrícola,com DNA,FALSE,5,19,,23607,
@@ -19635,7 +19647,7 @@ angiospermas,Malvaceae,Malvales,Sterculia tessmannii,Mildbr.,1927,FALSE,,AC;AM,A
 angiospermas,Malvaceae,Malvales,Talipariti pernambucense,(Arruda) Bovini,2010,FALSE,,AL;AP;BA;CE;ES;PA;PB;PE;PR;RJ;RN;RS;SC;SE;SP,Amazônia;Mata Atlântica,Árvore,Terrícola,com DNA,FALSE,9,38,,120977,"DNA só sob outra combinação ou grafia do mesmo epíteto, ou nome infraespecífico (Hibiscus pernambucensis, Hibiscus tiliaceus subsp. pernambucensis, Hibiscus tiliaceus var. pernambucensis, Pariti pernambucense, Talipariti tiliaceum var. pernambucense)"
 angiospermas,Malvaceae,Malvales,Theobroma asperum,(H. Karst. & Triana) K.Schum. ex C.J.J. Hall,2024,FALSE,,AC;AM;AP;PA,Amazônia,Árvore,Terrícola,com DNA,FALSE,0,7,,618875,"DNA só sob sinônimo da Flora e Funga (Herrania aspera, Herrania nitida, Theobroma nitidum)"
 angiospermas,Malvaceae,Malvales,Theobroma bicolor,Humb. & Bonpl.,1964,FALSE,,AC;AM;RO,Amazônia;Mata Atlântica,Árvore,Terrícola,com DNA,FALSE,0,25,,85043,
-angiospermas,Malvaceae,Malvales,Theobroma cacao,L.,1753,FALSE,,AC;AM;AP;BA;ES;MA;PA;RO;SE,Amazônia;Mata Atlântica,Árvore,Terrícola,com DNA,FALSE,22,205701,,23618,
+angiospermas,Malvaceae,Malvales,Theobroma cacao,L.,1753,FALSE,,AC;AM;AP;BA;ES;MA;PA;RO;SE,Amazônia;Mata Atlântica,Árvore,Terrícola,com DNA,FALSE,22,205708,,23618,
 angiospermas,Malvaceae,Malvales,Theobroma camargoanum,(R.E.Schult.) Ducke,1954,FALSE,,AM,Amazônia,Árvore,Terrícola,sem DNA,FALSE,0,0,0,618824,nomes alternativos buscados: Herrania camargoana; o gênero tem 241.938 registros no GenBank
 angiospermas,Malvaceae,Malvales,Theobroma canumanense,Pires & Fróes ex Cuatrec.,1964,TRUE,,AM,Amazônia,Árvore,Terrícola,sem DNA,FALSE,0,0,0,85046,o gênero tem 241.938 registros no GenBank
 angiospermas,Malvaceae,Malvales,Theobroma glaucum,H.Karst.,1964,FALSE,,AM,Amazônia,Árvore,Terrícola,com DNA,FALSE,0,4,,85048,
@@ -19668,7 +19680,6 @@ angiospermas,Malvaceae,Malvales,Vasivaea podocarpa,Kuhlm.,1938,FALSE,,AM,Amazôn
 angiospermas,Malvaceae,Malvales,Waltheria ackermanniana,K.Schum.,1886,TRUE,,AL;BA;MG;PE;RJ,Caatinga;Cerrado;Mata Atlântica,Subarbusto,Terrícola,com DNA,FALSE,0,2,,25769,
 angiospermas,Malvaceae,Malvales,Waltheria biribiriensis,J.G. Saunders ex T.S. Coutinho & Colli-Silva,2020,TRUE,,MG,Cerrado,Arbusto,Terrícola,sem DNA,FALSE,0,0,0,604867,nenhum dos nomes está na taxonomia do NCBI
 angiospermas,Malvaceae,Malvales,Waltheria brachypetala,Turcz.,1995,TRUE,,AL;BA;CE;MG;PB;PE;PI;RN,Caatinga;Cerrado,Arbusto,Terrícola,com DNA,FALSE,1,3,,25771,
-angiospermas,Malvaceae,Malvales,Waltheria bracteosa,A.St.-Hil. & Naudin,1842,TRUE,,BA;CE;GO;MA;MG;MT;PB;PE;PI;RN;TO,Caatinga;Cerrado,Erva,Terrícola,com DNA,FALSE,0,1,,9273,
 angiospermas,Malvaceae,Malvales,Waltheria capitata,Vell.,1825,TRUE,,ES;RJ,Mata Atlântica,Arbusto,Rupícola;Terrícola,com DNA,FALSE,0,1,,636700,DNA só sob sinônimo da Flora e Funga (Waltheria glazioviana)
 angiospermas,Malvaceae,Malvales,Waltheria carpinifolia,A.St.-Hil. & Naudin,1995,TRUE,,MG;PR;RS;SC;SP,Cerrado;Mata Atlântica,Arbusto,Terrícola,sem DNA,FALSE,0,0,0,32897,
 angiospermas,Malvaceae,Malvales,Waltheria cinerascens,A.St.-Hil.,,TRUE,,AL;BA;MG;PE;PI;SE,Caatinga;Cerrado;Mata Atlântica,Arbusto,Terrícola,com DNA,FALSE,0,7,,25772,"DNA só sob outra combinação ou grafia do mesmo epíteto, ou nome infraespecífico (Waltheria cinerescens)"
@@ -19685,12 +19696,10 @@ angiospermas,Malvaceae,Malvales,Waltheria hatschbachii,J.G. Saunders,2021,TRUE,,
 angiospermas,Malvaceae,Malvales,Waltheria hoehnei,J.G. Saunders,2021,TRUE,,MT,Cerrado,Arbusto,Terrícola,sem DNA,FALSE,0,0,0,623283,
 angiospermas,Malvaceae,Malvales,Waltheria indica,L.,1995,FALSE,,AC;AL;AM;AP;BA;CE;DF;ES;GO;MA;MG;MS;MT;PA;PB;PE;PI;PR;RJ;RN;RO;RR;RS;SC;SE;SP;TO,Amazônia;Caatinga;Cerrado;Mata Atlântica;Pampa;Pantanal,Erva;Subarbusto,Terrícola,com DNA,FALSE,24,61,,136634,
 angiospermas,Malvaceae,Malvales,Waltheria involucrata,Benth.,1995,FALSE,,AC;AM;RO;RR,Amazônia,Arbusto,Terrícola,sem DNA,FALSE,0,0,0,85056,nomes alternativos buscados: Sitella involucrata
-angiospermas,Malvaceae,Malvales,Waltheria macropoda,Turcz.,1995,TRUE,,BA;CE;MG;PI,Caatinga;Cerrado,Erva,Terrícola,com DNA,FALSE,0,1,,9280,
 angiospermas,Malvaceae,Malvales,Waltheria marielleae,T.S. Coutinho & M. Alves,2022,TRUE,,AL;PE,Caatinga;Mata Atlântica,Arbusto;Erva,Terrícola,com DNA,FALSE,0,3,,623811,
 angiospermas,Malvaceae,Malvales,Waltheria maritima,A.St.-Hil.,1825,TRUE,,ES;RJ,Mata Atlântica,Subarbusto,Terrícola,sem DNA,FALSE,0,0,0,9281,"nomes alternativos buscados: Waltheria aspera, Waltheria scabra"
 angiospermas,Malvaceae,Malvales,Waltheria martii,Colla,1833,FALSE,,AL;AM;BA;CE;ES;GO;MA;MG;MS;MT;PA;PB;PE;PI;SE,Amazônia;Caatinga;Cerrado;Mata Atlântica,Arbusto,Terrícola,com DNA,FALSE,0,1,,623679,
 angiospermas,Malvaceae,Malvales,Waltheria matogrossensis,J.G.Saunders,2021,TRUE,,MS;MT,Cerrado,Arbusto,Terrícola,sem DNA,FALSE,0,0,0,32903,
-angiospermas,Malvaceae,Malvales,Waltheria operculata,Rose,1995,FALSE,,AL;BA;CE;GO;MA;MS;MT;PB;PE;RN;SE,Caatinga;Cerrado;Pantanal,Erva,Terrícola,com DNA,FALSE,0,1,,25773,
 angiospermas,Malvaceae,Malvales,Waltheria petiolata,K.Schum.,1886,TRUE,,RJ,Mata Atlântica,Subarbusto,Terrícola,sem DNA,FALSE,0,0,0,9282,
 angiospermas,Malvaceae,Malvales,Waltheria polyantha,K.Schum.,1886,TRUE,CR,MG,Cerrado,Arbusto,Terrícola,com DNA,FALSE,0,1,,105520,
 angiospermas,Malvaceae,Malvales,Waltheria rotundifolia,Schrank,1826,FALSE,,AL;BA;CE;PB;PE;PI;RN;SE,Caatinga;Mata Atlântica,Subarbusto,Terrícola,com DNA,FALSE,1,4,,25774,
@@ -21274,7 +21283,7 @@ angiospermas,Melastomataceae,Myrtales,Pleroma floribundum,(Cogn.) P.J.F.Guim.&Mi
 angiospermas,Melastomataceae,Myrtales,Pleroma fontanae,"F.S.Mey., L.Kollmann & R.Goldenb.",2018,TRUE,,ES,Mata Atlântica,Arbusto,Rupícola,sem DNA,FALSE,0,0,0,608351,o gênero tem 1.466 registros no GenBank
 angiospermas,Melastomataceae,Myrtales,Pleroma formosum,(Cogn.) P.J.F.Guim. & Michelang.,1885,TRUE,,MG,Cerrado,Arbusto,Terrícola,sem DNA,FALSE,0,0,0,606919,nomes alternativos buscados: Tibouchina formosa; o gênero tem 1.466 registros no GenBank
 angiospermas,Melastomataceae,Myrtales,Pleroma fornograndense,"F.S.Mey., R.Goldenb. & L.Kollmann",2018,TRUE,,ES,Mata Atlântica,Arbusto,Rupícola,sem DNA,FALSE,0,0,0,608352,o gênero tem 1.466 registros no GenBank
-angiospermas,Melastomataceae,Myrtales,Pleroma fothergillii,(Schrank et Mart. ex DC.) Triana,1828,TRUE,,ES;MG;RJ;SP,Mata Atlântica,Arbusto,Terrícola,com DNA,FALSE,0,12,,603030,"DNA só sob outra combinação ou grafia do mesmo epíteto, ou nome infraespecífico ()"
+angiospermas,Melastomataceae,Myrtales,Pleroma fothergillii,(Schrank et Mart. ex DC.) Triana,1828,TRUE,,ES;MG;RJ;SP,Mata Atlântica,Arbusto,Terrícola,com DNA,FALSE,0,12,,603030,"DNA só sob sinônimo da Flora e Funga (Lasiandra fothergillae, Lasiandra mucorifera, Rhynchanthera fothergillae, Tibouchina fothergillae)"
 angiospermas,Melastomataceae,Myrtales,Pleroma foveolatum,(Naudin) Triana,1850,TRUE,,MG;RJ;SP,Mata Atlântica,Arbusto,Terrícola,com DNA,FALSE,0,4,,603031,
 angiospermas,Melastomataceae,Myrtales,Pleroma fragae,L.Kollmann & R.Goldenb.,2016,TRUE,CR,ES,Mata Atlântica,Árvore,Rupícola,sem DNA,FALSE,0,0,0,604184,o gênero tem 1.466 registros no GenBank
 angiospermas,Melastomataceae,Myrtales,Pleroma francavillanum,(Cogn.) P.J.F.Guim. & Michelang.,1885,TRUE,,BA,Mata Atlântica,Árvore,Terrícola,sem DNA,FALSE,0,0,0,606920,"nomes alternativos buscados: Tibouchina francavillana, Tibouchina setulosa; o gênero tem 1.466 registros no GenBank"
@@ -22018,7 +22027,7 @@ angiospermas,Myristicaceae,Magnoliales,Iryanthera obovata,Ducke,1936,FALSE,,AM,A
 angiospermas,Myristicaceae,Magnoliales,Iryanthera olacoides,A.C.Sm.,1938,FALSE,,AC;AM;RO,Amazônia,Árvore,Terrícola,sem DNA,FALSE,0,0,0,85835,nomes alternativos buscados: Dialyanthera olacoides
 angiospermas,Myristicaceae,Magnoliales,Iryanthera paradoxa,(Schwacke) Warb.,1897,FALSE,,AC;AM;MT;PA;RO,Amazônia,Árvore,Terrícola,sem DNA,FALSE,0,0,0,23949,"nomes alternativos buscados: Iryanthera longiflora, Myristica paradoxa"
 angiospermas,Myristicaceae,Magnoliales,Iryanthera paraensis,Huber,1909,FALSE,,AC;AM;AP;MT;PA;RO;RR,Amazônia,Árvore,Terrícola,sem DNA,FALSE,0,0,0,111270,"nomes alternativos buscados: Iryanthera elongata, Iryanthera sessilis"
-angiospermas,Myristicaceae,Magnoliales,Iryanthera polyneura,Ducke,1936,FALSE,,AM;PA,Amazônia,Árvore,Terrícola,sem DNA,FALSE,0,0,0,85838,
+angiospermas,Myristicaceae,Magnoliales,Iryanthera polyneura,Ducke,1936,FALSE,,AM;PA,Amazônia,Árvore,Terrícola,sem DNA,FALSE,0,0,0,85838,o nome aparece em 3 registro(s) do GenBank fora do campo Organism (em geral como hospedeiro)
 angiospermas,Myristicaceae,Magnoliales,Iryanthera sagotiana,(Benth.) Warb.,1897,FALSE,,AM;AP;PA;RO,Amazônia,Árvore,Terrícola,com DNA,FALSE,6,27,,85839,
 angiospermas,Myristicaceae,Magnoliales,Iryanthera tessmannii,Markgr.,1928,FALSE,,AC;AM;AP;MT;PA;RO,Amazônia,Arbusto;Árvore,Terrícola,sem DNA,FALSE,0,0,0,23950,nomes alternativos buscados: Iryanthera microcarpa
 angiospermas,Myristicaceae,Magnoliales,Iryanthera tricornis,Ducke,1932,FALSE,,AC;AM;RO,Amazônia,Árvore,Terrícola,sem DNA,FALSE,0,0,0,23951,
@@ -22472,7 +22481,7 @@ angiospermas,Myrtaceae,Myrtales,Eugenia serraegrandis,Sobral,2012,TRUE,,BA,Mata 
 angiospermas,Myrtaceae,Myrtales,Eugenia sessilifolia,DC.,1828,TRUE,CR,BA,Mata Atlântica,Árvore,Terrícola,sem DNA,FALSE,0,0,0,10531,"nomes alternativos buscados: Eugenia amplectens, Stenocalyx sessilifolius; o gênero tem 4.068 registros no GenBank; 2 registro(s) do gênero coletados no Brasil sem identificação até espécie no BOLD"
 angiospermas,Myrtaceae,Myrtales,Eugenia sobraliana,Giaretta & Fraga,2014,TRUE,EN,ES,Mata Atlântica,Árvore,Terrícola,sem DNA,FALSE,0,0,0,130510,o gênero tem 4.068 registros no GenBank; 2 registro(s) do gênero coletados no Brasil sem identificação até espécie no BOLD
 angiospermas,Myrtaceae,Myrtales,Eugenia solimoensis,O.Berg,1857,,,AC;AM;PA,Amazônia,Árvore,Terrícola,sem DNA,FALSE,0,0,0,36981,o gênero tem 4.068 registros no GenBank; 2 registro(s) do gênero coletados no Brasil sem identificação até espécie no BOLD
-angiospermas,Myrtaceae,Myrtales,Eugenia sonderiana,O.Berg,1857,TRUE,,BA;CE;GO;MG;PR;SP,Caatinga;Cerrado;Mata Atlântica,Arbusto;Árvore,Terrícola,sem DNA,TRUE,0,0,1,10532,"o gênero tem 4.068 registros no GenBank; só dados brutos: 1 registro(s) de leituras no SRA, nenhuma sequência montada no BOLD ou no GenBank; 2 registro(s) do gênero coletados no Brasil sem identificação até espécie no BOLD"
+angiospermas,Myrtaceae,Myrtales,Eugenia sonderiana,O.Berg,1857,TRUE,,BA;CE;GO;MG;PR;SP,Caatinga;Cerrado;Mata Atlântica,Arbusto;Árvore,Terrícola,com DNA,FALSE,0,1,,10532,
 angiospermas,Myrtaceae,Myrtales,Eugenia soteriana,Giaretta & Valdemarin,2019,TRUE,,BA;ES,Mata Atlântica,Arbusto;Árvore,,sem DNA,FALSE,0,0,0,609916,o gênero tem 4.068 registros no GenBank; 2 registro(s) do gênero coletados no Brasil sem identificação até espécie no BOLD
 angiospermas,Myrtaceae,Myrtales,Eugenia sparsa,S.Moore,1895,TRUE,,GO;MS;MT;TO,Cerrado;Pantanal,Arbusto;Árvore,Terrícola,com DNA,FALSE,0,4,,36982,
 angiospermas,Myrtaceae,Myrtales,Eugenia speciosa,Cambess.,2003,FALSE,,ES;MG;PR;RJ;RS;SC;SP,Mata Atlântica;Pampa,Árvore,Terrícola,com DNA,FALSE,2,15,,10533,
@@ -23853,7 +23862,7 @@ angiospermas,Orchidaceae,Asparagales,Bipinnula biplumata,(L.f.) Rchb.f.,1883,FAL
 angiospermas,Orchidaceae,Asparagales,Bipinnula gibertii,Rchb.f.,1876,FALSE,,RS,Mata Atlântica;Pampa,Erva,Terrícola,sem DNA,FALSE,0,0,0,132657,nomes alternativos buscados: Bipinnula giberti
 angiospermas,Orchidaceae,Asparagales,Bipinnula montana,Arechav.,1899,FALSE,,RS,Pampa,Erva,Terrícola,com DNA,FALSE,5,9,,115769,
 angiospermas,Orchidaceae,Asparagales,Bipinnula penicillata,(Rchb.f.) Cisternas & Salazar,2012,FALSE,EN,PR;RS,Mata Atlântica;Pampa,Erva,Terrícola,com DNA,FALSE,5,9,,132650,
-angiospermas,Orchidaceae,Asparagales,Bletia catenulata,Ruiz & Pav.,1798,FALSE,,BA;DF;GO;MG;MT;PI;RJ;SP;TO,Amazônia;Cerrado;Mata Atlântica,Erva,Terrícola,com DNA,FALSE,6,18,,19979,
+angiospermas,Orchidaceae,Asparagales,Bletia catenulata,Ruiz & Pav.,1798,FALSE,,BA;DF;GO;MG;MT;PI;RJ;SP;TO,Amazônia;Cerrado;Mata Atlântica,Erva,Terrícola,com DNA,FALSE,6,19,,19979,
 angiospermas,Orchidaceae,Asparagales,Brachionidium restrepioides,(Hoehne) Pabst,1919,TRUE,VU,BA;MG;SC;SP,Mata Atlântica,Erva,Epífita;Rupícola,com DNA,FALSE,0,5,,11212,
 angiospermas,Orchidaceae,Asparagales,Brachystele arechavaletae,(Kraenzl.) Schltr.,1920,FALSE,,RS,Pampa,Erva,Terrícola,sem DNA,FALSE,0,0,0,115929,"nomes alternativos buscados: Diskyphogyne arechavaletae, Spiranthes arechavaletae"
 angiospermas,Orchidaceae,Asparagales,Brachystele bicrinita,Szlach.,1996,TRUE,,SC,Mata Atlântica,Erva,Terrícola,sem DNA,FALSE,0,0,0,37232,"o WCVP trata como sinônimo de Brachystele subfiliformis, aceita na Flora e Funga: os nomes do WCVP não foram buscados; nenhum dos nomes está na taxonomia do NCBI"
@@ -24024,9 +24033,9 @@ angiospermas,Orchidaceae,Asparagales,Catasetum gardneri,Schltr.,1914,TRUE,,AL;BA
 angiospermas,Orchidaceae,Asparagales,Catasetum garnettianum,Rolfe,1888,TRUE,,AM,Amazônia,Erva,Epífita,sem DNA,FALSE,0,0,0,600095,nomes alternativos buscados: Catasetum garnetianum; nome não encontrado no WCVP (só os sinônimos da Flora e Funga foram buscados)
 angiospermas,Orchidaceae,Asparagales,Catasetum gladiatorium,K.G.Lacerda,1998,TRUE,,GO;MT,Cerrado,Erva,Epífita,com DNA,FALSE,0,6,,37323,
 angiospermas,Orchidaceae,Asparagales,Catasetum gnomus,L.Linden & Rchb.f.,1873,TRUE,,AM;PA;RO,Amazônia,Erva,Epífita,com DNA,FALSE,0,5,,20004,
-angiospermas,Orchidaceae,Asparagales,Catasetum hookeri,Lindl.,1824,TRUE,,BA;ES;MG;RJ;SE;SP,Caatinga;Mata Atlântica,Erva,Epífita,sem DNA,FALSE,0,0,0,11319,"nomes alternativos buscados: Catasetum imschootianum, Catasetum milleri, Catasetum triste"
+angiospermas,Orchidaceae,Asparagales,Catasetum hookeri,Lindl.,1824,TRUE,,BA;ES;MG;RJ;SE;SP,Caatinga;Mata Atlântica,Erva,Epífita,sem DNA,FALSE,0,0,0,11319,"nomes alternativos buscados: Catasetum imschootianum, Catasetum milleri, Catasetum triste; o nome aparece em 4 registro(s) do GenBank fora do campo Organism (em geral como hospedeiro)"
 angiospermas,Orchidaceae,Asparagales,Catasetum hopkinsonianum,G.F.Carr & V.P.Castro,2008,TRUE,,MT;RO,Amazônia,Erva,Epífita,com DNA,FALSE,0,5,,37326,
-angiospermas,Orchidaceae,Asparagales,Catasetum incurvum,Klotzsch,1854,FALSE,,PA,Amazônia,Erva,Epífita,sem DNA,FALSE,0,0,0,37327,"nomes alternativos buscados: Catasetum cruciatum, Catasetum saccatum var. incurvum, Catasetum stupendum; o nome aparece em 4 registro(s) do GenBank fora do campo Organism (em geral como hospedeiro)"
+angiospermas,Orchidaceae,Asparagales,Catasetum incurvum,Klotzsch,1854,FALSE,,PA,Amazônia,Erva,Epífita,sem DNA,FALSE,0,0,0,37327,"nomes alternativos buscados: Catasetum cruciatum, Catasetum saccatum var. incurvum, Catasetum stupendum"
 angiospermas,Orchidaceae,Asparagales,Catasetum ivaneae,Benelli,2016,TRUE,,AM,Amazônia,Erva,Epífita,sem DNA,FALSE,0,0,0,603631,
 angiospermas,Orchidaceae,Asparagales,Catasetum joaquinianum,Campacci & G.F.Carr,2011,TRUE,,MG,Mata Atlântica,Erva,Epífita,sem DNA,FALSE,0,0,0,132544,nome não encontrado no WCVP (só os sinônimos da Flora e Funga foram buscados); nenhum dos nomes está na taxonomia do NCBI
 angiospermas,Orchidaceae,Asparagales,Catasetum juruenense,Hoehne,1915,TRUE,,AC;MT;PA;RO,Amazônia;Cerrado,Erva,Epífita,com DNA,FALSE,1,5,,37329,
@@ -24077,8 +24086,8 @@ angiospermas,Orchidaceae,Asparagales,Catasetum sophiae,"Valsko, Krahl & Benelli"
 angiospermas,Orchidaceae,Asparagales,Catasetum spitzii,Hoehne,1941,FALSE,,DF;GO;MT;RO,Amazônia;Cerrado,Erva,Epífita,com DNA,FALSE,0,7,,31784,
 angiospermas,Orchidaceae,Asparagales,Catasetum teixeiranum,Campacci & J.B.F.Silva,2008,TRUE,,AM,Amazônia,Erva,Epífita,sem DNA,FALSE,0,0,0,132506,
 angiospermas,Orchidaceae,Asparagales,Catasetum telespirense,Benelli &Soares-Lopes,2015,TRUE,,MT;PA,Amazônia,Erva,Epífita,sem DNA,FALSE,0,0,0,603621,
-angiospermas,Orchidaceae,Asparagales,Catasetum tenebrosum,Kraenzl.,1910,FALSE,,AM;PA,Amazônia,Erva,Epífita,sem DNA,FALSE,0,0,0,37373,nomes alternativos buscados: Catasetum tenebrosum f. smaragdinum
-angiospermas,Orchidaceae,Asparagales,Catasetum tigrinum,Rchb.f.,1881,TRUE,,AM;MT;PA,Amazônia,Erva,Epífita,sem DNA,FALSE,0,0,0,37374,"nomes alternativos buscados: Catasetum georgii, Catasetum hoehnei; o nome aparece em 4 registro(s) do GenBank fora do campo Organism (em geral como hospedeiro)"
+angiospermas,Orchidaceae,Asparagales,Catasetum tenebrosum,Kraenzl.,1910,FALSE,,AM;PA,Amazônia,Erva,Epífita,sem DNA,FALSE,0,0,0,37373,nomes alternativos buscados: Catasetum tenebrosum f. smaragdinum; o nome aparece em 4 registro(s) do GenBank fora do campo Organism (em geral como hospedeiro)
+angiospermas,Orchidaceae,Asparagales,Catasetum tigrinum,Rchb.f.,1881,TRUE,,AM;MT;PA,Amazônia,Erva,Epífita,sem DNA,FALSE,0,0,0,37374,"nomes alternativos buscados: Catasetum georgii, Catasetum hoehnei"
 angiospermas,Orchidaceae,Asparagales,Catasetum tomasellii,Campacci & J.B.F.Silva,2016,TRUE,,PA,Amazônia,Erva,Epífita,sem DNA,FALSE,0,0,0,606202,
 angiospermas,Orchidaceae,Asparagales,Catasetum triodon,Rchb.f.,1857,TRUE,,PR;SC;SP,Mata Atlântica,Erva,Epífita,sem DNA,FALSE,0,0,0,11326,nomes alternativos buscados: Catasetum monodon
 angiospermas,Orchidaceae,Asparagales,Catasetum uncatum,Rolfe,1895,TRUE,,AL;BA;PE;SE,Mata Atlântica,Erva,Epífita,com DNA,FALSE,0,5,,11328,
@@ -24141,10 +24150,10 @@ angiospermas,Orchidaceae,Asparagales,Cattleya labiata,Lindl.,1824,TRUE,VU,AL;BA;
 angiospermas,Orchidaceae,Asparagales,Cattleya lawrenceana,Rchb.f.,1885,FALSE,,RR,Amazônia,Erva,Epífita,com DNA,FALSE,2,15,,37380,
 angiospermas,Orchidaceae,Asparagales,Cattleya liliputana,(Pabst) Van den Berg,2008,TRUE,,MG,Cerrado,Erva,Rupícola;Terrícola,com DNA,FALSE,0,4,,65189,
 angiospermas,Orchidaceae,Asparagales,Cattleya lobata,Lindl.,1848,TRUE,CR,RJ,Mata Atlântica,Erva,Rupícola,com DNA,FALSE,0,6,,65191,
-angiospermas,Orchidaceae,Asparagales,Cattleya locatellii,(F.E.L.Miranda) Van den Berg,2016,TRUE,,MG,Mata Atlântica,Erva,Rupícola,sem DNA,FALSE,0,0,0,583356,nomes alternativos buscados: Hoffmannseggella locatellii; nenhum dos nomes está na taxonomia do NCBI; o gênero tem 1.216 registros no GenBank
+angiospermas,Orchidaceae,Asparagales,Cattleya locatellii,(F.E.L.Miranda) Van den Berg,2016,TRUE,,MG,Mata Atlântica,Erva,Rupícola,sem DNA,FALSE,0,0,0,583356,nomes alternativos buscados: Hoffmannseggella locatellii; nenhum dos nomes está na taxonomia do NCBI; o nome aparece em 44 registro(s) do GenBank fora do campo Organism (em geral como hospedeiro); o gênero tem 1.216 registros no GenBank
 angiospermas,Orchidaceae,Asparagales,Cattleya loddigesii,Lindl.,1824,TRUE,,ES;MG;PR;RJ;SP,Cerrado;Mata Atlântica,Erva,Epífita,com DNA,FALSE,2,25,,11341,
 angiospermas,Orchidaceae,Asparagales,Cattleya longipes,(Rchb.f.) Van den Berg,2008,TRUE,,MG,Cerrado,Erva,Rupícola,com DNA,FALSE,1,1,,65195,
-angiospermas,Orchidaceae,Asparagales,Cattleya lourdesiana,(V.P.Castro) Van den Berg,2019,TRUE,,MG,Cerrado,Erva,Rupícola,sem DNA,FALSE,0,0,0,606282,nomes alternativos buscados: Hoffmannseggella lourdesiana; o nome aparece em 44 registro(s) do GenBank fora do campo Organism (em geral como hospedeiro); o gênero tem 1.216 registros no GenBank
+angiospermas,Orchidaceae,Asparagales,Cattleya lourdesiana,(V.P.Castro) Van den Berg,2019,TRUE,,MG,Cerrado,Erva,Rupícola,sem DNA,FALSE,0,0,0,606282,nomes alternativos buscados: Hoffmannseggella lourdesiana; o gênero tem 1.216 registros no GenBank
 angiospermas,Orchidaceae,Asparagales,Cattleya luetzelburgii,Van den Berg,2008,TRUE,,BA,,Erva,Rupícola,com DNA,FALSE,0,7,,65196,
 angiospermas,Orchidaceae,Asparagales,Cattleya lundii,(Rchb.f. & Warm.) Van den Berg,2008,TRUE,,DF;GO;MG;PR;SP,Cerrado;Mata Atlântica,Erva,Epífita,com DNA,FALSE,1,14,,65197,
 angiospermas,Orchidaceae,Asparagales,Cattleya luteola,Lindl.,1853,FALSE,,AC;AM;PA;RO,Amazônia,Erva,Epífita,com DNA,FALSE,1,15,,37383,
@@ -24172,7 +24181,7 @@ angiospermas,Orchidaceae,Asparagales,Cattleya pygmaea,(Pabst) Van den Berg,2008,
 angiospermas,Orchidaceae,Asparagales,Cattleya reginae,(Pabst) Van den Berg,2008,TRUE,,,Cerrado,Erva,Rupícola,com DNA,FALSE,0,1,,65250,
 angiospermas,Orchidaceae,Asparagales,Cattleya rodriguesii,(Rosim) Van den Berg,2022,TRUE,,MG,Cerrado,Erva,Rupícola,sem DNA,FALSE,0,0,0,636097,"nomes alternativos buscados: Hoffmannseggella rodriguesii, Hoffmannseggella uniaoensis; nenhum dos nomes está na taxonomia do NCBI; o gênero tem 1.216 registros no GenBank"
 angiospermas,Orchidaceae,Asparagales,Cattleya rupestris,(Lindl.) Van den Berg,2008,TRUE,,MG,Cerrado,Erva,Rupícola,com DNA,FALSE,4,5,,65254,
-angiospermas,Orchidaceae,Asparagales,Cattleya schilleriana,Rchb.f.,1857,TRUE,EN,BA;ES;RJ,Mata Atlântica,Erva,Epífita,com DNA,FALSE,0,12,,11343,
+angiospermas,Orchidaceae,Asparagales,Cattleya schilleriana,Rchb.f.,1857,TRUE,EN,BA;ES;RJ,Mata Atlântica,Erva,Epífita,com DNA,FALSE,0,13,,11343,
 angiospermas,Orchidaceae,Asparagales,Cattleya sincorana,(Schltr.) Van den Berg,2008,TRUE,EN,BA,Caatinga,Erva,Epífita;Rupícola,com DNA,FALSE,0,15,,65261,
 angiospermas,Orchidaceae,Asparagales,Cattleya tenebrosa,(Gower) A.A.Chadwick,2006,TRUE,EN,BA;ES,Mata Atlântica,Erva,Epífita,com DNA,FALSE,1,7,,65271,
 angiospermas,Orchidaceae,Asparagales,Cattleya tenuis,Campacci & Vedovello,2003,TRUE,EN,BA,Caatinga;Cerrado,Erva,Epífita;Rupícola,com DNA,FALSE,0,11,,20011,
@@ -24331,9 +24340,9 @@ angiospermas,Orchidaceae,Asparagales,Cyrtopodium flavum,Link & Otto ex Rchb.f.,1
 angiospermas,Orchidaceae,Asparagales,Cyrtopodium fowliei,L.C.Menezes,1995,FALSE,,BA;DF;GO;MG;MS;MT;RR;SP;TO,Amazônia;Cerrado,Erva,Terrícola,sem DNA,FALSE,0,0,0,31822,"nomes alternativos buscados: Cyrtopodium poecilum f. minor, Cyrtopodium poecilum var. crispum"
 angiospermas,Orchidaceae,Asparagales,Cyrtopodium gigas,(Vell.) Hoehne,1942,TRUE,,BA;ES;PR;RJ;SC;SP,Mata Atlântica,Erva,Epífita,com DNA,FALSE,0,1,,11455,
 angiospermas,Orchidaceae,Asparagales,Cyrtopodium glutiniferum,Raddi,1823,TRUE,,BA;ES;MG;RJ,Mata Atlântica,Erva,Rupícola;Terrícola,com DNA,FALSE,0,3,,11456,
-angiospermas,Orchidaceae,Asparagales,Cyrtopodium hatschbachii,Pabst,1978,FALSE,EN,GO;MG;MS;SP,Cerrado,Erva,Terrícola,sem DNA,FALSE,0,0,0,11445,nomes alternativos buscados: Cyrtopodium bradei
+angiospermas,Orchidaceae,Asparagales,Cyrtopodium hatschbachii,Pabst,1978,FALSE,EN,GO;MG;MS;SP,Cerrado,Erva,Terrícola,sem DNA,FALSE,0,0,0,11445,nomes alternativos buscados: Cyrtopodium bradei; o nome aparece em 1 registro(s) do GenBank fora do campo Organism (em geral como hospedeiro)
 angiospermas,Orchidaceae,Asparagales,Cyrtopodium holstii,L.C.Menezes,1993,TRUE,,AL;BA;CE;ES;MA;MG;PB;PE;RN;SE,Caatinga;Cerrado;Mata Atlântica,Erva,Rupícola;Terrícola,com DNA,FALSE,0,4,,11446,
-angiospermas,Orchidaceae,Asparagales,Cyrtopodium intermedium,Brade,1939,TRUE,,MG;RJ,Mata Atlântica,Erva,Rupícola,sem DNA,FALSE,0,0,0,11447,nome não encontrado no WCVP (só os sinônimos da Flora e Funga foram buscados); nenhum dos nomes está na taxonomia do NCBI; o nome aparece em 1 registro(s) do GenBank fora do campo Organism (em geral como hospedeiro)
+angiospermas,Orchidaceae,Asparagales,Cyrtopodium intermedium,Brade,1939,TRUE,,MG;RJ,Mata Atlântica,Erva,Rupícola,sem DNA,FALSE,0,0,0,11447,nome não encontrado no WCVP (só os sinônimos da Flora e Funga foram buscados); nenhum dos nomes está na taxonomia do NCBI
 angiospermas,Orchidaceae,Asparagales,Cyrtopodium kleinii,J.A.N.Batista & Bianchetti,2005,FALSE,,MG;PR;SC,Mata Atlântica,Erva,Terrícola,sem DNA,FALSE,0,0,0,11448,
 angiospermas,Orchidaceae,Asparagales,Cyrtopodium lamellaticallosum,J.A.N.Bat. & Bianch.,2004,TRUE,CR,MG;PR,Cerrado;Mata Atlântica,Erva,Terrícola,sem DNA,FALSE,0,0,0,31824,
 angiospermas,Orchidaceae,Asparagales,Cyrtopodium latifolium,Bianch. & J.A.N.Bat.,2000,FALSE,CR,DF;MT,Cerrado,Erva,Terrícola,sem DNA,FALSE,0,0,0,31825,nenhum dos nomes está na taxonomia do NCBI
@@ -24469,15 +24478,15 @@ angiospermas,Orchidaceae,Asparagales,Epidendrum amazonicoriifolium,Hágsater,200
 angiospermas,Orchidaceae,Asparagales,Epidendrum amblostomoides,Hoehne,1938,TRUE,,DF;GO;MA;MG;MS;MT;PA;RO;TO,Amazônia;Cerrado,Erva,Epífita,sem DNA,FALSE,0,0,0,20042,nomes alternativos buscados: Amblostoma amblostomoides; o gênero tem 2.532 registros no GenBank
 angiospermas,Orchidaceae,Asparagales,Epidendrum ammophilum,Barb.Rodr.,1882,TRUE,EN,RJ,Mata Atlântica,Erva,Epífita;Rupícola;Terrícola,sem DNA,FALSE,0,0,0,11520,o gênero tem 2.532 registros no GenBank
 angiospermas,Orchidaceae,Asparagales,Epidendrum anatipedium,L.M.Sánchez & Hágsater,1993,TRUE,,CE;PE,Mata Atlântica,Erva,Epífita,com DNA,FALSE,0,16,,11521,
-angiospermas,Orchidaceae,Asparagales,Epidendrum anceps,Jacq.,1763,FALSE,,AC;AM;AP;BA;CE;DF;ES;GO;MA;MG;MS;MT;PA;PE;PR;RJ;RR;RS;SC;SP,Amazônia;Cerrado;Mata Atlântica,Erva,Epífita,com DNA,FALSE,1,3,,20043,
+angiospermas,Orchidaceae,Asparagales,Epidendrum anceps,Jacq.,1763,FALSE,,AC;AM;AP;BA;CE;DF;ES;GO;MA;MG;MS;MT;PA;PE;PR;RJ;RR;RS;SC;SP,Amazônia;Cerrado;Mata Atlântica,Erva,Epífita,com DNA,FALSE,1,5,,20043,
 angiospermas,Orchidaceae,Asparagales,Epidendrum apuahuense,Mansf.,1930,FALSE,,AM,Amazônia,Erva,Epífita,sem DNA,FALSE,0,0,0,66004,"nomes alternativos buscados: Encyclia apuahuensis, Prosthechea apuahuensis; o gênero tem 2.532 registros no GenBank"
 angiospermas,Orchidaceae,Asparagales,Epidendrum armeniacum,Lindl.,1836,FALSE,,BA;CE;ES;MG;PE;PR;RJ;RS;SC;SP,Mata Atlântica,Erva,Epífita,com DNA,FALSE,2,11,,11522,
-angiospermas,Orchidaceae,Asparagales,Epidendrum avicula,Lindl.,1841,FALSE,,AL;BA;CE;DF;ES;GO;MG;MS;PB;PE;PR;RJ;RS;SC;SP,Cerrado;Mata Atlântica,Erva,Epífita,com DNA,FALSE,2,5,,11523,
-angiospermas,Orchidaceae,Asparagales,Epidendrum bahiense,Rchb.f.,1859,FALSE,,AM;AP;BA;ES;GO;MT;PA;PE;RJ;RN;RO,Amazônia;Mata Atlântica,Erva,Epífita,sem DNA,FALSE,0,0,0,20045,"nomes alternativos buscados: Epidendrum belmontense, Epidendrum krukoffii, Epidendrum minus, Epidendrum nocturnum var. minor, Epidendrum nocturnum var. minus; o WCVP trata como sinônimo de Epidendrum nocturnum, aceita na Flora e Funga: os nomes do WCVP não foram buscados; o gênero tem 2.532 registros no GenBank"
+angiospermas,Orchidaceae,Asparagales,Epidendrum avicula,Lindl.,1841,FALSE,,AL;BA;CE;DF;ES;GO;MG;MS;PB;PE;PR;RJ;RS;SC;SP,Cerrado;Mata Atlântica,Erva,Epífita,com DNA,FALSE,2,6,,11523,
+angiospermas,Orchidaceae,Asparagales,Epidendrum bahiense,Rchb.f.,1859,FALSE,,AM;AP;BA;ES;GO;MT;PA;PE;RJ;RN;RO,Amazônia;Mata Atlântica,Erva,Epífita,com DNA,FALSE,0,1,,20045,"DNA só sob sinônimo da Flora e Funga (Epidendrum belmontense, Epidendrum krukoffii, Epidendrum minus, Epidendrum nocturnum var. minor, Epidendrum nocturnum var. minus)"
 angiospermas,Orchidaceae,Asparagales,Epidendrum betimianum,Barb.Rodr.,1975,TRUE,,MG,Cerrado,Erva,Epífita,sem DNA,FALSE,0,0,0,31860,o gênero tem 2.532 registros no GenBank
 angiospermas,Orchidaceae,Asparagales,Epidendrum biforatum,Lindl.,1844,TRUE,,MG;RJ,Cerrado,Erva,Epífita,sem DNA,FALSE,0,0,0,37555,o gênero tem 2.532 registros no GenBank
 angiospermas,Orchidaceae,Asparagales,Epidendrum bothryanthum,"M.R.Miranda, F.J. Jesus, G. Chiron & Hágsater",2015,TRUE,,SP,Mata Atlântica,Erva,Epífita,sem DNA,FALSE,0,0,0,582474,o gênero tem 2.532 registros no GenBank
-angiospermas,Orchidaceae,Asparagales,Epidendrum calanthum,Rchb.f. & Warsz.,1854,FALSE,,AM;RR,Amazônia,Erva,Epífita;Rupícola;Terrícola,com DNA,FALSE,0,212,,37556,
+angiospermas,Orchidaceae,Asparagales,Epidendrum calanthum,Rchb.f. & Warsz.,1854,FALSE,,AM;RR,Amazônia,Erva,Epífita;Rupícola;Terrícola,com DNA,FALSE,0,213,,37556,
 angiospermas,Orchidaceae,Asparagales,Epidendrum caldense,Barb.Rodr.,1882,TRUE,,ES;MG;PR;RJ;RS;SC;SP,Mata Atlântica,Erva,Epífita,sem DNA,FALSE,0,0,0,11525,"nomes alternativos buscados: Epidendrum hatschbachii, Epidendrum paulense; o gênero tem 2.532 registros no GenBank"
 angiospermas,Orchidaceae,Asparagales,Epidendrum calimanianum,V.P.Castro,2008,TRUE,,ES,Mata Atlântica,Erva,Epífita,sem DNA,FALSE,0,0,0,37557,o gênero tem 2.532 registros no GenBank
 angiospermas,Orchidaceae,Asparagales,Epidendrum campestre,Lindl.,1844,TRUE,,ES;GO;MG;MS;MT;SP,Cerrado;Mata Atlântica,Erva,Terrícola,com DNA,FALSE,3,10,,31861,
@@ -24491,24 +24500,24 @@ angiospermas,Orchidaceae,Asparagales,Epidendrum ciliare,L.,1759,FALSE,,AM;AP;CE;
 angiospermas,Orchidaceae,Asparagales,Epidendrum cinnabarinum,Salzm.,1831,TRUE,,AL;BA;PB;PE;RN;SE,Caatinga;Cerrado;Mata Atlântica,Erva,Epífita;Rupícola;Terrícola,com DNA,FALSE,0,29,,11529,
 angiospermas,Orchidaceae,Asparagales,Epidendrum compressum,Griseb.,1864,FALSE,,AM;BA;ES;PA;RR;TO,Amazônia;Mata Atlântica,Erva,Epífita,sem DNA,FALSE,0,0,0,20048,"nomes alternativos buscados: Epidendrum guentherianum, Epidendrum laxum var. mocoanum, Epidendrum macrothyrsus, Epidendrum yatapuense, Minicolumna laxa, Minicolumna yatapuensis; o gênero tem 2.532 registros no GenBank"
 angiospermas,Orchidaceae,Asparagales,Epidendrum cooperianum,Bateman,1867,TRUE,,ES;MG;RJ;SP,Mata Atlântica,Erva,Epífita,sem DNA,FALSE,0,0,0,11530,"nomes alternativos buscados: Epidendrum longispathum, Epidendrum revolutum; o gênero tem 2.532 registros no GenBank"
-angiospermas,Orchidaceae,Asparagales,Epidendrum coronatum,Ruiz & Pav.,1798,FALSE,,AC;AM;BA;CE;ES;GO;MG;MS;MT;PA;PR;RJ;RR;SP,Amazônia;Cerrado;Mata Atlântica,Erva,Epífita,com DNA,FALSE,2,2,,11531,
-angiospermas,Orchidaceae,Asparagales,Epidendrum cristatum,Ruiz & Pav.,1798,FALSE,,AM;BA;ES;MG;MT;PA;PR;RJ;SC;SP,Amazônia;Caatinga;Cerrado;Mata Atlântica,Erva,Epífita;Rupícola;Terrícola,com DNA,FALSE,1,5,,11532,
+angiospermas,Orchidaceae,Asparagales,Epidendrum coronatum,Ruiz & Pav.,1798,FALSE,,AC;AM;BA;CE;ES;GO;MG;MS;MT;PA;PR;RJ;RR;SP,Amazônia;Cerrado;Mata Atlântica,Erva,Epífita,com DNA,FALSE,2,3,,11531,
+angiospermas,Orchidaceae,Asparagales,Epidendrum cristatum,Ruiz & Pav.,1798,FALSE,,AM;BA;ES;MG;MT;PA;PR;RJ;SC;SP,Amazônia;Caatinga;Cerrado;Mata Atlântica,Erva,Epífita;Rupícola;Terrícola,com DNA,FALSE,1,6,,11532,
 angiospermas,Orchidaceae,Asparagales,Epidendrum dendrobioides,Thunb.,1818,FALSE,,BA;DF;ES;GO;MG;MS;MT;PR;RJ;SP;TO,Cerrado;Mata Atlântica,Erva,Aquática;Rupícola;Terrícola,sem DNA,FALSE,0,0,0,11533,"nomes alternativos buscados: Epidendrum aquaticum, Epidendrum carnosum, Epidendrum carnosum var. nutans, Epidendrum durum var. parviflorum, Epidendrum welsii-windischii; o gênero tem 2.532 registros no GenBank"
 angiospermas,Orchidaceae,Asparagales,Epidendrum densiflorum,Hook.,1840,FALSE,,BA;DF;ES;GO;MG;MS;MT;PR;RJ;RS;SC;SP;TO,Amazônia;Cerrado;Mata Atlântica,Erva,Epífita,sem DNA,FALSE,0,0,0,11534,"nomes alternativos buscados: Epidendrum andres-johnsonii, Epidendrum brachythyrsus, Epidendrum dipus, Epidendrum floribundum var. lilacinum, Epidendrum nutans var. dipus, Epidendrum polyanthum var. densiflorum, Epidendrum rubrocinctum, Epidendrum silvae; o gênero tem 2.532 registros no GenBank"
 angiospermas,Orchidaceae,Asparagales,Epidendrum denticulatum,Barb.Rodr.,1882,TRUE,,BA;ES;MG;PR;RJ;RS;SC;SP,Cerrado;Mata Atlântica,Erva,Rupícola;Terrícola,com DNA,FALSE,0,23,,11535,
 angiospermas,Orchidaceae,Asparagales,Epidendrum dentilobum,"Ames, F.T.Hubb. & C.Schweinf.",1935,FALSE,,PA,Amazônia,Erva,Epífita,sem DNA,FALSE,0,0,0,37562,nomes alternativos buscados: Epidendrum begotii; o gênero tem 2.532 registros no GenBank
 angiospermas,Orchidaceae,Asparagales,Epidendrum dichaeoides,Carnevali & G.A.Romero,1992,FALSE,,AM,Amazônia,Erva,Epífita,sem DNA,FALSE,0,0,0,37563,nomes alternativos buscados: Neolehmannia pabstii; o gênero tem 2.532 registros no GenBank
 angiospermas,Orchidaceae,Asparagales,Epidendrum erectum,Brieger & Bicalho,1977,TRUE,,BA;DF;ES;GO;MG;PE,Cerrado;Mata Atlântica,Erva,Rupícola;Terrícola,sem DNA,FALSE,0,0,0,602969,nomes alternativos buscados: Epidendrum strictum; o gênero tem 2.532 registros no GenBank
-angiospermas,Orchidaceae,Asparagales,Epidendrum filicaule,Lindl.,1831,TRUE,,BA;ES;MG;RJ;SP,Mata Atlântica,Erva,Epífita,sem DNA,FALSE,0,0,0,11537,"nomes alternativos buscados: Epidendrum filicaule var. itatiayae, Epidendrum tenue; o gênero tem 2.532 registros no GenBank"
+angiospermas,Orchidaceae,Asparagales,Epidendrum filicaule,Lindl.,1831,TRUE,,BA;ES;MG;RJ;SP,Mata Atlântica,Erva,Epífita,sem DNA,FALSE,0,0,0,11537,"nomes alternativos buscados: Epidendrum filicaule var. itatiayae, Epidendrum tenue; o nome aparece em 2 registro(s) do GenBank fora do campo Organism (em geral como hospedeiro); o gênero tem 2.532 registros no GenBank"
 angiospermas,Orchidaceae,Asparagales,Epidendrum flammeum,E.Pessoa & M.Alves,2012,TRUE,,AL;PB;PE,Caatinga,Erva,Rupícola;Terrícola,com DNA,FALSE,0,14,,128735,
-angiospermas,Orchidaceae,Asparagales,Epidendrum flexuosum,G.Mey.,1818,FALSE,,AC;AL;AM;AP;BA;ES;GO;MA;MG;MS;MT;PA;PB;PE;RJ;RN;RO;RR;TO,Amazônia;Cerrado;Mata Atlântica,Erva,Epífita,com DNA,FALSE,1,5,,37566,
-angiospermas,Orchidaceae,Asparagales,Epidendrum forcipatoides,Hágsater,2001,TRUE,,BA;ES;MG;RJ,Mata Atlântica,Erva,Epífita,sem DNA,FALSE,0,0,0,11538,nomes alternativos buscados: Epidendrum artelirioi; o nome aparece em 2 registro(s) do GenBank fora do campo Organism (em geral como hospedeiro); o gênero tem 2.532 registros no GenBank
+angiospermas,Orchidaceae,Asparagales,Epidendrum flexuosum,G.Mey.,1818,FALSE,,AC;AL;AM;AP;BA;ES;GO;MA;MG;MS;MT;PA;PB;PE;RJ;RN;RO;RR;TO,Amazônia;Cerrado;Mata Atlântica,Erva,Epífita,com DNA,FALSE,1,6,,37566,
+angiospermas,Orchidaceae,Asparagales,Epidendrum forcipatoides,Hágsater,2001,TRUE,,BA;ES;MG;RJ,Mata Atlântica,Erva,Epífita,sem DNA,FALSE,0,0,0,11538,nomes alternativos buscados: Epidendrum artelirioi; o gênero tem 2.532 registros no GenBank
 angiospermas,Orchidaceae,Asparagales,Epidendrum fulgens,Brongn.,1834,TRUE,,PR;RJ;RS;SC;SP,Mata Atlântica,Erva,Rupícola;Terrícola,com DNA,FALSE,1,46,,11539,
 angiospermas,Orchidaceae,Asparagales,Epidendrum garciae,Pabst,1976,TRUE,,BA,Mata Atlântica,Erva,Epífita,com DNA,FALSE,0,8,,11540,
 angiospermas,Orchidaceae,Asparagales,Epidendrum geniculatum,Barb.Rodr.,1882,TRUE,,ES;PR;RJ;SC;SP,Mata Atlântica,Erva,Epífita,sem DNA,FALSE,0,0,0,11541,nomes alternativos buscados: Epidendrum hololeucum; o gênero tem 2.532 registros no GenBank
 angiospermas,Orchidaceae,Asparagales,Epidendrum goebelii,Schltr.,1915,TRUE,,RJ,Mata Atlântica,Erva,Epífita,sem DNA,FALSE,0,0,0,11542,o gênero tem 2.532 registros no GenBank
 angiospermas,Orchidaceae,Asparagales,Epidendrum harrisoniae,Hook.,1833,TRUE,CR,RJ,Mata Atlântica,Erva,Epífita,sem DNA,FALSE,0,0,0,37567,"nomes alternativos buscados: Epidendrum aeridifolium, Epidendrum aeridiforme; o gênero tem 2.532 registros no GenBank"
-angiospermas,Orchidaceae,Asparagales,Epidendrum hassleri,Cogn,1909,FALSE,,AL;BA;ES;GO;MG;MS;PE;PR;RJ;SP,Cerrado;Mata Atlântica,Erva,Epífita,sem DNA,FALSE,0,0,0,135101,"nomes alternativos buscados: Epidendrum noackii, Epidendrum successivum; o gênero tem 2.532 registros no GenBank"
+angiospermas,Orchidaceae,Asparagales,Epidendrum hassleri,Cogn,1909,FALSE,,AL;BA;ES;GO;MG;MS;PE;PR;RJ;SP,Cerrado;Mata Atlântica,Erva,Epífita,com DNA,FALSE,0,1,,135101,
 angiospermas,Orchidaceae,Asparagales,Epidendrum henschenii,Barb.Rodr.,1882,TRUE,EN,MG;PR;RJ;SC;SP,Mata Atlântica,Erva,Epífita,sem DNA,FALSE,0,0,0,11543,nomes alternativos buscados: Epidendrum brevicolle; o gênero tem 2.532 registros no GenBank
 angiospermas,Orchidaceae,Asparagales,Epidendrum holstii,Hágsater & Carnevali Plate,2018,FALSE,,RR,Amazônia,Erva,Rupícola,sem DNA,FALSE,0,0,0,614200,o gênero tem 2.532 registros no GenBank
 angiospermas,Orchidaceae,Asparagales,Epidendrum hombersleyi,Summerh.,1934,FALSE,,AM;PA;RO,Amazônia,Erva,Epífita,sem DNA,FALSE,0,0,0,604706,nomes alternativos buscados: Epidendrum duckei; o gênero tem 2.532 registros no GenBank
@@ -24522,7 +24531,7 @@ angiospermas,Orchidaceae,Asparagales,Epidendrum latilabrum,Lindl.,,TRUE,,BA;ES;M
 angiospermas,Orchidaceae,Asparagales,Epidendrum lindbergii,Rchb.f.,1975,TRUE,,MG;RJ,Cerrado,Erva,Epífita,sem DNA,FALSE,0,0,0,31866,o gênero tem 2.532 registros no GenBank
 angiospermas,Orchidaceae,Asparagales,Epidendrum loefgrenii,Cogn.,1898,TRUE,,SP,Mata Atlântica,Erva,Epífita,sem DNA,FALSE,0,0,0,11550,nomes alternativos buscados: Epidendrum löfgrenii; o gênero tem 2.532 registros no GenBank
 angiospermas,Orchidaceae,Asparagales,Epidendrum longicolle,Lindl.,1838,FALSE,,AM,Amazônia,Erva,Epífita,sem DNA,FALSE,0,0,0,37573,nomes alternativos buscados: Epidendrum dayseae; o gênero tem 2.532 registros no GenBank
-angiospermas,Orchidaceae,Asparagales,Epidendrum macrocarpum,Rich.,1792,FALSE,,AL;AM;AP;BA;MA;MT;PA;PB;PE;RJ;RR,Amazônia;Mata Atlântica,Erva,Epífita,com DNA,FALSE,2,10,,37574,
+angiospermas,Orchidaceae,Asparagales,Epidendrum macrocarpum,Rich.,1792,FALSE,,AL;AM;AP;BA;MA;MT;PA;PB;PE;RJ;RR,Amazônia;Mata Atlântica,Erva,Epífita,com DNA,FALSE,2,11,,37574,
 angiospermas,Orchidaceae,Asparagales,Epidendrum magnicallosum,C.Schweinf.,1943,FALSE,,AM,Amazônia,Erva,Epífita,sem DNA,FALSE,0,0,0,86266,nomes alternativos buscados: Encyclia magnicallosa; o gênero tem 2.532 registros no GenBank
 angiospermas,Orchidaceae,Asparagales,Epidendrum mantiqueranum,Porto & Brade,1938,TRUE,,ES;MG;RJ;SP,Mata Atlântica,Erva,Epífita,sem DNA,FALSE,0,0,0,11552,o gênero tem 2.532 registros no GenBank
 angiospermas,Orchidaceae,Asparagales,Epidendrum martianum,Lindl.,1840,TRUE,,BA;ES;MG;RJ;SP,Cerrado;Mata Atlântica,Erva,Rupícola;Terrícola,com DNA,FALSE,1,17,,11553,
@@ -24533,10 +24542,10 @@ angiospermas,Orchidaceae,Asparagales,Epidendrum miserrimum,Rchb.f.,1855,FALSE,,R
 angiospermas,Orchidaceae,Asparagales,Epidendrum montigena,Ridl. ex Oliv.,1887,FALSE,,RR,Amazônia,Erva,Epífita,sem DNA,FALSE,0,0,0,66250,nome não encontrado no WCVP (só os sinônimos da Flora e Funga foram buscados); nenhum dos nomes está na taxonomia do NCBI; o gênero tem 2.532 registros no GenBank
 angiospermas,Orchidaceae,Asparagales,Epidendrum myrmecophorum,Barb.Rodr.,1891,FALSE,,AM;MT;PA;RR,Amazônia,Erva,Epífita,com DNA,FALSE,0,4,,37582,
 angiospermas,Orchidaceae,Asparagales,Epidendrum niveum,E. Pessoa &M. R. Mirada,2015,TRUE,,SP,Mata Atlântica,Erva,Epífita,sem DNA,FALSE,0,0,0,582473,o gênero tem 2.532 registros no GenBank
-angiospermas,Orchidaceae,Asparagales,Epidendrum nocturnum,Jacq.,1760,FALSE,,,Amazônia;Cerrado;Mata Atlântica,Erva,Epífita;Rupícola,com DNA,FALSE,2,10,,11555,
+angiospermas,Orchidaceae,Asparagales,Epidendrum nocturnum,Jacq.,1760,FALSE,,,Amazônia;Cerrado;Mata Atlântica,Erva,Epífita;Rupícola,com DNA,FALSE,2,11,,11555,
 angiospermas,Orchidaceae,Asparagales,Epidendrum nuriense,Carnevali & Hagsater,1992,FALSE,,PA,,Erva,Epífita,sem DNA,FALSE,0,0,0,605425,"nomes alternativos buscados: Epidendrum queirozianum, Epidendrum yohanii; o gênero tem 2.532 registros no GenBank"
 angiospermas,Orchidaceae,Asparagales,Epidendrum obergiae,A.D.Hawkes,,TRUE,,ES;MG;RJ;SP,Mata Atlântica,Erva,Epífita,sem DNA,FALSE,0,0,0,11557,nomes alternativos buscados: Epidendrum obergii; nome não encontrado no WCVP (só os sinônimos da Flora e Funga foram buscados); o gênero tem 2.532 registros no GenBank
-angiospermas,Orchidaceae,Asparagales,Epidendrum orchidiflorum,(Salzm.) Lindl.,1831,FALSE,,AL;AM;AP;BA;PA;RJ;RR;SE,Amazônia;Caatinga;Cerrado;Mata Atlântica,Erva,Terrícola,com DNA,FALSE,1,3,,11559,
+angiospermas,Orchidaceae,Asparagales,Epidendrum orchidiflorum,(Salzm.) Lindl.,1831,FALSE,,AL;AM;AP;BA;PA;RJ;RR;SE,Amazônia;Caatinga;Cerrado;Mata Atlântica,Erva,Terrícola,com DNA,FALSE,1,4,,11559,
 angiospermas,Orchidaceae,Asparagales,Epidendrum paniculosum,Barb.Rodr.,1877,TRUE,,RJ;SP,Mata Atlântica,Erva,Epífita,sem DNA,FALSE,0,0,0,11560,o gênero tem 2.532 registros no GenBank
 angiospermas,Orchidaceae,Asparagales,Epidendrum parahybunense,Barb.Rodr.,1975,TRUE,,AL;BA;ES;MG;PE;RJ,Mata Atlântica,Erva,Epífita,sem DNA,FALSE,0,0,0,37585,"nomes alternativos buscados: Epidendrum ecostatum, Epidendrum moirianum; o gênero tem 2.532 registros no GenBank"
 angiospermas,Orchidaceae,Asparagales,Epidendrum paranaense,Barb.Rodr.,1882,TRUE,,BA;ES;MG;PR;RJ;SC;SP,Cerrado;Mata Atlântica,Erva,Epífita,sem DNA,FALSE,0,0,0,11561,nomes alternativos buscados: Epidendrum ramosum var. imbricatum; o gênero tem 2.532 registros no GenBank
@@ -24552,8 +24561,8 @@ angiospermas,Orchidaceae,Asparagales,Epidendrum pseudodifforme,Hoehne & Schltr.,
 angiospermas,Orchidaceae,Asparagales,Epidendrum puniceoluteum,F.Pinheiro & F.Barros,2006,TRUE,,PR;RS;SC;SP,Mata Atlântica,Erva,Terrícola,com DNA,FALSE,0,28,,37590,
 angiospermas,Orchidaceae,Asparagales,Epidendrum purpurascens,Focke,1851,FALSE,,AC;AM;AP;MA;PA;RR,Amazônia,Erva,Epífita,com DNA,FALSE,3,2,,20052,
 angiospermas,Orchidaceae,Asparagales,Epidendrum purpureocaulis,Essers & Sambin,2018,FALSE,,AM;PA,Amazônia,Erva,Epífita,sem DNA,FALSE,0,0,0,635422,nomes alternativos buscados: Epidendrum ancipitinocturnum; o gênero tem 2.532 registros no GenBank
-angiospermas,Orchidaceae,Asparagales,Epidendrum ramosum,Jacq.,1760,FALSE,,AM;AP;BA;CE;ES;GO;MG;PE;PR;RJ;RR;RS;SC;SP,Amazônia;Cerrado;Mata Atlântica,Erva,Epífita;Rupícola,com DNA,FALSE,1,12,,11567,
-angiospermas,Orchidaceae,Asparagales,Epidendrum rigidum,Jacq.,1760,FALSE,,AC;AL;AM;AP;BA;CE;ES;GO;MA;MG;MS;MT;PA;PB;PE;PR;RJ;RO;RR;RS;SC;SE;SP;TO,Amazônia;Caatinga;Cerrado;Mata Atlântica,Erva,Epífita;Rupícola,com DNA,FALSE,3,11,,11568,
+angiospermas,Orchidaceae,Asparagales,Epidendrum ramosum,Jacq.,1760,FALSE,,AM;AP;BA;CE;ES;GO;MG;PE;PR;RJ;RR;RS;SC;SP,Amazônia;Cerrado;Mata Atlântica,Erva,Epífita;Rupícola,com DNA,FALSE,1,13,,11567,
+angiospermas,Orchidaceae,Asparagales,Epidendrum rigidum,Jacq.,1760,FALSE,,AC;AL;AM;AP;BA;CE;ES;GO;MA;MG;MS;MT;PA;PB;PE;PR;RJ;RO;RR;RS;SC;SE;SP;TO,Amazônia;Caatinga;Cerrado;Mata Atlântica,Erva,Epífita;Rupícola,com DNA,FALSE,3,12,,11568,
 angiospermas,Orchidaceae,Asparagales,Epidendrum robustum,Cogn.,1906,TRUE,VU,ES;MG;RJ,Mata Atlântica,Erva,Rupícola,com DNA,FALSE,1,3,,11569,
 angiospermas,Orchidaceae,Asparagales,Epidendrum rodriguesii,Cogn.,1898,FALSE,,ES;PR;RJ;RS;SC;SP,Amazônia;Mata Atlântica,Erva,Epífita,sem DNA,FALSE,0,0,0,11570,"o WCVP trata como sinônimo de Epidendrum strobiliferum, aceita na Flora e Funga: os nomes do WCVP não foram buscados; nenhum dos nomes está na taxonomia do NCBI; o gênero tem 2.532 registros no GenBank"
 angiospermas,Orchidaceae,Asparagales,Epidendrum rondoniense,L.C.Menezes,1990,TRUE,,RO,Amazônia,Erva,Epífita;Rupícola,sem DNA,FALSE,0,0,0,37592,o gênero tem 2.532 registros no GenBank
@@ -24580,7 +24589,7 @@ angiospermas,Orchidaceae,Asparagales,Epidendrum valenteanum,Campacci & Locatelli
 angiospermas,Orchidaceae,Asparagales,Epidendrum veltenianum,Campacci,2007,TRUE,,ES,Mata Atlântica,Erva,Epífita,sem DNA,FALSE,0,0,0,37606,o gênero tem 2.532 registros no GenBank
 angiospermas,Orchidaceae,Asparagales,Epidendrum vesicatum,Lindl.,1838,TRUE,,AL;BA;DF;ES;MG;PR;RJ;RS;SC;SP,Cerrado;Mata Atlântica,Erva,Epífita,com DNA,FALSE,2,4,,11577,
 angiospermas,Orchidaceae,Asparagales,Epidendrum violascens,Ridl.,1886,FALSE,,RR,Amazônia,Erva,Epífita;Terrícola,sem DNA,FALSE,0,0,0,37607,nomes alternativos buscados: Epidendropsis violascens; o gênero tem 2.532 registros no GenBank
-angiospermas,Orchidaceae,Asparagales,Epidendrum viviparum,Lindl.,1841,FALSE,,AM;MT;PA;RO;RR,Amazônia,Erva,Epífita;Rupícola,sem DNA,FALSE,0,0,0,20055,"nomes alternativos buscados: Coilostylis vivipara, Epidendrum viviparum f. maior; o gênero tem 2.532 registros no GenBank"
+angiospermas,Orchidaceae,Asparagales,Epidendrum viviparum,Lindl.,1841,FALSE,,AM;MT;PA;RO;RR,Amazônia,Erva,Epífita;Rupícola,com DNA,FALSE,0,1,,20055,
 angiospermas,Orchidaceae,Asparagales,Epidendrum waiandtii,V.P.Castro,2006,TRUE,,ES,Mata Atlântica,Erva,Epífita,sem DNA,FALSE,0,0,0,11578,o gênero tem 2.532 registros no GenBank
 angiospermas,Orchidaceae,Asparagales,Epidendrum warasii,Pabst,,TRUE,,BA;MG,Caatinga;Cerrado,Erva,Rupícola;Terrícola,sem DNA,FALSE,0,0,0,20056,nome não encontrado no WCVP (só os sinônimos da Flora e Funga foram buscados); nenhum dos nomes está na taxonomia do NCBI; o gênero tem 2.532 registros no GenBank
 angiospermas,Orchidaceae,Asparagales,Epidendrum xanthinum,Lindl.,1844,FALSE,,BA;MG;RJ;SP,Amazônia;Caatinga;Mata Atlântica,Erva,Rupícola;Terrícola,com DNA,FALSE,2,32,,11579,
@@ -24778,7 +24787,7 @@ angiospermas,Orchidaceae,Asparagales,Habenaria glazioviana,Kraenzl.,1893,FALSE,,
 angiospermas,Orchidaceae,Asparagales,Habenaria gnoma,Barb.Rodr.,1881,TRUE,,RJ,Mata Atlântica,Erva,Terrícola,sem DNA,FALSE,0,0,0,11664,"o WCVP trata como sinônimo de Habenaria leptoceras, aceita na Flora e Funga: os nomes do WCVP não foram buscados; nenhum dos nomes está na taxonomia do NCBI; o gênero tem 2.381 registros no GenBank; 111 registro(s) do gênero coletados no Brasil sem identificação até espécie no BOLD"
 angiospermas,Orchidaceae,Asparagales,Habenaria gourlieana,Gill. ex Lindl.,1835,FALSE,,AM;BA;DF;ES;GO;MG;MT;PR;RO;RS;SC;SP;TO,Amazônia;Cerrado;Mata Atlântica;Pampa,Erva,Terrícola,com DNA,FALSE,2,4,,11665,
 angiospermas,Orchidaceae,Asparagales,Habenaria goyazensis,Cogn.,1893,FALSE,,AM;DF;GO;MG;MT;PA;PB;PE;SE;TO,Amazônia;Cerrado;Mata Atlântica,Erva,Terrícola,com DNA,FALSE,1,0,,20067,
-angiospermas,Orchidaceae,Asparagales,Habenaria gracilis,Lindl.,1835,TRUE,,BA;CE;DF;GO;MG;RJ;SC,Cerrado;Mata Atlântica,Erva,Terrícola,sem DNA,FALSE,0,0,0,37664,"nomes alternativos buscados: Bonatea gracilis, Habenaria brasiliensis; o nome da lista é sinônimo no WCVP (o nome aceito lá também foi buscado); o nome aparece em 1 registro(s) do GenBank fora do campo Organism (em geral como hospedeiro); o gênero tem 2.381 registros no GenBank; 111 registro(s) do gênero coletados no Brasil sem identificação até espécie no BOLD"
+angiospermas,Orchidaceae,Asparagales,Habenaria gracilis,Lindl.,1835,TRUE,,BA;CE;DF;GO;MG;RJ;SC,Cerrado;Mata Atlântica,Erva,Terrícola,sem DNA,FALSE,0,0,0,37664,"nomes alternativos buscados: Bonatea gracilis, Habenaria brasiliensis; o nome da lista é sinônimo no WCVP (o nome aceito lá também foi buscado); o gênero tem 2.381 registros no GenBank; 111 registro(s) do gênero coletados no Brasil sem identificação até espécie no BOLD"
 angiospermas,Orchidaceae,Asparagales,Habenaria gracilisegmenta,Engels & J.A.N.Bat.,2019,TRUE,,MT,Amazônia;Caatinga,Erva,Terrícola,com DNA,FALSE,0,2,,613586,
 angiospermas,Orchidaceae,Asparagales,Habenaria guaraensis,J.A.N.Bat. & Bianch.,2010,TRUE,,DF;GO,Cerrado,Erva,Terrícola,sem DNA,FALSE,0,0,0,633128,o gênero tem 2.381 registros no GenBank; 111 registro(s) do gênero coletados no Brasil sem identificação até espécie no BOLD
 angiospermas,Orchidaceae,Asparagales,Habenaria guilleminii,Rchb.f.,1847,FALSE,,DF;ES;GO;MG;PR;RJ;RS;SC;SP;TO,Cerrado;Mata Atlântica,Erva,Terrícola,com DNA,FALSE,5,5,,31897,
@@ -24793,8 +24802,8 @@ angiospermas,Orchidaceae,Asparagales,Habenaria heringeri,Pabst,1967,TRUE,,DF;GO;
 angiospermas,Orchidaceae,Asparagales,Habenaria hexaptera,Lindl.,1835,FALSE,,BA;CE;DF;ES;GO;MA;MG;MT;PA;PB;PE;RJ;SP;TO,Amazônia;Caatinga;Cerrado;Mata Atlântica,Erva,Terrícola,com DNA,FALSE,13,20,,11672,
 angiospermas,Orchidaceae,Asparagales,Habenaria hippocrepica,J.A.N.Bat. & Bianch.,2016,TRUE,,MG,Cerrado,Erva,Terrícola,com DNA,FALSE,1,8,,614037,
 angiospermas,Orchidaceae,Asparagales,Habenaria huberi,Carnevali & Morillo,1983,FALSE,,RO,Amazônia,Erva,Terrícola,sem DNA,FALSE,0,0,0,118444,nomes alternativos buscados: Rhinorchis huberi; o gênero tem 2.381 registros no GenBank; 111 registro(s) do gênero coletados no Brasil sem identificação até espécie no BOLD
-angiospermas,Orchidaceae,Asparagales,Habenaria humilis,Cogn.,1893,TRUE,,BA;GO;MG;PR;RO,Amazônia;Cerrado,Erva,Terrícola,a verificar,FALSE,3,0,,20069,"só no BOLD, e o GenBank dá a mesma sequência a Habenaria campylogyna; o WCVP trata como sinônimo de Habenaria campylogyna, aceita na Flora e Funga: os nomes do WCVP não foram buscados; o gênero tem 2.381 registros no GenBank; 111 registro(s) do gênero coletados no Brasil sem identificação até espécie no BOLD"
-angiospermas,Orchidaceae,Asparagales,Habenaria hydrophila,Barb.Rodr.,1877,TRUE,,DF;MG;SP,Cerrado;Mata Atlântica,Erva,Terrícola,sem DNA,FALSE,0,0,0,11673,o nome aparece em 5 registro(s) do GenBank fora do campo Organism (em geral como hospedeiro); o gênero tem 2.381 registros no GenBank; 111 registro(s) do gênero coletados no Brasil sem identificação até espécie no BOLD
+angiospermas,Orchidaceae,Asparagales,Habenaria humilis,Cogn.,1893,TRUE,,BA;GO;MG;PR;RO,Amazônia;Cerrado,Erva,Terrícola,a verificar,FALSE,3,0,,20069,"só no BOLD, e o GenBank dá a mesma sequência a Habenaria campylogyna; o WCVP trata como sinônimo de Habenaria campylogyna, aceita na Flora e Funga: os nomes do WCVP não foram buscados; o nome aparece em 5 registro(s) do GenBank fora do campo Organism (em geral como hospedeiro); o gênero tem 2.381 registros no GenBank; 111 registro(s) do gênero coletados no Brasil sem identificação até espécie no BOLD"
+angiospermas,Orchidaceae,Asparagales,Habenaria hydrophila,Barb.Rodr.,1877,TRUE,,DF;MG;SP,Cerrado;Mata Atlântica,Erva,Terrícola,sem DNA,FALSE,0,0,0,11673,o gênero tem 2.381 registros no GenBank; 111 registro(s) do gênero coletados no Brasil sem identificação até espécie no BOLD
 angiospermas,Orchidaceae,Asparagales,Habenaria hygrophila,"J.A.N.Bat., B.L.Lau & Machado-Costa",2022,TRUE,,MG,Cerrado,Erva,Aquática,sem DNA,FALSE,0,0,0,633132,o gênero tem 2.381 registros no GenBank; 111 registro(s) do gênero coletados no Brasil sem identificação até espécie no BOLD
 angiospermas,Orchidaceae,Asparagales,Habenaria imbricata,Lindl.,1835,TRUE,,BA;DF;GO;MG;RO;RS;SP,Amazônia;Cerrado,Erva,Terrícola,com DNA,FALSE,7,10,,20070,
 angiospermas,Orchidaceae,Asparagales,Habenaria inconspicua,Cogn.,1907,FALSE,,MG;PR;RJ;RS;SC;SP,Cerrado;Mata Atlântica;Pampa,Erva,Terrícola,sem DNA,FALSE,0,0,0,11674,"nomes alternativos buscados: Habenaria minimiflora; o WCVP trata como sinônimo de Habenaria edwallii, aceita na Flora e Funga: os nomes do WCVP não foram buscados; nenhum dos nomes está na taxonomia do NCBI; o gênero tem 2.381 registros no GenBank; 111 registro(s) do gênero coletados no Brasil sem identificação até espécie no BOLD"
@@ -24825,18 +24834,18 @@ angiospermas,Orchidaceae,Asparagales,Habenaria magdalenensis,Hoehne,1937,TRUE,,M
 angiospermas,Orchidaceae,Asparagales,Habenaria magniscutata,Catling,1987,TRUE,,GO;MG;TO,Cerrado,Erva,Terrícola,com DNA,FALSE,3,7,,31909,
 angiospermas,Orchidaceae,Asparagales,Habenaria meeana,Toscano,1992,TRUE,EN,BA;MG,Caatinga;Cerrado,Erva,Terrícola,sem DNA,FALSE,0,0,0,20075,o gênero tem 2.381 registros no GenBank; 111 registro(s) do gênero coletados no Brasil sem identificação até espécie no BOLD
 angiospermas,Orchidaceae,Asparagales,Habenaria megapotamensis,Hoehne,1939,TRUE,,PR;RS,Mata Atlântica,Erva,Terrícola,com DNA,FALSE,3,9,,11685,
-angiospermas,Orchidaceae,Asparagales,Habenaria melanopoda,Hoehne & Schltr.,1921,TRUE,,BA;DF;GO;MG;PR;RJ;RS;SC;SP,Cerrado;Mata Atlântica,Erva,Terrícola,sem DNA,FALSE,0,0,0,11686,"nomes alternativos buscados: Habenaria trimeropetala var. itatingensis; o WCVP trata como sinônimo de Habenaria alpestris, aceita na Flora e Funga: os nomes do WCVP não foram buscados; o gênero tem 2.381 registros no GenBank; 111 registro(s) do gênero coletados no Brasil sem identificação até espécie no BOLD"
+angiospermas,Orchidaceae,Asparagales,Habenaria melanopoda,Hoehne & Schltr.,1921,TRUE,,BA;DF;GO;MG;PR;RJ;RS;SC;SP,Cerrado;Mata Atlântica,Erva,Terrícola,sem DNA,FALSE,0,0,0,11686,"nomes alternativos buscados: Habenaria trimeropetala var. itatingensis; o WCVP trata como sinônimo de Habenaria alpestris, aceita na Flora e Funga: os nomes do WCVP não foram buscados; o nome aparece em 11 registro(s) do GenBank fora do campo Organism (em geral como hospedeiro); o gênero tem 2.381 registros no GenBank; 111 registro(s) do gênero coletados no Brasil sem identificação até espécie no BOLD"
 angiospermas,Orchidaceae,Asparagales,Habenaria mello-barretoi,Brade & Pabst,1972,TRUE,,MG,Cerrado,Erva,Terrícola,com DNA,FALSE,2,2,,31911,
-angiospermas,Orchidaceae,Asparagales,Habenaria minuta,J.A.N.Bat. & Bianch.,2017,TRUE,,GO,Cerrado,Erva,Terrícola,sem DNA,FALSE,0,0,0,614039,o nome aparece em 11 registro(s) do GenBank fora do campo Organism (em geral como hospedeiro); o gênero tem 2.381 registros no GenBank; 111 registro(s) do gênero coletados no Brasil sem identificação até espécie no BOLD
-angiospermas,Orchidaceae,Asparagales,Habenaria minuticalcar,J.A.N.Bat. & Bianch.,2023,TRUE,,GO,Cerrado,Erva,Terrícola,sem DNA,FALSE,0,0,0,633129,o gênero tem 2.381 registros no GenBank; 111 registro(s) do gênero coletados no Brasil sem identificação até espécie no BOLD
-angiospermas,Orchidaceae,Asparagales,Habenaria modestissima,Rchb.f.,1849,TRUE,,BA;RJ,Mata Atlântica,Erva,Terrícola,sem DNA,FALSE,0,0,0,11688,o nome aparece em 3 registro(s) do GenBank fora do campo Organism (em geral como hospedeiro); o gênero tem 2.381 registros no GenBank; 111 registro(s) do gênero coletados no Brasil sem identificação até espécie no BOLD
+angiospermas,Orchidaceae,Asparagales,Habenaria minuta,J.A.N.Bat. & Bianch.,2017,TRUE,,GO,Cerrado,Erva,Terrícola,sem DNA,FALSE,0,0,0,614039,o gênero tem 2.381 registros no GenBank; 111 registro(s) do gênero coletados no Brasil sem identificação até espécie no BOLD
+angiospermas,Orchidaceae,Asparagales,Habenaria minuticalcar,J.A.N.Bat. & Bianch.,2023,TRUE,,GO,Cerrado,Erva,Terrícola,sem DNA,FALSE,0,0,0,633129,o nome aparece em 3 registro(s) do GenBank fora do campo Organism (em geral como hospedeiro); o gênero tem 2.381 registros no GenBank; 111 registro(s) do gênero coletados no Brasil sem identificação até espécie no BOLD
+angiospermas,Orchidaceae,Asparagales,Habenaria modestissima,Rchb.f.,1849,TRUE,,BA;RJ,Mata Atlântica,Erva,Terrícola,sem DNA,FALSE,0,0,0,11688,o gênero tem 2.381 registros no GenBank; 111 registro(s) do gênero coletados no Brasil sem identificação até espécie no BOLD
 angiospermas,Orchidaceae,Asparagales,Habenaria monorrhiza,(Sw.) Rchb.f.,1885,TRUE,,GO,Cerrado,Erva,Terrícola,com DNA,FALSE,3,8,,31912,
 angiospermas,Orchidaceae,Asparagales,Habenaria montevidensis,Spreng.,1826,FALSE,,MG;RJ;RS;SC,Mata Atlântica;Pampa,Erva,Terrícola,com DNA,FALSE,5,9,,11689,
 angiospermas,Orchidaceae,Asparagales,Habenaria montis-wilhelminae,Renz,1992,FALSE,,DF;GO;MG;RS,Cerrado,Erva,Terrícola,com DNA,FALSE,7,11,,31913,
 angiospermas,Orchidaceae,Asparagales,Habenaria mystacina,Lindl.,1835,TRUE,,BA;DF;MG;MT,Caatinga;Cerrado,Erva,Terrícola,com DNA,FALSE,4,7,,20076,
-angiospermas,Orchidaceae,Asparagales,Habenaria nabucoi,Ruschi,1973,FALSE,,AM;BA;DF;ES;GO;MG;MS;PI;SP,Amazônia;Caatinga;Cerrado;Mata Atlântica,Erva,Terrícola,a verificar,FALSE,2,0,,11690,"só no BOLD, e o GenBank dá a mesma sequência a Habenaria gourlieana; o nome da lista é sinônimo no WCVP (o nome aceito lá também foi buscado); o gênero tem 2.381 registros no GenBank; 111 registro(s) do gênero coletados no Brasil sem identificação até espécie no BOLD"
+angiospermas,Orchidaceae,Asparagales,Habenaria nabucoi,Ruschi,1973,FALSE,,AM;BA;DF;ES;GO;MG;MS;PI;SP,Amazônia;Caatinga;Cerrado;Mata Atlântica,Erva,Terrícola,a verificar,FALSE,2,0,,11690,"só no BOLD, e o GenBank dá a mesma sequência a Habenaria gourlieana; o nome da lista é sinônimo no WCVP (o nome aceito lá também foi buscado); o nome aparece em 2 registro(s) do GenBank fora do campo Organism (em geral como hospedeiro); o gênero tem 2.381 registros no GenBank; 111 registro(s) do gênero coletados no Brasil sem identificação até espécie no BOLD"
 angiospermas,Orchidaceae,Asparagales,Habenaria nemorosa,Barb.Rodr.,1877,TRUE,,DF;MG;PR;RJ;SC;SP,Cerrado;Mata Atlântica,Erva,Terrícola,com DNA,FALSE,2,6,,37673,
-angiospermas,Orchidaceae,Asparagales,Habenaria novaesii,Edwall & Hoehne,1937,TRUE,CR,SP,Mata Atlântica,Erva,Terrícola,sem DNA,FALSE,0,0,0,11691,o nome aparece em 2 registro(s) do GenBank fora do campo Organism (em geral como hospedeiro); o gênero tem 2.381 registros no GenBank; 111 registro(s) do gênero coletados no Brasil sem identificação até espécie no BOLD
+angiospermas,Orchidaceae,Asparagales,Habenaria novaesii,Edwall & Hoehne,1937,TRUE,CR,SP,Mata Atlântica,Erva,Terrícola,sem DNA,FALSE,0,0,0,11691,o gênero tem 2.381 registros no GenBank; 111 registro(s) do gênero coletados no Brasil sem identificação até espécie no BOLD
 angiospermas,Orchidaceae,Asparagales,Habenaria nuda,Lindl.,1835,TRUE,,AM;BA;DF;GO;MA;MG;MT;PR;RJ;SC;SP,Amazônia;Cerrado;Mata Atlântica,Erva,Terrícola,com DNA,FALSE,6,25,,11692,
 angiospermas,Orchidaceae,Asparagales,Habenaria obtusa,Lindl.,1835,FALSE,,AL;BA;DF;GO;MA;MG;MS;MT;PA;PB;PE;PI;PR;RO;RR;SE;SP;TO,Amazônia;Caatinga;Cerrado,Erva,Terrícola,com DNA,FALSE,4,4,,20078,
 angiospermas,Orchidaceae,Asparagales,Habenaria omissa,J.A.N.Bat. & Bianch.,2018,TRUE,,DF;GO;MG;SP,Cerrado,Erva,Terrícola,com DNA,FALSE,1,11,,614040,
@@ -24853,13 +24862,13 @@ angiospermas,Orchidaceae,Asparagales,Habenaria platanthera,Rchb.f.,1877,TRUE,,MG
 angiospermas,Orchidaceae,Asparagales,Habenaria pleiophylla,Hoehne & Schltr.,1921,TRUE,,MG;PR;RJ;SC;SP,Mata Atlântica,Erva,Terrícola,com DNA,FALSE,2,2,,11699,
 angiospermas,Orchidaceae,Asparagales,Habenaria polycarpa,Hoehne,1915,TRUE,,MG;MS;MT;PE,Cerrado,Erva,Terrícola,sem DNA,FALSE,0,0,0,20081,nomes alternativos buscados: Habenaria miguelii; o gênero tem 2.381 registros no GenBank; 111 registro(s) do gênero coletados no Brasil sem identificação até espécie no BOLD
 angiospermas,Orchidaceae,Asparagales,Habenaria pratensis,(Salzm. ex Lindl.) Rchb.f.,1835,FALSE,,AL;AM;BA;CE;GO;MA;MG;MT;PB;PE;PI;RN;SC;SE,Amazônia;Caatinga;Cerrado;Mata Atlântica,Erva,Terrícola,com DNA,FALSE,3,5,,11700,
-angiospermas,Orchidaceae,Asparagales,Habenaria proiteana,"J.A.N.Bat., A.A.Vale & Bianch.",2023,TRUE,,GO,Cerrado,Erva,Terrícola,sem DNA,FALSE,0,0,0,633130,o gênero tem 2.381 registros no GenBank; 111 registro(s) do gênero coletados no Brasil sem identificação até espécie no BOLD
+angiospermas,Orchidaceae,Asparagales,Habenaria proiteana,"J.A.N.Bat., A.A.Vale & Bianch.",2023,TRUE,,GO,Cerrado,Erva,Terrícola,sem DNA,FALSE,0,0,0,633130,o nome aparece em 5 registro(s) do GenBank fora do campo Organism (em geral como hospedeiro); o gênero tem 2.381 registros no GenBank; 111 registro(s) do gênero coletados no Brasil sem identificação até espécie no BOLD
 angiospermas,Orchidaceae,Asparagales,Habenaria pseudoculicina,J.A.N.Bat. & B.M.Carvalho,2010,TRUE,,MG,Cerrado,Erva,Terrícola,com DNA,FALSE,0,6,,633135,
 angiospermas,Orchidaceae,Asparagales,Habenaria pseudoglaucophylla,J.A.N.Bat. et al.,2008,TRUE,,MG,Cerrado,Erva,Terrícola,com DNA,FALSE,3,4,,119816,
 angiospermas,Orchidaceae,Asparagales,Habenaria pseudohamata,Toscano,1992,TRUE,VU,BA;MG,Caatinga;Cerrado,Erva,Terrícola,com DNA,FALSE,2,2,,20082,
 angiospermas,Orchidaceae,Asparagales,Habenaria pubidactyla,J.A.N.Bat. & Bianch.,2006,TRUE,,BA;DF;GO;MG,Cerrado,Erva,Terrícola,com DNA,FALSE,8,15,,25912,
 angiospermas,Orchidaceae,Asparagales,Habenaria pungens,Cogn.,1898,FALSE,,DF;GO;MG;MT,Cerrado,Erva,Terrícola,com DNA,FALSE,3,6,,31921,
-angiospermas,Orchidaceae,Asparagales,Habenaria pycnostachya,Barb.Rodr.,1881,TRUE,,,Mata Atlântica,Erva,Terrícola,sem DNA,FALSE,0,0,0,37678,o nome aparece em 5 registro(s) do GenBank fora do campo Organism (em geral como hospedeiro); o gênero tem 2.381 registros no GenBank; 111 registro(s) do gênero coletados no Brasil sem identificação até espécie no BOLD
+angiospermas,Orchidaceae,Asparagales,Habenaria pycnostachya,Barb.Rodr.,1881,TRUE,,,Mata Atlântica,Erva,Terrícola,sem DNA,FALSE,0,0,0,37678,o gênero tem 2.381 registros no GenBank; 111 registro(s) do gênero coletados no Brasil sem identificação até espécie no BOLD
 angiospermas,Orchidaceae,Asparagales,Habenaria quadrata,Lindl.,1835,TRUE,,AM;BA;GO;MG;MT;RJ;SP,Amazônia;Cerrado;Mata Atlântica,Erva,Terrícola,sem DNA,FALSE,0,0,0,20083,"nomes alternativos buscados: Habenella quadrata, Platantheroides quadrata; o gênero tem 2.381 registros no GenBank; 111 registro(s) do gênero coletados no Brasil sem identificação até espécie no BOLD"
 angiospermas,Orchidaceae,Asparagales,Habenaria quadriferricola,J.A.N.Bat. & B.M.Carvalho,2016,TRUE,,MG,Cerrado;Mata Atlântica,Erva,Terrícola,com DNA,FALSE,0,2,,614045,
 angiospermas,Orchidaceae,Asparagales,Habenaria reflexicalcar,J.A.N.Bat. & B.M.Carvalho,2016,TRUE,,MG,Cerrado,Erva,Terrícola,com DNA,FALSE,0,5,,614046,
@@ -24876,7 +24885,7 @@ angiospermas,Orchidaceae,Asparagales,Habenaria sceptrum,Schltr.,1919,FALSE,,PR;R
 angiospermas,Orchidaceae,Asparagales,Habenaria scheidmeyeri,Schltr.,1925,TRUE,,RS,Mata Atlântica,Erva,Terrícola,sem DNA,FALSE,0,0,0,37683,nomes alternativos buscados: Habenaria schnittmeyeri; nome não encontrado no WCVP (só os sinônimos da Flora e Funga foram buscados); nenhum dos nomes está na taxonomia do NCBI; o gênero tem 2.381 registros no GenBank; 111 registro(s) do gênero coletados no Brasil sem identificação até espécie no BOLD
 angiospermas,Orchidaceae,Asparagales,Habenaria schenckii,Cogn.,1893,FALSE,,BA;GO;MG;MT;PA;PB;PE;PI;RN;SE,Amazônia;Caatinga;Cerrado,Erva,Terrícola,com DNA,FALSE,3,5,,31923,
 angiospermas,Orchidaceae,Asparagales,Habenaria schomburgkii,Lindl. ex Benth.,2004,FALSE,,,Amazônia,Erva,Terrícola,sem DNA,FALSE,0,0,0,86281,nomes alternativos buscados: Rhinorchis schomburgkii; o gênero tem 2.381 registros no GenBank; 111 registro(s) do gênero coletados no Brasil sem identificação até espécie no BOLD
-angiospermas,Orchidaceae,Asparagales,Habenaria schwackei,Barb.Rodr.,1881,FALSE,,AC;AM;AP;BA;GO;MA;MG;MT;PA;PR;RR;SP;TO,Amazônia;Cerrado;Mata Atlântica,Erva,Terrícola,sem DNA,FALSE,0,0,0,11710,"nomes alternativos buscados: Habenaria amazonica, Habenaria platydactyla; o WCVP trata como sinônimo de Habenaria leprieurii, aceita na Flora e Funga: os nomes do WCVP não foram buscados; o gênero tem 2.381 registros no GenBank; 111 registro(s) do gênero coletados no Brasil sem identificação até espécie no BOLD"
+angiospermas,Orchidaceae,Asparagales,Habenaria schwackei,Barb.Rodr.,1881,FALSE,,AC;AM;AP;BA;GO;MA;MG;MT;PA;PR;RR;SP;TO,Amazônia;Cerrado;Mata Atlântica,Erva,Terrícola,sem DNA,FALSE,0,0,0,11710,"nomes alternativos buscados: Habenaria amazonica, Habenaria platydactyla; o WCVP trata como sinônimo de Habenaria leprieurii, aceita na Flora e Funga: os nomes do WCVP não foram buscados; o nome aparece em 6 registro(s) do GenBank fora do campo Organism (em geral como hospedeiro); o gênero tem 2.381 registros no GenBank; 111 registro(s) do gênero coletados no Brasil sem identificação até espécie no BOLD"
 angiospermas,Orchidaceae,Asparagales,Habenaria secunda,Lindl.,1840,FALSE,,DF;ES;MG;PR;RJ;RS;SC;SP,Cerrado;Mata Atlântica,Erva,Terrícola,com DNA,FALSE,3,5,,11711,
 angiospermas,Orchidaceae,Asparagales,Habenaria secundiflora,Barb.Rodr.,1881,FALSE,,AM;BA;DF;GO;MG;PA;PR;SP,Amazônia;Cerrado,Erva,Terrícola,com DNA,FALSE,9,19,,31924,
 angiospermas,Orchidaceae,Asparagales,Habenaria setacea,Lindl.,1835,FALSE,,AM;BA;DF;GO;MG;PA;SP,Amazônia;Cerrado;Mata Atlântica,Erva,Terrícola,com DNA,FALSE,5,7,,11712,
@@ -24886,7 +24895,7 @@ angiospermas,Orchidaceae,Asparagales,Habenaria spathulifera,Cogn.,1893,FALSE,,AM
 angiospermas,Orchidaceae,Asparagales,Habenaria sprucei,Cogn.,1893,FALSE,,AC;AM;AP;BA;DF;GO;MA;PA;PI;RR,Amazônia;Caatinga;Cerrado,Erva,Terrícola,com DNA,FALSE,2,5,,20085,
 angiospermas,Orchidaceae,Asparagales,Habenaria subfiliformis,Cogn.,1907,FALSE,,DF;GO;MG;MT;PA;PR;RR;SC;SP;TO,Amazônia;Cerrado;Mata Atlântica,Erva,Terrícola,com DNA,FALSE,4,4,,37688,
 angiospermas,Orchidaceae,Asparagales,Habenaria subviridis,Hoehne & Schltr.,1926,TRUE,,BA;GO;MG;PR;RJ;SC;SP,Caatinga;Cerrado;Mata Atlântica,Erva,Terrícola,com DNA,FALSE,4,5,,25913,
-angiospermas,Orchidaceae,Asparagales,Habenaria sylvicultrix,Lindl. ex Kraenzl.,1892,TRUE,,AM;MT,Amazônia,Erva,Terrícola,sem DNA,FALSE,0,0,0,37689,o nome aparece em 6 registro(s) do GenBank fora do campo Organism (em geral como hospedeiro); o gênero tem 2.381 registros no GenBank; 111 registro(s) do gênero coletados no Brasil sem identificação até espécie no BOLD
+angiospermas,Orchidaceae,Asparagales,Habenaria sylvicultrix,Lindl. ex Kraenzl.,1892,TRUE,,AM;MT,Amazônia,Erva,Terrícola,sem DNA,FALSE,0,0,0,37689,o gênero tem 2.381 registros no GenBank; 111 registro(s) do gênero coletados no Brasil sem identificação até espécie no BOLD
 angiospermas,Orchidaceae,Asparagales,Habenaria tamanduensis,Schltr.,1919,TRUE,,DF;GO;MG,Cerrado,Erva,Terrícola,com DNA,FALSE,3,9,,66836,
 angiospermas,Orchidaceae,Asparagales,Habenaria trifida,Kunth,1815,FALSE,,AC;AL;AM;AP;BA;CE;DF;ES;GO;MA;MG;MT;PA;PB;PE;PI;RJ;RR;SE;SP;TO,Amazônia;Caatinga;Cerrado;Mata Atlântica,Erva,Terrícola,com DNA,FALSE,10,12,,11713,
 angiospermas,Orchidaceae,Asparagales,Habenaria ulei,Cogn.,1893,TRUE,,SC,Mata Atlântica,Erva,Terrícola,com DNA,FALSE,0,4,,11714,
@@ -24949,8 +24958,8 @@ angiospermas,Orchidaceae,Asparagales,Lepanthopsis floripecten,(Rchb.f.) Ames,185
 angiospermas,Orchidaceae,Asparagales,Lepanthopsis legadensis,L.R. Zandona & E.L. Catharino ex A. Doucette & Pfahl,2020,TRUE,,SP,Mata Atlântica,Erva,Epífita,sem DNA,FALSE,0,0,0,619538,nenhum dos nomes está na taxonomia do NCBI
 angiospermas,Orchidaceae,Asparagales,Lepanthopsis vellozicola,R.C.Mota et al.,2009,TRUE,,MG,Cerrado,Erva,Epífita,sem DNA,FALSE,0,0,0,112192,nenhum dos nomes está na taxonomia do NCBI
 angiospermas,Orchidaceae,Asparagales,Lepanthopsis vinacea,C. Schweinf.,1958,FALSE,,RR,Amazônia,Erva,Epífita,sem DNA,FALSE,0,0,0,607695,nenhum dos nomes está na taxonomia do NCBI
-angiospermas,Orchidaceae,Asparagales,Leptotes bicolor,Lindl.,1833,FALSE,,BA;ES;MG;PR;RJ;RS;SC;SP,Cerrado;Mata Atlântica,Erva,Epífita,com DNA,FALSE,4,15,,11787,
-angiospermas,Orchidaceae,Asparagales,Leptotes bohnkiana,Campacci,2004,TRUE,,BA,Mata Atlântica,Erva,Epífita,com DNA,FALSE,1,2,,37733,
+angiospermas,Orchidaceae,Asparagales,Leptotes bicolor,Lindl.,1833,FALSE,,BA;ES;MG;PR;RJ;RS;SC;SP,Cerrado;Mata Atlântica,Erva,Epífita,com DNA,FALSE,4,16,,11787,
+angiospermas,Orchidaceae,Asparagales,Leptotes bohnkiana,Campacci,2004,TRUE,,BA,Mata Atlântica,Erva,Epífita,com DNA,FALSE,1,3,,37733,
 angiospermas,Orchidaceae,Asparagales,Leptotes pauloensis,Hoehne,1934,TRUE,,ES;SC;SP,Mata Atlântica,Erva,Epífita,sem DNA,FALSE,0,0,0,11788,"nomes alternativos buscados: Leptotes grinbergii, Leptotes harryphillipsii; o gênero tem 795 registros no GenBank"
 angiospermas,Orchidaceae,Asparagales,Leptotes pohlitinocoi,V.P.Castro & Chiron,2004,TRUE,,BA,Mata Atlântica,Erva,Epífita,sem DNA,FALSE,0,0,0,11789,o gênero tem 795 registros no GenBank
 angiospermas,Orchidaceae,Asparagales,Leptotes tenuis,Rchb.f.,1865,TRUE,,ES,Mata Atlântica,Erva,Epífita,sem DNA,FALSE,0,0,0,11790,"nomes alternativos buscados: Leptotes minuta, Tetramicra minuta; o gênero tem 795 registros no GenBank"
@@ -25952,10 +25961,10 @@ angiospermas,Oxalidaceae,Oxalidales,Oxalis adpressipila,(Lourteig) Fiaschi & Bil
 angiospermas,Oxalidaceae,Oxalidales,Oxalis alstonii,Lourteig,1978,FALSE,,BA;CE;GO;MG;PR;SC,Cerrado;Mata Atlântica,Erva;Subarbusto,Terrícola,com DNA,FALSE,0,11,,25935,
 angiospermas,Oxalidaceae,Oxalidales,Oxalis alvimii,Lourteig,1994,TRUE,,BA,Mata Atlântica,Erva,Terrícola,com DNA,FALSE,0,5,,12441,
 angiospermas,Oxalidaceae,Oxalidales,Oxalis amorimii,Fiaschi,2025,TRUE,,BA,Mata Atlântica,Subarbusto,Terrícola,com DNA,FALSE,0,3,,637634,
-angiospermas,Oxalidaceae,Oxalidales,Oxalis animarum,Fiaschi,2025,TRUE,,BA,Mata Atlântica,Subarbusto,Terrícola,com DNA,FALSE,0,2,,637633,
+angiospermas,Oxalidaceae,Oxalidales,Oxalis animarum,Fiaschi,2025,TRUE,,BA,Mata Atlântica,Subarbusto,Terrícola,com DNA,FALSE,0,3,,637633,
 angiospermas,Oxalidaceae,Oxalidales,Oxalis arachnoidea,Progel,1877,TRUE,CR,SP,Mata Atlântica,Erva;Subarbusto,Rupícola,sem DNA,FALSE,0,0,0,12443,nomes alternativos buscados: Acetosella arachnoidea; o gênero tem 4.003 registros no GenBank
 angiospermas,Oxalidaceae,Oxalidales,Oxalis areolata,Taub.,1893,TRUE,,MG,Cerrado,Erva,Terrícola,sem DNA,FALSE,0,0,0,32101,o gênero tem 4.003 registros no GenBank
-angiospermas,Oxalidaceae,Oxalidales,Oxalis artemioides,Fiaschi,2013,TRUE,EN,GO,Cerrado,Erva,Terrícola,com DNA,FALSE,0,2,,131015,
+angiospermas,Oxalidaceae,Oxalidales,Oxalis artemioides,Fiaschi,2013,TRUE,EN,GO,Cerrado,Erva,Terrícola,com DNA,FALSE,0,3,,131015,
 angiospermas,Oxalidaceae,Oxalidales,Oxalis articulata,Savigny,1798,FALSE,,PR;RS;SC,Mata Atlântica;Pampa,Erva,Terrícola,com DNA,FALSE,10,63,,12444,
 angiospermas,Oxalidaceae,Oxalidales,Oxalis barrelieri,L.,1762,FALSE,,AC;AM;BA;DF;ES;GO;MG;MS;MT;PA;PR;RJ;RR;SC;SP,Amazônia;Cerrado;Mata Atlântica,Erva,Terrícola,com DNA,FALSE,9,15,,12445,
 angiospermas,Oxalidaceae,Oxalidales,Oxalis bela-vitoriae,Lourteig,1994,TRUE,,BA,Mata Atlântica,Erva,Terrícola,com DNA,FALSE,0,3,,12446,
@@ -25967,19 +25976,19 @@ angiospermas,Oxalidaceae,Oxalidales,Oxalis brasiliensis,G.Lodd.,1834,FALSE,,RS,M
 angiospermas,Oxalidaceae,Oxalidales,Oxalis caesariata,Lourteig,1994,TRUE,VU,GO;MG,Cerrado,Erva,Terrícola,com DNA,FALSE,0,6,,32102,
 angiospermas,Oxalidaceae,Oxalidales,Oxalis calva,Progel,1877,TRUE,,ES;MG;RJ,Mata Atlântica,Erva,Rupícola,sem DNA,FALSE,0,0,0,12452,"nomes alternativos buscados: Acetosella calva, Oxalis arrojadoi, Oxalis fluminensis, Oxalis organensis; o gênero tem 4.003 registros no GenBank"
 angiospermas,Oxalidaceae,Oxalidales,Oxalis capixaba,Fiaschi & Bilk,2024,TRUE,,ES,Mata Atlântica,Erva;Subarbusto,Terrícola,com DNA,FALSE,0,3,,632689,
-angiospermas,Oxalidaceae,Oxalidales,Oxalis cerradoana,Lourteig,1994,TRUE,,BA,Caatinga;Cerrado,Arbusto;Subarbusto,Terrícola,com DNA,FALSE,0,2,,25936,
+angiospermas,Oxalidaceae,Oxalidales,Oxalis cerradoana,Lourteig,1994,TRUE,,BA,Caatinga;Cerrado,Arbusto;Subarbusto,Terrícola,com DNA,FALSE,0,3,,25936,
 angiospermas,Oxalidaceae,Oxalidales,Oxalis ciliata,Spreng.,1825,TRUE,,GO;MG;MT,Cerrado,Subarbusto,Terrícola,com DNA,FALSE,0,2,,32103,
 angiospermas,Oxalidaceae,Oxalidales,Oxalis cipoensis,"Costa, Sakuragui & Fiaschi",2020,TRUE,EN,MG,Cerrado,Erva,,com DNA,FALSE,0,4,,624001,
-angiospermas,Oxalidaceae,Oxalidales,Oxalis clausenii,Lourteig,1994,TRUE,VU,ES;MG;RJ,Mata Atlântica,Erva;Subarbusto,Terrícola,com DNA,FALSE,0,1,,12453,
+angiospermas,Oxalidaceae,Oxalidales,Oxalis clausenii,Lourteig,1994,TRUE,VU,ES;MG;RJ,Mata Atlântica,Erva;Subarbusto,Terrícola,com DNA,FALSE,0,2,,12453,
 angiospermas,Oxalidaceae,Oxalidales,Oxalis colatinensis,Fiaschi,2012,TRUE,EN,ES,Mata Atlântica,Erva;Subarbusto,Terrícola,com DNA,FALSE,0,8,,127088,
-angiospermas,Oxalidaceae,Oxalidales,Oxalis confertissima,A.St.-Hil.,1825,TRUE,,ES;MG;RJ;SC;SP,Mata Atlântica,Erva;Subarbusto,Terrícola,com DNA,FALSE,0,2,,12454,
+angiospermas,Oxalidaceae,Oxalidales,Oxalis confertissima,A.St.-Hil.,1825,TRUE,,ES;MG;RJ;SC;SP,Mata Atlântica,Erva;Subarbusto,Terrícola,com DNA,FALSE,0,3,,12454,
 angiospermas,Oxalidaceae,Oxalidales,Oxalis conorrhiza,Jacq.,1794,FALSE,,MS;PR;RS;SC;SP,Cerrado;Mata Atlântica;Pampa,Erva,Terrícola,com DNA,FALSE,3,9,,12455,
 angiospermas,Oxalidaceae,Oxalidales,Oxalis cordata,A.St.-Hil.,1827,TRUE,,DF;GO,Cerrado,Subarbusto,Terrícola,com DNA,FALSE,0,2,,32104,
 angiospermas,Oxalidaceae,Oxalidales,Oxalis cornicarpa,Fiaschi,2024,TRUE,,BA,Mata Atlântica,Erva;Subarbusto,,com DNA,FALSE,0,6,,632690,
 angiospermas,Oxalidaceae,Oxalidales,Oxalis cratensis,Oliv. ex Hook.,1841,FALSE,,AL;BA;CE;GO;MA;MG;MS;MT;PA;PB;PE;PI;RN;SE;SP;TO,Amazônia;Caatinga;Cerrado;Mata Atlântica;Pantanal,Erva,Terrícola,com DNA,FALSE,0,5,,12457,
 angiospermas,Oxalidaceae,Oxalidales,Oxalis cytisoides,Mart. ex Zucc.,1823,FALSE,,AM;BA;CE;DF;ES;GO;MG;MS;MT;PA;PE;PR;RJ;RO;RS;SC;SP,Amazônia;Caatinga;Cerrado;Mata Atlântica,Erva;Subarbusto,Terrícola,com DNA,FALSE,0,3,,12458,
 angiospermas,Oxalidaceae,Oxalidales,Oxalis debilis,Kunth,1822,FALSE,,BA;CE;ES;MG;MS;PA;PE;PR;RJ;RS;SC;SP,Amazônia;Caatinga;Cerrado;Mata Atlântica;Pampa,Erva,Terrícola,com DNA,FALSE,8,229,,12459,
-angiospermas,Oxalidaceae,Oxalidales,Oxalis decipiens,Prog.,1877,TRUE,,ES;MG,Mata Atlântica,Erva;Subarbusto,,com DNA,FALSE,0,8,,596995,
+angiospermas,Oxalidaceae,Oxalidales,Oxalis decipiens,Prog.,1877,TRUE,,ES;MG,Mata Atlântica,Erva;Subarbusto,,com DNA,FALSE,0,9,,596995,
 angiospermas,Oxalidaceae,Oxalidales,Oxalis densifolia,Mart. & Zucc. ex Zucc.,1823,TRUE,,DF;GO;MG;MT,Cerrado,Subarbusto,Terrícola,com DNA,FALSE,0,2,,32107,
 angiospermas,Oxalidaceae,Oxalidales,Oxalis diamantinae,R.Knuth,1919,TRUE,EN,MG,Cerrado,Erva,Terrícola,com DNA,FALSE,0,3,,32108,
 angiospermas,Oxalidaceae,Oxalidales,Oxalis divaricata,Mart. ex Zucc.,1823,TRUE,,AL;BA;CE;GO;MA;MG;PB;PE;PI;RJ;RN;SE,Amazônia;Caatinga;Cerrado;Mata Atlântica,Erva,Terrícola,com DNA,FALSE,1,4,,12460,
@@ -26000,14 +26009,14 @@ angiospermas,Oxalidaceae,Oxalidales,Oxalis hepatica,Norlind,1915,TRUE,,PR,Mata A
 angiospermas,Oxalidaceae,Oxalidales,Oxalis hirsutissima,Mart. & Zucc.,1823,TRUE,,DF;GO;MG;MT;SP;TO,Cerrado,Subarbusto,Terrícola,com DNA,FALSE,0,3,,25937,
 angiospermas,Oxalidaceae,Oxalidales,Oxalis hispidula,Zucc.,1823,FALSE,,PR;RS;SC,Mata Atlântica;Pampa,Erva,Terrícola,com DNA,FALSE,1,5,,12468,
 angiospermas,Oxalidaceae,Oxalidales,Oxalis hyalotricha,Lourteig,1994,FALSE,,BA;MS;PR;SP,Caatinga;Mata Atlântica,Erva;Subarbusto,Terrícola,com DNA,FALSE,0,10,,12469,
-angiospermas,Oxalidaceae,Oxalidales,Oxalis idimae,Fiaschi,2025,TRUE,,RJ,,Subarbusto,Terrícola,com DNA,FALSE,0,2,,637637,
+angiospermas,Oxalidaceae,Oxalidales,Oxalis idimae,Fiaschi,2025,TRUE,,RJ,,Subarbusto,Terrícola,com DNA,FALSE,0,3,,637637,
 angiospermas,Oxalidaceae,Oxalidales,Oxalis impatiens,Vell.,1829,TRUE,,ES;RJ,Mata Atlântica,Erva;Subarbusto,Terrícola,com DNA,FALSE,0,6,,12470,
 angiospermas,Oxalidaceae,Oxalidales,Oxalis inopinata,Fiaschi & Bilk,2024,TRUE,,RJ,Mata Atlântica,Subarbusto,Terrícola,com DNA,FALSE,0,3,,632691,
 angiospermas,Oxalidaceae,Oxalidales,Oxalis irreperta,Lourteig,1983,TRUE,,PR;SC,Mata Atlântica,Erva,Terrícola,sem DNA,FALSE,0,0,0,12471,"o WCVP trata como sinônimo de Oxalis riparia, aceita na Flora e Funga: os nomes do WCVP não foram buscados; nenhum dos nomes está na taxonomia do NCBI; o gênero tem 4.003 registros no GenBank"
 angiospermas,Oxalidaceae,Oxalidales,Oxalis itamarajuensis,Fiaschi & Bilk,2024,TRUE,,BA,Mata Atlântica,,,com DNA,FALSE,0,3,,632692,
 angiospermas,Oxalidaceae,Oxalidales,Oxalis itatingae,Fiaschi,2025,TRUE,,RJ,Mata Atlântica,Subarbusto,Terrícola,com DNA,FALSE,0,3,,637638,
 angiospermas,Oxalidaceae,Oxalidales,Oxalis jacobinensis,Fiaschi & F.S.Cabral,2023,TRUE,,BA,Mata Atlântica,Subarbusto,Terrícola,com DNA,FALSE,0,3,,632721,
-angiospermas,Oxalidaceae,Oxalidales,Oxalis juruensis,Diels,1906,FALSE,,AC;AM;AP;CE;MA;MT;PA;PI;RO;RR;TO,Amazônia;Caatinga;Cerrado,Arbusto,Terrícola,com DNA,FALSE,0,2,,24140,
+angiospermas,Oxalidaceae,Oxalidales,Oxalis juruensis,Diels,1906,FALSE,,AC;AM;AP;CE;MA;MT;PA;PI;RO;RR;TO,Amazônia;Caatinga;Cerrado,Arbusto,Terrícola,com DNA,FALSE,0,3,,24140,
 angiospermas,Oxalidaceae,Oxalidales,Oxalis kollmannii,Fiaschi,2012,TRUE,,ES,Mata Atlântica,Erva,Terrícola,com DNA,FALSE,0,7,,127089,
 angiospermas,Oxalidaceae,Oxalidales,Oxalis kuhlmannii,Lourteig,1994,TRUE,EN,BA;ES;MG,Mata Atlântica,Erva,Terrícola,com DNA,FALSE,0,3,,12472,
 angiospermas,Oxalidaceae,Oxalidales,Oxalis lasiopetala,Zucc.,1823,FALSE,,RS,Mata Atlântica;Pampa,Erva,Terrícola,com DNA,FALSE,0,9,,12473,
@@ -26025,18 +26034,18 @@ angiospermas,Oxalidaceae,Oxalidales,Oxalis myriophylla,A.St.-Hil.,1825,TRUE,,PR;
 angiospermas,Oxalidaceae,Oxalidales,Oxalis neuwiedii,Zucc.,1829,TRUE,,AL;BA;ES;PR;RJ;SE;SP,Mata Atlântica,Erva,Terrícola,com DNA,FALSE,1,6,,12478,
 angiospermas,Oxalidaceae,Oxalidales,Oxalis niederleiniana,Hieron. ex Knuth,1919,FALSE,,PR,Mata Atlântica,Erva,Terrícola,sem DNA,FALSE,0,0,0,12479,o gênero tem 4.003 registros no GenBank
 angiospermas,Oxalidaceae,Oxalidales,Oxalis niederleinii,Knuth,1919,FALSE,,PR;RS;SC;SP,Mata Atlântica;Pampa,Erva,Terrícola,com DNA,FALSE,1,4,,12480,
-angiospermas,Oxalidaceae,Oxalidales,Oxalis nigrescens,A.St.-Hil.,1825,TRUE,,GO;MG;MT,Cerrado,Erva;Subarbusto,Terrícola,com DNA,FALSE,0,2,,32117,
+angiospermas,Oxalidaceae,Oxalidales,Oxalis nigrescens,A.St.-Hil.,1825,TRUE,,GO;MG;MT,Cerrado,Erva;Subarbusto,Terrícola,com DNA,FALSE,0,3,,32117,
 angiospermas,Oxalidaceae,Oxalidales,Oxalis occulta,Fiaschi & Bilk,2024,TRUE,,BA,Mata Atlântica,Erva;Subarbusto,Terrícola,com DNA,FALSE,0,3,,632694,
 angiospermas,Oxalidaceae,Oxalidales,Oxalis odonellii,Lourteig,1983,TRUE,,SC,Mata Atlântica,Subarbusto,Terrícola,sem DNA,FALSE,0,0,0,79497,o gênero tem 4.003 registros no GenBank
 angiospermas,Oxalidaceae,Oxalidales,Oxalis ovata,Zucc.,,TRUE,,,Mata Atlântica,Erva,Terrícola,sem DNA,FALSE,0,0,0,597060,nome não encontrado no WCVP (só os sinônimos da Flora e Funga foram buscados); nenhum dos nomes está na taxonomia do NCBI; o gênero tem 4.003 registros no GenBank
 angiospermas,Oxalidaceae,Oxalidales,Oxalis paludosa,A.St.-Hil.,1825,FALSE,,RS,Pampa,Erva,Terrícola,com DNA,FALSE,1,4,,103697,
 angiospermas,Oxalidaceae,Oxalidales,Oxalis pampeana,Nuernberg-Silva & Fiaschi,2021,TRUE,,,,,,com DNA,FALSE,0,3,,624000,
 angiospermas,Oxalidaceae,Oxalidales,Oxalis paranaensis,Lourteig,2000,TRUE,CR,PR,Mata Atlântica,Erva;Subarbusto,Terrícola,com DNA,FALSE,1,4,,12481,
-angiospermas,Oxalidaceae,Oxalidales,Oxalis pardoensis,(Lourteig) T.Costa & Fiaschi,2022,TRUE,,PR;SP,Mata Atlântica,Erva;Subarbusto,Terrícola,com DNA,FALSE,0,2,,630694,
+angiospermas,Oxalidaceae,Oxalidales,Oxalis pardoensis,(Lourteig) T.Costa & Fiaschi,2022,TRUE,,PR;SP,Mata Atlântica,Erva;Subarbusto,Terrícola,com DNA,FALSE,0,3,,630694,
 angiospermas,Oxalidaceae,Oxalidales,Oxalis perdicaria,(Molina) Bertero,1829,FALSE,,RS,Pampa,Erva,Terrícola,com DNA,FALSE,5,16,,12482,
 angiospermas,Oxalidaceae,Oxalidales,Oxalis physocalyx,Zucc. ex Progel,1877,TRUE,,BA;GO;MA;MG;MS;MT;SP;TO,Cerrado,Arbusto,Terrícola,com DNA,FALSE,0,2,,32118,
 angiospermas,Oxalidaceae,Oxalidales,Oxalis pilulifera,Progel,1877,TRUE,,GO,Cerrado,Subarbusto,Terrícola,com DNA,FALSE,0,1,,32119,
-angiospermas,Oxalidaceae,Oxalidales,Oxalis polymorpha,Mart. ex Zucc.,1823,TRUE,,BA;MG,Caatinga;Mata Atlântica,Subarbusto,Terrícola,com DNA,FALSE,0,8,,12483,
+angiospermas,Oxalidaceae,Oxalidales,Oxalis polymorpha,Mart. ex Zucc.,1823,TRUE,,BA;MG,Caatinga;Mata Atlântica,Subarbusto,Terrícola,com DNA,FALSE,0,9,,12483,
 angiospermas,Oxalidaceae,Oxalidales,Oxalis potamophila,Lourteig,1983,FALSE,,PR;RS;SC,Mata Atlântica,Erva,Rupícola,sem DNA,FALSE,0,0,0,12484,o gênero tem 4.003 registros no GenBank
 angiospermas,Oxalidaceae,Oxalidales,Oxalis praetexta,Progel,1877,TRUE,EN,PR,Mata Atlântica,Erva,Terrícola,com DNA,FALSE,0,3,,12485,
 angiospermas,Oxalidaceae,Oxalidales,Oxalis pretoensis,Lourteig,2000,TRUE,,GO,Cerrado,Erva,Terrícola,sem DNA,FALSE,0,0,0,32120,o gênero tem 4.003 registros no GenBank
@@ -26052,17 +26061,17 @@ angiospermas,Oxalidaceae,Oxalidales,Oxalis roselata,A.St.-Hil.,1825,TRUE,,MG,Mat
 angiospermas,Oxalidaceae,Oxalidales,Oxalis rupestris,A.St.-Hil.,1825,FALSE,,MG;PR;RJ;SC;SP,Cerrado;Mata Atlântica,Erva,Rupícola;Terrícola,sem DNA,FALSE,0,0,0,12492,"nomes alternativos buscados: Acetosella rupestris, Acetosella strigulosa, Oxalis dusenii, Oxalis fontinalis, Oxalis fredriksonii, Oxalis obcordata, Oxalis strigulosa, Oxalis subtriangularis; nenhum dos nomes está na taxonomia do NCBI; o gênero tem 4.003 registros no GenBank"
 angiospermas,Oxalidaceae,Oxalidales,Oxalis sarmentosa,Zucc.,1829,TRUE,,PR;RS;SC,Mata Atlântica,Erva,Terrícola,com DNA,FALSE,2,8,,12493,
 angiospermas,Oxalidaceae,Oxalidales,Oxalis sciophila,Fiaschi & Bilk,2024,TRUE,,ES,Mata Atlântica,Erva;Subarbusto,Terrícola,com DNA,FALSE,0,3,,632719,
-angiospermas,Oxalidaceae,Oxalidales,Oxalis sellowiana,Zucc.,2000,FALSE,,RS,Pampa,Erva,Terrícola,com DNA,FALSE,3,12,,104098,
+angiospermas,Oxalidaceae,Oxalidales,Oxalis sellowiana,Zucc.,2000,FALSE,,RS,Pampa,Erva,Terrícola,com DNA,FALSE,3,13,,104098,
 angiospermas,Oxalidaceae,Oxalidales,Oxalis sellowii,Spreng.,1828,FALSE,,DF;GO;MG;MS;PR,Cerrado,Erva;Subarbusto,Terrícola,com DNA,FALSE,0,3,,12494,
 angiospermas,Oxalidaceae,Oxalidales,Oxalis sepium,A.St.-Hil.,1825,TRUE,,AC;AL;BA;DF;GO;MG;MS;MT;PA;PI;RJ;SE;SP;TO,Caatinga;Cerrado;Mata Atlântica,Erva;Subarbusto,Terrícola,com DNA,FALSE,0,2,,12495,
 angiospermas,Oxalidaceae,Oxalidales,Oxalis septentrionalis,Fiaschi & Bilk,2024,TRUE,,BA,Mata Atlântica,Erva,Terrícola,sem DNA,FALSE,0,0,0,632720,o gênero tem 4.003 registros no GenBank
 angiospermas,Oxalidaceae,Oxalidales,Oxalis serpens,A.St.-Hil.,1825,TRUE,,PR;RS;SC,Mata Atlântica,Erva,Terrícola,com DNA,FALSE,1,4,,12496,
 angiospermas,Oxalidaceae,Oxalidales,Oxalis suborbiculata,Lourteig,1994,TRUE,,BA;DF;GO;MG;MT,Cerrado,Erva;Subarbusto,Terrícola,com DNA,FALSE,0,8,,32129,
-angiospermas,Oxalidaceae,Oxalidales,Oxalis subvillosa,Norlind,1915,FALSE,,PR;RS;SC,Mata Atlântica,Erva,Terrícola,com DNA,FALSE,0,2,,12497,
+angiospermas,Oxalidaceae,Oxalidales,Oxalis subvillosa,Norlind,1915,FALSE,,PR;RS;SC,Mata Atlântica,Erva,Terrícola,com DNA,FALSE,0,3,,12497,
 angiospermas,Oxalidaceae,Oxalidales,Oxalis telmatica,Lourteig,1983,TRUE,,RS;SC,Mata Atlântica,Erva,Terrícola,sem DNA,FALSE,0,0,0,12503,o gênero tem 4.003 registros no GenBank
 angiospermas,Oxalidaceae,Oxalidales,Oxalis tenerrima,Knuth,1927,FALSE,,MG;PR;RJ;RS;SC;SP,Mata Atlântica;Pampa,Erva,Terrícola,com DNA,FALSE,2,5,,12498,
-angiospermas,Oxalidaceae,Oxalidales,Oxalis tijucana,(Lourteig) Fiaschi,2025,TRUE,,RJ,Mata Atlântica,Subarbusto,Terrícola,com DNA,FALSE,0,2,,637639,
-angiospermas,Oxalidaceae,Oxalidales,Oxalis timida,J.Vasques,2024,TRUE,,ES,Mata Atlântica,Erva;Subarbusto,Terrícola,com DNA,FALSE,0,2,,633480,
+angiospermas,Oxalidaceae,Oxalidales,Oxalis tijucana,(Lourteig) Fiaschi,2025,TRUE,,RJ,Mata Atlântica,Subarbusto,Terrícola,com DNA,FALSE,0,3,,637639,
+angiospermas,Oxalidaceae,Oxalidales,Oxalis timida,J.Vasques,2024,TRUE,,ES,Mata Atlântica,Erva;Subarbusto,Terrícola,com DNA,FALSE,0,3,,633480,
 angiospermas,Oxalidaceae,Oxalidales,Oxalis triangularis,A.St.-Hil.,1825,FALSE,,BA;CE;ES;GO;MG;MS;MT;PB;PE;PR;RJ;RN;RS;SC;SP,Caatinga;Cerrado;Mata Atlântica,Erva,Terrícola,com DNA,FALSE,3,21,,12499,
 angiospermas,Oxalidaceae,Oxalidales,Oxalis umbraticola,A.St.-Hil.,1825,TRUE,,AL;BA;DF;ES;GO;MG;PE;RJ;SP;TO,Caatinga;Cerrado;Mata Atlântica,Subarbusto,Terrícola,com DNA,FALSE,0,9,,12500,
 angiospermas,Oxalidaceae,Oxalidales,Oxalis veadeirosensis,Lourteig,1994,TRUE,EN,GO,Cerrado,Erva,Terrícola,com DNA,FALSE,0,3,,32132,
@@ -26321,7 +26330,7 @@ angiospermas,Phyllanthaceae,Malpighiales,Hieronyma oblonga,(Tul.) Müll.Arg.,186
 angiospermas,Phyllanthaceae,Malpighiales,Jablonskia congesta,(Benth. ex Müll.Arg.) G.L.Webster,1984,FALSE,,AC;AM;MS;PA;RO;RR,Amazônia;Cerrado,Arbusto;Árvore,Terrícola,com DNA,FALSE,1,2,,38477,
 angiospermas,Phyllanthaceae,Malpighiales,Margaritaria nobilis,L.f.,1782,FALSE,,AC;AL;AM;AP;BA;CE;DF;ES;GO;MA;MG;MS;MT;PA;PB;PE;PR;RJ;RO;RR;RS;SC;SE;SP;TO,Amazônia;Caatinga;Cerrado;Mata Atlântica,Arbusto;Árvore,Terrícola,com DNA,FALSE,9,27,,38479,
 angiospermas,Phyllanthaceae,Malpighiales,Meineckia neogranatensis,(Müll.Arg.) G.L.Webster,1965,FALSE,,MG;PI,Caatinga;Mata Atlântica,Arbusto,Terrícola,com DNA,FALSE,2,2,,38481,
-angiospermas,Phyllanthaceae,Malpighiales,Moeroris amara,(Schumach. & Thonn.),2022,FALSE,,AL;AM;AP;BA;CE;DF;ES;GO;MA;MG;MS;MT;PA;PB;PE;PI;PR;RJ;RN;RR;RS;SC;SE;SP;TO,Amazônia;Caatinga;Cerrado;Mata Atlântica;Pampa;Pantanal,Erva,Terrícola,com DNA,FALSE,26,400,,632874,
+angiospermas,Phyllanthaceae,Malpighiales,Moeroris amara,(Schumach. & Thonn.),2022,FALSE,,AL;AM;AP;BA;CE;DF;ES;GO;MA;MG;MS;MT;PA;PB;PE;PI;PR;RJ;RN;RR;RS;SC;SE;SP;TO,Amazônia;Caatinga;Cerrado;Mata Atlântica;Pampa;Pantanal,Erva,Terrícola,com DNA,FALSE,26,401,,632874,
 angiospermas,Phyllanthaceae,Malpighiales,Moeroris caribaea,(Urb.) R.W. Bouman,2022,FALSE,,AC;AM,Amazônia,Erva,Terrícola,sem DNA,FALSE,0,0,0,632875,nomes alternativos buscados: Phyllanthus caribaeus; o nome da lista é sinônimo no WCVP (o nome aceito lá também foi buscado); o gênero tem 949 registros no GenBank
 angiospermas,Phyllanthaceae,Malpighiales,Moeroris debilis,(J.G. Klein ex Willd.) R.W. Bouman,2022,FALSE,,AP;RJ,Amazônia;Mata Atlântica,Erva,Terrícola,com DNA,FALSE,0,49,,632876,
 angiospermas,Phyllanthaceae,Malpighiales,Moeroris leptophylla,(Müll.Arg.) R.W. Bouman,2022,TRUE,,DF;MG;PR,Cerrado;Mata Atlântica,Erva,Terrícola,sem DNA,FALSE,0,0,0,632879,"nomes alternativos buscados: Diasperus leptophyllus, Phyllanthus leptophyllus, Phyllanthus microphyllus var. radicans; o nome da lista é sinônimo no WCVP (o nome aceito lá também foi buscado); o gênero tem 949 registros no GenBank"
@@ -26397,7 +26406,7 @@ angiospermas,Phyllanthaceae,Malpighiales,Phyllanthus mocotensis,G.L.Webster,2002
 angiospermas,Phyllanthaceae,Malpighiales,Phyllanthus monteazulensis,Orlandini & Zavatin,2025,TRUE,,MG,Caatinga,,,sem DNA,FALSE,0,0,0,639913,nenhum dos nomes está na taxonomia do NCBI; o gênero tem 1.194 registros no GenBank
 angiospermas,Phyllanthaceae,Malpighiales,Phyllanthus myrsinites,Kunth,1817,FALSE,,AM;AP;MA;MT;PA,Amazônia,Arbusto,Terrícola,sem DNA,FALSE,0,0,0,38541,12 nomes alternativos buscados (Flora e Funga e WCVP); o gênero tem 1.194 registros no GenBank
 angiospermas,Phyllanthaceae,Malpighiales,Phyllanthus neblinae,Jabl.,1967,FALSE,,AM,Amazônia,Arbusto,Terrícola,sem DNA,FALSE,0,0,0,38544,o gênero tem 1.194 registros no GenBank
-angiospermas,Phyllanthaceae,Malpighiales,Phyllanthus niruri,L.,1753,FALSE,,AC;AL;AM;AP;BA;CE;DF;ES;GO;MA;MG;MS;MT;PA;PB;PE;PR;RJ;RN;RO;RR;RS;SC;SE;SP;TO,Amazônia;Caatinga;Cerrado;Mata Atlântica;Pampa,Erva;Subarbusto,Terrícola,com DNA,FALSE,16,75,,24168,
+angiospermas,Phyllanthaceae,Malpighiales,Phyllanthus niruri,L.,1753,FALSE,,AC;AL;AM;AP;BA;CE;DF;ES;GO;MA;MG;MS;MT;PA;PB;PE;PR;RJ;RN;RO;RR;RS;SC;SE;SP;TO,Amazônia;Caatinga;Cerrado;Mata Atlântica;Pampa,Erva;Subarbusto,Terrícola,com DNA,FALSE,16,76,,24168,
 angiospermas,Phyllanthaceae,Malpighiales,Phyllanthus novofriburgensis,"J.C.R.Mendes, J.M.A.Braga & Fraga",2024,TRUE,,RJ,Mata Atlântica,Erva;Subarbusto,Rupícola;Terrícola,sem DNA,FALSE,0,0,0,639207,o gênero tem 1.194 registros no GenBank
 angiospermas,Phyllanthaceae,Malpighiales,Phyllanthus obtusatus,(Billb.) Müll.Arg.,1866,TRUE,,BA;MG,Caatinga;Cerrado,Subarbusto,Rupícola;Terrícola,sem DNA,FALSE,0,0,0,38546,"nomes alternativos buscados: Diasperus obtusatus, Xylophylla obtusata; o gênero tem 1.194 registros no GenBank"
 angiospermas,Phyllanthaceae,Malpighiales,Phyllanthus octomerus,Müll.Arg.,1873,TRUE,,BA,Caatinga,Arbusto;Subarbusto,Rupícola;Terrícola,sem DNA,FALSE,0,0,0,38547,nomes alternativos buscados: Diasperus octomerus; o gênero tem 1.194 registros no GenBank
@@ -27016,7 +27025,7 @@ angiospermas,Plantaginaceae,Lamiales,Darcya vandellioides,(Benth.) Scatigna,2022
 angiospermas,Plantaginaceae,Lamiales,Dizygostemon floribundus,(Benth.) Radlk. ex Wettst.,1891,TRUE,,BA;CE;PE;PI,Caatinga,Erva,Terrícola,sem DNA,FALSE,0,0,0,25967,"nomes alternativos buscados: Achetaria floribunda, Beyrichia floribunda, Dizygostemon angustifolius"
 angiospermas,Plantaginaceae,Lamiales,Dizygostemon riparius,Scatigna & Colletta,2019,TRUE,,MA,Cerrado,Subarbusto,Terrícola,com DNA,FALSE,0,4,,619096,
 angiospermas,Plantaginaceae,Lamiales,Geochorda glechomoides,Spreng.,1898,,,,,,,com DNA,FALSE,0,4,,128289,
-angiospermas,Plantaginaceae,Lamiales,Gratiola peruviana,L.,1753,FALSE,,MG;PR;RJ;RS;SC;SP,Mata Atlântica,Erva,Aquática;Terrícola,com DNA,FALSE,0,5,,12894,
+angiospermas,Plantaginaceae,Lamiales,Gratiola peruviana,L.,1753,FALSE,,MG;PR;RJ;RS;SC;SP,Mata Atlântica,Erva,Aquática;Terrícola,com DNA,FALSE,0,7,,12894,
 angiospermas,Plantaginaceae,Lamiales,Ildefonsia bibracteata,Gardner,1842,TRUE,EN,RJ,Mata Atlântica,Erva,Terrícola,sem DNA,FALSE,0,0,0,12896,
 angiospermas,Plantaginaceae,Lamiales,Lapaea cipoensis,(Scatigna) Scatigna,2020,TRUE,,MG,Cerrado,Subarbusto,Terrícola,com DNA,FALSE,0,11,,619121,
 angiospermas,Plantaginaceae,Lamiales,Lapaea harleyi,(B.L. Turner) Scatigna,2020,TRUE,VU,BA,Caatinga,Subarbusto,Rupícola;Terrícola,com DNA,FALSE,0,12,,619137,
@@ -27690,7 +27699,7 @@ angiospermas,Poaceae,Poales,Lasiacis divaricata,(L.) Hitchc.,1978,FALSE,,BA;GO;M
 angiospermas,Poaceae,Poales,Lasiacis ligulata,Hitchc. & Chase,1917,FALSE,,AC;AL;AM;AP;BA;CE;DF;ES;GO;MA;MG;MS;MT;PA;PB;PE;PI;PR;RJ;RO;RR;SC;SE;SP;TO,Amazônia;Caatinga;Cerrado;Mata Atlântica,Erva,Terrícola,com DNA,FALSE,0,7,,13297,
 angiospermas,Poaceae,Poales,Lasiacis procerrima,(Hack.) Hitchc.,1911,FALSE,,AM;RR,Amazônia,Erva,Terrícola,com DNA,FALSE,6,13,,86861,
 angiospermas,Poaceae,Poales,Lasiacis sorghoidea,(Desv. ex Ham.) Hitchc. & Chase,1917,FALSE,,AC;AL;AM;AP;BA;DF;ES;GO;MA;MG;MS;MT;PA;PE;PI;PR;RJ;RR;SC;SE;SP;TO,Amazônia;Caatinga;Cerrado;Mata Atlântica,Erva,Terrícola,com DNA,FALSE,4,10,,13298,
-angiospermas,Poaceae,Poales,Leersia hexandra,Sw.,1788,FALSE,,AM;AP;BA;CE;ES;GO;MA;MG;MS;MT;PA;PB;PE;PR;RJ;RN;RO;RR;RS;SC;SE;SP,Amazônia;Caatinga;Cerrado;Mata Atlântica;Pampa;Pantanal,Erva,Aquática,com DNA,FALSE,5,52,,13300,
+angiospermas,Poaceae,Poales,Leersia hexandra,Sw.,1788,FALSE,,AM;AP;BA;CE;ES;GO;MA;MG;MS;MT;PA;PB;PE;PR;RJ;RN;RO;RR;RS;SC;SE;SP,Amazônia;Caatinga;Cerrado;Mata Atlântica;Pampa;Pantanal,Erva,Aquática,com DNA,FALSE,5,62,,13300,
 angiospermas,Poaceae,Poales,Leersia ligularis,Trin.,1830,FALSE,VU,MG;MS;PR;SP,Cerrado;Mata Atlântica,Erva,Aquática;Terrícola,sem DNA,FALSE,0,0,0,13301,13 nomes alternativos buscados (Flora e Funga e WCVP); o gênero tem 66.942 registros no GenBank
 angiospermas,Poaceae,Poales,Leersia virginica,Willd.,1797,FALSE,,MG;MS;PR;RS;SC;SP,Mata Atlântica,Erva,Terrícola,com DNA,FALSE,8,23,,106237,
 angiospermas,Poaceae,Poales,Leptochloa virgata,(L.) P.Beauv.,1812,FALSE,,AM;AP;BA;CE;DF;ES;GO;MA;MG;MS;MT;PA;PB;PE;PR;RJ;RR;RS;SP;TO,Amazônia;Caatinga;Cerrado;Mata Atlântica;Pantanal,Erva,Terrícola,com DNA,FALSE,3,31,,13304,
@@ -27711,7 +27720,7 @@ angiospermas,Poaceae,Poales,Melica arzivencoi,Valls & Barcellos,1973,TRUE,EN,PR;
 angiospermas,Poaceae,Poales,Melica brasiliana,Ard.,1764,FALSE,,PR;RJ;RS;SC,Mata Atlântica;Pampa,Erva,Terrícola,com DNA,FALSE,0,3,,104994,
 angiospermas,Poaceae,Poales,Melica brevicoronata,"Roseng., B.R. Arrill. & Izag.",1970,FALSE,,RS,Pampa,Erva,Terrícola,com DNA,FALSE,0,1,,104995,
 angiospermas,Poaceae,Poales,Melica eremophila,Torres,1970,FALSE,,RS;SC,Mata Atlântica;Pampa,Erva,Terrícola,com DNA,FALSE,0,2,,104996,
-angiospermas,Poaceae,Poales,Melica hyalina,Döll,1878,FALSE,,PR;RS;SC,Mata Atlântica;Pampa,Erva,Terrícola,com DNA,FALSE,0,5,,104997,
+angiospermas,Poaceae,Poales,Melica hyalina,Döll,1878,FALSE,,PR;RS;SC,Mata Atlântica;Pampa,Erva,Terrícola,com DNA,FALSE,0,6,,104997,
 angiospermas,Poaceae,Poales,Melica macra,Nees,1829,FALSE,,RS;SC,Mata Atlântica;Pampa,Erva,Terrícola,com DNA,FALSE,0,4,,104998,
 angiospermas,Poaceae,Poales,Melica rigida,Cav.,1799,FALSE,,RS;SC,Mata Atlântica;Pampa,Erva,Terrícola,com DNA,FALSE,0,2,,105000,
 angiospermas,Poaceae,Poales,Melica riograndensis,Longhi-Wagner & Valls,1977,TRUE,,RS,Pampa,Erva,Terrícola,sem DNA,FALSE,0,0,0,105001,o gênero tem 715 registros no GenBank
@@ -27856,7 +27865,7 @@ angiospermas,Poaceae,Poales,Olyra fasciculata,Trin.,1834,FALSE,,BA;ES;GO;MG;MT;P
 angiospermas,Poaceae,Poales,Olyra glaberrima,Raddi,1823,FALSE,,BA;DF;ES;MG;PE;PR;RJ;RS;SC;SP,Cerrado;Mata Atlântica,Erva,Terrícola,com DNA,FALSE,2,6,,13366,
 angiospermas,Poaceae,Poales,Olyra humilis,Nees,1829,FALSE,,BA;DF;ES;GO;MA;MG;PI;PR;RJ;RS;SC;SP,Caatinga;Cerrado;Mata Atlântica;Pampa,Erva,Terrícola,com DNA,FALSE,1,3,,13367,
 angiospermas,Poaceae,Poales,Olyra juruana,Mez,1917,FALSE,,AC;AM;PA;RO,Amazônia,Erva,Terrícola,sem DNA,FALSE,0,0,0,24297,nomes alternativos buscados: Agnesia juruana
-angiospermas,Poaceae,Poales,Olyra latifolia,L.,1759,FALSE,,AC;AL;AM;AP;BA;CE;DF;ES;GO;MA;MG;MS;MT;PA;PB;PE;PR;RJ;RO;RR;RS;SC;SE;SP;TO,Amazônia;Caatinga;Cerrado;Mata Atlântica,Erva,Terrícola,com DNA,FALSE,19,99,,13368,
+angiospermas,Poaceae,Poales,Olyra latifolia,L.,1759,FALSE,,AC;AL;AM;AP;BA;CE;DF;ES;GO;MA;MG;MS;MT;PA;PB;PE;PR;RJ;RO;RR;RS;SC;SE;SP;TO,Amazônia;Caatinga;Cerrado;Mata Atlântica,Erva,Terrícola,com DNA,FALSE,19,100,,13368,
 angiospermas,Poaceae,Poales,Olyra longifolia,Kunth,1816,FALSE,,AC;AM;AP;MA;MT;PA;RR,Amazônia,Erva,Terrícola,sem DNA,FALSE,0,0,0,86894,"nomes alternativos buscados: Olyra kegelii, Olyra longifolia var. grandifolia, Olyra longifolia var. parvifolia; nenhum dos nomes está na taxonomia do NCBI"
 angiospermas,Poaceae,Poales,Olyra loretensis,Mez,1917,FALSE,,AM;AP;PA;RO,Amazônia,Erva,Terrícola,sem DNA,TRUE,0,0,1,86895,"nomes alternativos buscados: Agnesia loretensis; só dados brutos: 1 registro(s) de leituras no SRA, nenhuma sequência montada no BOLD ou no GenBank"
 angiospermas,Poaceae,Poales,Olyra obliquifolia,Steud.,1853,FALSE,,AP;MA;PA,Amazônia,Erva,Terrícola,com DNA,FALSE,0,3,,86899,
@@ -28770,7 +28779,7 @@ angiospermas,Polygonaceae,Caryophyllales,Muehlenbeckia sagittifolia,(Ortega) Mei
 angiospermas,Polygonaceae,Caryophyllales,Polygonum acuminatum,Kunth,1817,FALSE,,AC;AL;AM;AP;BA;CE;DF;ES;GO;MA;MG;MS;MT;PA;PE;PR;RJ;RN;RO;RR;RS;SC;SE;SP;TO,Amazônia;Caatinga;Cerrado;Mata Atlântica;Pampa;Pantanal,Erva,Aquática;Terrícola,com DNA,FALSE,4,6,,13719,
 angiospermas,Polygonaceae,Caryophyllales,Polygonum diospyrifolium,Cham.,1828,TRUE,,MG;PR;SP,Mata Atlântica,Erva,Aquática,sem DNA,FALSE,0,0,0,13721,nomes alternativos buscados: Persicaria diospyrifolia; o nome da lista é sinônimo no WCVP (o nome aceito lá também foi buscado); nenhum dos nomes está na taxonomia do NCBI; o gênero tem 956 registros no GenBank
 angiospermas,Polygonaceae,Caryophyllales,Polygonum ferrugineum,Wedd.,1849,FALSE,,AC;AL;AM;BA;CE;DF;ES;GO;MA;MG;MS;MT;PA;PB;PE;PI;PR;RN;RO;RS;SC;SE;SP;TO,Amazônia;Caatinga;Cerrado;Mata Atlântica;Pampa;Pantanal,Erva,Aquática,com DNA,FALSE,2,9,,13722,
-angiospermas,Polygonaceae,Caryophyllales,Polygonum glabrum,Willd.,1825,FALSE,,PR;RS;SC;SP,Mata Atlântica,Erva,Aquática,com DNA,FALSE,14,54,,13723,
+angiospermas,Polygonaceae,Caryophyllales,Polygonum glabrum,Willd.,1825,FALSE,,PR;RS;SC;SP,Mata Atlântica,Erva,Aquática,com DNA,FALSE,14,55,,13723,
 angiospermas,Polygonaceae,Caryophyllales,Polygonum hispidum,Kunth,1817,FALSE,,AM;BA;CE;MA;MG;MS;MT;PA;PB;PE;PI;RN;RO,Amazônia;Caatinga;Cerrado;Mata Atlântica;Pantanal,Erva,Aquática,com DNA,FALSE,2,6,,13724,
 angiospermas,Polygonaceae,Caryophyllales,Polygonum hydropiperoides,Michx.,1803,FALSE,,AC;AL;AP;BA;CE;DF;ES;GO;MA;MG;MS;MT;PA;PB;PE;PI;PR;RJ;RO;RR;RS;SC;SE;SP;TO,Caatinga;Cerrado;Mata Atlântica;Pampa;Pantanal,Erva,Aquática,com DNA,FALSE,17,54,,13725,
 angiospermas,Polygonaceae,Caryophyllales,Polygonum meisnerianum,Cham.,1828,FALSE,,BA;DF;GO;MG;MS;PR;RJ;RS;SC;SP,Cerrado;Mata Atlântica;Pantanal,Erva,Aquática,com DNA,FALSE,6,5,,13726,
@@ -28862,7 +28871,7 @@ angiospermas,Potamogetonaceae,Alismatales,Potamogeton sclerocarpus,K.Schum.,1894
 angiospermas,Potamogetonaceae,Alismatales,Potamogeton spirilliformis,Hagstr.,1916,FALSE,,RS,Pampa,Erva,Aquática,sem DNA,FALSE,0,0,0,13777,nomes alternativos buscados: Potamogeton reniacoensis; o gênero tem 4.248 registros no GenBank
 angiospermas,Potamogetonaceae,Alismatales,Potamogeton ulei,K.Schum.,1894,FALSE,,PR;RS;SC,Mata Atlântica;Pampa,Erva,Aquática,sem DNA,FALSE,0,0,0,38600,o gênero tem 4.248 registros no GenBank
 angiospermas,Potamogetonaceae,Alismatales,Stuckenia filiformis,(Pers.) Börner,2012,FALSE,,BA,Cerrado,Erva,Aquática,com DNA,FALSE,35,271,,132880,
-angiospermas,Potamogetonaceae,Alismatales,Stuckenia pectinata,(L.) Börner,1912,FALSE,,RS,Pampa,Erva,Aquática,com DNA,FALSE,40,548,,121910,
+angiospermas,Potamogetonaceae,Alismatales,Stuckenia pectinata,(L.) Börner,1912,FALSE,,RS,Pampa,Erva,Aquática,com DNA,FALSE,40,550,,121910,
 angiospermas,Potamogetonaceae,Alismatales,Zannichellia palustris,L.,1996,FALSE,,PR;RS,Mata Atlântica,Erva,Aquática,com DNA,FALSE,32,244,,106535,
 angiospermas,Primulaceae,Ericales,Ardisia angustifolia,(Ness et Mart.) Mez,1902,TRUE,,BA,Mata Atlântica,Arbusto,Terrícola,a verificar,FALSE,0,2,0,603484,há sequências só sob sinônimo do WCVP (pode ser um conceito mais amplo da espécie); o nome da lista é sinônimo no WCVP (o nome aceito lá também foi buscado); o gênero tem 2.545 registros no GenBank
 angiospermas,Primulaceae,Ericales,Ardisia guianensis,(Aubl.) Mez,1901,FALSE,,AC;AM;AP;BA;DF;MG;MT;PA;PB;PE;PR;RJ;RO;RR;RS;SC;SP,Amazônia;Cerrado;Mata Atlântica,Arbusto,Terrícola,com DNA,FALSE,4,18,,19797,
@@ -28957,7 +28966,7 @@ angiospermas,Primulaceae,Ericales,Lysimachia barbata,(P.Taylor) U.Manns & Anderb
 angiospermas,Primulaceae,Ericales,Lysimachia buxifolia,Molina,1810,,EN,MG;RJ;SP,,Erva,Terrícola,com DNA,FALSE,1,17,,123048,DNA só sob sinônimo da Flora e Funga (Anagallis alternifolia)
 angiospermas,Primulaceae,Ericales,Lysimachia filiformis,(Cham. & Schltdl.) U. Manns & Anderb.,2009,FALSE,,PR;RJ;RS;SC;SP,Cerrado;Mata Atlântica;Pampa,Erva,Terrícola,com DNA,FALSE,1,8,,123043,
 angiospermas,Primulaceae,Ericales,Lysimachia minima,(L.) U. Manns & Anderb.,2009,,,AL;BA;MG;MS;MT;PB;PE;PI;RJ;RS;SC;SP,Caatinga;Cerrado;Mata Atlântica;Pampa,Erva,Aquática;Terrícola,com DNA,FALSE,17,24,,123044,
-angiospermas,Primulaceae,Ericales,Lysimachia ovalis,(Ruiz & Pav.) U. Manns & Anderb.,2009,FALSE,,BA;CE;ES;GO;MG;MT;PE;RJ;SE;TO,Caatinga;Cerrado;Mata Atlântica,Erva,Terrícola,com DNA,FALSE,2,17,,123040,
+angiospermas,Primulaceae,Ericales,Lysimachia ovalis,(Ruiz & Pav.) U.Manns & Anderb.,2009,FALSE,,BA;CE;ES;GO;MG;MT;PE;RJ;SE;TO,Caatinga;Cerrado;Mata Atlântica,Erva,Terrícola,com DNA,FALSE,2,17,,123040,
 angiospermas,Primulaceae,Ericales,Lysimachia tenella,L.,1753,,,PR,Mata Atlântica,Erva,Terrícola,com DNA,FALSE,11,19,,126250,
 angiospermas,Primulaceae,Ericales,Myrsine altomontana,M.F.Freitas & Kin.-Gouv.,2005,TRUE,,PR;SC,Mata Atlântica,Arbusto,Terrícola,sem DNA,FALSE,0,0,0,10224,
 angiospermas,Primulaceae,Ericales,Myrsine balansae,(Mez) Otegui,1998,FALSE,,ES;MG;PR;RS;SC;SP,Mata Atlântica,Árvore,Terrícola,sem DNA,FALSE,0,0,0,10225,nomes alternativos buscados: Rapanea balansae
@@ -29361,7 +29370,7 @@ angiospermas,Rubiaceae,Gentianales,Bradea kuhlmannii,Brade,1949,TRUE,,ES;MG,Mata
 angiospermas,Rubiaceae,Gentianales,Bradea montana,Brade,1949,TRUE,CR,ES,Mata Atlântica,Arbusto,Rupícola,com DNA,FALSE,0,2,,13847,
 angiospermas,Rubiaceae,Gentianales,Calycophyllum multiflorum,Griseb.,1879,FALSE,,MS,Cerrado;Pantanal,Árvore,Terrícola,com DNA,FALSE,2,6,,32547,
 angiospermas,Rubiaceae,Gentianales,Calycophyllum papillosum,J.H.Kirkbr.,1997,TRUE,EN,ES,Mata Atlântica,Árvore,Terrícola,sem DNA,FALSE,0,0,0,13849,
-angiospermas,Rubiaceae,Gentianales,Calycophyllum spruceanum,(Benth.) K.Schum.,1889,FALSE,,AC;AM;AP;PA;RO,Amazônia,Árvore,Terrícola,com DNA,FALSE,4,15,,24394,
+angiospermas,Rubiaceae,Gentianales,Calycophyllum spruceanum,(Benth.) K.Schum.,1889,FALSE,,AC;AM;AP;PA;RO,Amazônia,Árvore,Terrícola,com DNA,FALSE,4,16,,24394,
 angiospermas,Rubiaceae,Gentianales,Calycophyllum tefense,J.H.Kirkbr.,1997,TRUE,,AM,Amazônia,Árvore,Terrícola,sem DNA,FALSE,0,0,0,38665,
 angiospermas,Rubiaceae,Gentianales,Capirona macrophylla,(Poepp.) Delprete,2020,FALSE,,AC;AM;AP;MT;PA;RO;RR,Amazônia,Árvore,Terrícola,a verificar,FALSE,5,13,0,24396,"há sequências só sob sinônimo do WCVP (pode ser um conceito mais amplo da espécie) (BOLD: Capirona decorticans, Capirona duckei, Capirona huberiana, Capirona leiophloea, Capirona surinamensis, Capirona wurdackii, Condaminea macrophylla, Loretoa peruviana, Monadelphanthus floridus)"
 angiospermas,Rubiaceae,Gentianales,Carajasia cangae,"R.M.Salas, E.L.Cabral & Dessein",2015,TRUE,EN,PA,Amazônia,Erva,Terrícola,com DNA,FALSE,24,8,,603338,
@@ -30076,7 +30085,7 @@ angiospermas,Rubiaceae,Gentianales,Palicourea gracilenta,(Müll.Arg.) Delprete &
 angiospermas,Rubiaceae,Gentianales,Palicourea grandiflora,(Kunth) Standl.,1931,FALSE,,AC;AM;MT;PA;RO,Amazônia,Arbusto;Árvore,Terrícola,sem DNA,FALSE,0,0,0,24504,"nomes alternativos buscados: Nonatelia grandiflora, Palicourea obscurata, Palicourea papyracea, Palicourea rigida var. brevipes, Psychotria obscurata, Uragoga obscurata; nenhum dos nomes está na taxonomia do NCBI; o gênero tem 549 registros no GenBank"
 angiospermas,Rubiaceae,Gentianales,Palicourea grandifolia,(Willd. ex Roem. & Schult.) Standl.,1936,FALSE,,AC;AM;MT;PA;RO,Amazônia,Arbusto;Árvore,Aquática;Terrícola,sem DNA,TRUE,0,0,1,24505,"23 nomes alternativos buscados (Flora e Funga e WCVP); o gênero tem 549 registros no GenBank; só dados brutos: 1 registro(s) de leituras no SRA, nenhuma sequência montada no BOLD ou no GenBank"
 angiospermas,Rubiaceae,Gentianales,Palicourea greeneana,(Kuntze) Kottaimuthu,2023,,,AM;PA,,Arbusto,Terrícola,sem DNA,FALSE,0,0,0,632444,"nomes alternativos buscados: Mapouria insignis, Palicourea perinsignis, Uragoga greeneana; nenhum dos nomes está na taxonomia do NCBI; o gênero tem 549 registros no GenBank"
-angiospermas,Rubiaceae,Gentianales,Palicourea guianensis,Aubl.,1775,FALSE,,AC;AL;AM;AP;BA;CE;ES;MT;PA;PE;RO;RR;SE,Amazônia;Caatinga;Cerrado;Mata Atlântica,Arbusto;Árvore,Terrícola,com DNA,FALSE,14,89,,14138,
+angiospermas,Rubiaceae,Gentianales,Palicourea guianensis,Aubl.,1775,FALSE,,AC;AL;AM;AP;BA;CE;ES;MT;PA;PE;RO;RR;SE,Amazônia;Caatinga;Cerrado;Mata Atlântica,Arbusto;Árvore,Terrícola,com DNA,FALSE,14,90,,14138,
 angiospermas,Rubiaceae,Gentianales,Palicourea hemicephaelis,(Wernham) Delprete & J.H. Kirkbr.,2016,FALSE,,,Amazônia,Arbusto,Terrícola,sem DNA,FALSE,0,0,0,617490,"nomes alternativos buscados: Cephaelis hemicephaelis, Psychotria hemicephaelis; nenhum dos nomes está na taxonomia do NCBI; o gênero tem 549 registros no GenBank"
 angiospermas,Rubiaceae,Gentianales,Palicourea heteroneura,(Steyerm.) C.M.Taylor,2015,FALSE,,AM,Amazônia,Arbusto,Terrícola,sem DNA,FALSE,0,0,0,616264,nomes alternativos buscados: Psychotria heteroneura; nenhum dos nomes está na taxonomia do NCBI; o gênero tem 549 registros no GenBank
 angiospermas,Rubiaceae,Gentianales,Palicourea hirta,(Miq.) Delprete & J.H.Kirkbr.,2016,FALSE,,AC;AM;AP,Amazônia,Arbusto,Terrícola,sem DNA,FALSE,0,0,0,609533,"nomes alternativos buscados: Cephaelis hirta, Petagomoa hirta, Uragoga hirta; nenhum dos nomes está na taxonomia do NCBI; o gênero tem 549 registros no GenBank"
@@ -31038,7 +31047,7 @@ angiospermas,Sapindaceae,Sapindales,Cardiospermum anomalum,Cambess.,1828,TRUE,,B
 angiospermas,Sapindaceae,Sapindales,Cardiospermum bahianum,Ferrucci & Urdampilleta,2011,TRUE,,BA,Caatinga,Arbusto;Subarbusto,Terrícola,com DNA,FALSE,1,4,,128991,
 angiospermas,Sapindaceae,Sapindales,Cardiospermum corindum,L.,1762,FALSE,,AL;BA;CE;MG;PB;PE;PI;PR;RJ;RN;SP,Caatinga;Cerrado;Mata Atlântica,Liana/volúvel/trepadeira,Terrícola,com DNA,FALSE,20,205,,20883,
 angiospermas,Sapindaceae,Sapindales,Cardiospermum grandiflorum,Sw.,1788,FALSE,,AM;DF;ES;GO;MA;MG;MS;PA;PR;RJ;RN;RO;RS;SC;SP,Amazônia;Cerrado;Mata Atlântica;Pampa;Pantanal,Liana/volúvel/trepadeira,Terrícola,com DNA,FALSE,16,226,,20884,
-angiospermas,Sapindaceae,Sapindales,Cardiospermum halicacabum,L.,1753,FALSE,,AL;AM;BA;ES;MA;MG;MS;MT;PA;PB;PE;PR;RJ;RS;SC;SE;SP,Amazônia;Caatinga;Cerrado;Mata Atlântica;Pampa;Pantanal,Erva;Liana/volúvel/trepadeira,Terrícola,com DNA,FALSE,21,158,,20885,
+angiospermas,Sapindaceae,Sapindales,Cardiospermum halicacabum,L.,1753,FALSE,,AL;AM;BA;ES;MA;MG;MS;MT;PA;PB;PE;PR;RJ;RS;SC;SE;SP,Amazônia;Caatinga;Cerrado;Mata Atlântica;Pampa;Pantanal,Erva;Liana/volúvel/trepadeira,Terrícola,com DNA,FALSE,21,160,,20885,
 angiospermas,Sapindaceae,Sapindales,Cardiospermum heringeri,Ferrucci,1993,TRUE,,ES;MG;RJ,Mata Atlântica,Liana/volúvel/trepadeira,Terrícola,com DNA,FALSE,1,6,,79698,
 angiospermas,Sapindaceae,Sapindales,Cardiospermum integerrimum,Radlk.,1878,TRUE,,BA,Mata Atlântica,Liana/volúvel/trepadeira,Terrícola,com DNA,FALSE,1,5,,20886,
 angiospermas,Sapindaceae,Sapindales,Cardiospermum urvilleoides,(Radlk.) Ferrucci,1993,TRUE,,MG,Caatinga;Mata Atlântica,Liana/volúvel/trepadeira,Terrícola,com DNA,FALSE,1,3,,32706,
@@ -32265,7 +32274,7 @@ angiospermas,Solanaceae,Solanales,Solanum vellozianum,Dunal,1813,TRUE,,ES;MG;RJ;
 angiospermas,Solanaceae,Solanales,Solanum velutinum,Dunal,1814,FALSE,,AC;AP;MA;PA;RO,Amazônia,Arbusto,Terrícola,com DNA,FALSE,2,0,,88118,
 angiospermas,Solanaceae,Solanales,Solanum verticillatum,S. Knapp & Stehmann,2015,TRUE,,MG;RJ;SP,Mata Atlântica,Árvore,Terrícola,sem DNA,FALSE,0,0,0,582119,o gênero tem 2.247.037 registros no GenBank; 4 registro(s) do gênero coletados no Brasil sem identificação até espécie no BOLD
 angiospermas,Solanaceae,Solanales,Solanum vestissimum,Dunal,1852,FALSE,,AM,Amazônia,Árvore,Terrícola,com DNA,FALSE,1,5,,88119,
-angiospermas,Solanaceae,Solanales,Solanum viarum,Dunal,1852,FALSE,,AC;BA;DF;ES;GO;MG;MS;MT;PR;RJ;RO;RS;SC;SP,Amazônia;Cerrado;Mata Atlântica;Pampa;Pantanal,Arbusto,Terrícola,com DNA,FALSE,10,193,,14883,
+angiospermas,Solanaceae,Solanales,Solanum viarum,Dunal,1852,FALSE,,AC;BA;DF;ES;GO;MG;MS;MT;PR;RJ;RO;RS;SC;SP,Amazônia;Cerrado;Mata Atlântica;Pampa;Pantanal,Arbusto,Terrícola,com DNA,FALSE,10,194,,14883,
 angiospermas,Solanaceae,Solanales,Solanum viscosissimum,Sendtn.,1846,TRUE,EN,BA;DF;MG;PR;RJ;RS;SC;SP,Cerrado;Mata Atlântica,Liana/volúvel/trepadeira,Terrícola,sem DNA,FALSE,0,0,0,14884,"nomes alternativos buscados: Solanum amplexicaule, Solanum amplexicaule var. pubescens, Solanum heteromorphum, Solanum jasminifolium; o gênero tem 2.247.037 registros no GenBank; 4 registro(s) do gênero coletados no Brasil sem identificação até espécie no BOLD"
 angiospermas,Solanaceae,Solanales,Solanum wacketii,Witasek,1910,TRUE,,PR;RS;SC;SP,Mata Atlântica,Arbusto,Terrícola,com DNA,FALSE,1,3,,14885,
 angiospermas,Solanaceae,Solanales,Solanum warmingii,Hiern,1877,TRUE,,BA;ES;MG;RJ,Mata Atlântica,Arbusto;Árvore,Terrícola,sem DNA,TRUE,0,0,1,14886,"o gênero tem 2.247.037 registros no GenBank; só dados brutos: 1 registro(s) de leituras no SRA, nenhuma sequência montada no BOLD ou no GenBank; 4 registro(s) do gênero coletados no Brasil sem identificação até espécie no BOLD"
@@ -32612,7 +32621,7 @@ angiospermas,Turneraceae,Malpighiales,Turnera vicaria,Arbo,2008,TRUE,,GO,Cerrado
 angiospermas,Turneraceae,Malpighiales,Turnera weddelliana,Urb. & Rolfe,1883,FALSE,,MS;MT,Cerrado;Pantanal,Arbusto;Subarbusto,Rupícola;Terrícola,com DNA,FALSE,1,2,,32979,
 angiospermas,Typhaceae,Poales,Typha angustifolia,L.,1894,FALSE,,AL;AP;BA;CE;ES;GO;MG;MT;PA;PB;PE;PI;PR;RS;SC;SP;TO,Amazônia;Caatinga;Cerrado;Mata Atlântica;Pampa,Erva,Aquática;Terrícola,com DNA,FALSE,36,35570,,76464,
 angiospermas,Typhaceae,Poales,Typha domingensis,Pers.,1894,FALSE,,AL;AP;BA;CE;DF;ES;GO;MG;MS;MT;PA;PB;PE;PI;PR;RJ;RN;RS;SC;SE;SP;TO,Amazônia;Caatinga;Cerrado;Mata Atlântica;Pampa;Pantanal,Erva,Aquática;Terrícola,com DNA,FALSE,10,129,,15032,
-angiospermas,Typhaceae,Poales,Typha latifolia,L.,1894,FALSE,,BA;CE;DF;MG;MS;PA;PB;PR;RS;SP,Amazônia;Cerrado;Mata Atlântica;Pampa,Erva,Aquática,com DNA,FALSE,37,38249,,15033,
+angiospermas,Typhaceae,Poales,Typha latifolia,L.,1894,FALSE,,BA;CE;DF;MG;MS;PA;PB;PR;RS;SP,Amazônia;Cerrado;Mata Atlântica;Pampa,Erva,Aquática,com DNA,FALSE,37,38250,,15033,
 angiospermas,Ulmaceae,Rosales,Ampelocera edentula,Kuhlm.,1938,FALSE,,AC;AM;AP;PA;RO;RR,Amazônia,Árvore,Terrícola,com DNA,FALSE,0,6,,24943,
 angiospermas,Ulmaceae,Rosales,Ampelocera glabra,Kuhlm.,1925,TRUE,,BA;ES;MG;MT;RJ,Mata Atlântica;Pantanal,Árvore,Terrícola,sem DNA,TRUE,0,0,1,79742,"só dados brutos: 1 registro(s) de leituras no SRA, nenhuma sequência montada no BOLD ou no GenBank"
 angiospermas,Ulmaceae,Rosales,Ampelocera longissima,Todzia,1989,FALSE,,AC,Amazônia,Árvore,Terrícola,com DNA,FALSE,0,2,,117266,
@@ -33796,7 +33805,7 @@ angiospermas,Zygophyllaceae,Zygophyllales,Gonopterodendron sarmientoi,(Lorentz e
 angiospermas,Zygophyllaceae,Zygophyllales,Kallstroemia maxima,(L.) Hook.,1838,,,PE,,Arbusto;Erva,Terrícola,com DNA,FALSE,6,11,,21638,
 angiospermas,Zygophyllaceae,Zygophyllales,Kallstroemia tribuloides,(Mart.) Steud.,1840,FALSE,,AL;BA;CE;PB;PE;RN;SE,Caatinga,Arbusto,Terrícola,com DNA,FALSE,10,456,,26183,DNA só sob sinônimo da Flora e Funga (Tribulus cistoides)
 gimnospermas,Araucariaceae,Pinales,Araucaria angustifolia,(Bertol.) Kuntze,1898,FALSE,EN,MG;PR;RJ;RS;SC;SP,Mata Atlântica;Pampa,Árvore,Terrícola,com DNA,FALSE,11,2747,,33971,
-gimnospermas,Ephedraceae,Ephedrales,Ephedra tweediana,C.A.Mey.,1845,FALSE,VU,RS,Pampa,Arbusto;Erva;Liana/volúvel/trepadeira,Terrícola,com DNA,FALSE,7,51,,35364,
+gimnospermas,Ephedraceae,Ephedrales,Ephedra tweediana,C.A.Mey.,1845,FALSE,VU,RS,Pampa,Arbusto;Erva;Liana/volúvel/trepadeira,Terrícola,com DNA,FALSE,7,52,,35364,
 gimnospermas,Gnetaceae,Gnetales,Gnetum leyboldii,Tul.,1858,FALSE,,AC;AM;MT;PA;RO;RR,Amazônia,Liana/volúvel/trepadeira,Terrícola,com DNA,FALSE,11,40,,23265,
 gimnospermas,Gnetaceae,Gnetales,Gnetum nodiflorum,Brongn.,1829,FALSE,,AC;AM;MT;PA;RR,Amazônia,Liana/volúvel/trepadeira,Terrícola,com DNA,FALSE,7,15,,23266,
 gimnospermas,Gnetaceae,Gnetales,Gnetum paniculatum,Spruce ex Benth.,1856,FALSE,,AC;AM;RO,Amazônia,Liana/volúvel/trepadeira,Terrícola,com DNA,FALSE,1,6,,23267,
@@ -34020,7 +34029,7 @@ samambaias,Blechnaceae,Polypodiales,Cranfillia mucronata,(Fée) V.A.O. Dittrich 
 samambaias,Blechnaceae,Polypodiales,Lomaria spannagelii,(Rosenst.) Gasper & V.A.O. Dittrich,2016,TRUE,,ES;MG;PR;RJ;RS;SC;SP,Mata Atlântica,Erva,Terrícola,com DNA,FALSE,0,3,,602591,
 samambaias,Blechnaceae,Polypodiales,Lomaridium plumieri,(Desv.) C. Presl,1851,FALSE,,BA;DF;ES;MG;PR;RJ;RS;SC;SP,Mata Atlântica,Erva,Hemiepífita,a verificar,FALSE,0,3,0,603503,há sequências só sob sinônimo do WCVP (pode ser um conceito mais amplo da espécie); o nome da lista é sinônimo no WCVP (o nome aceito lá também foi buscado)
 samambaias,Blechnaceae,Polypodiales,Lomariocycas schomburgkii,(Klotzsch) Gasper & A.R. Sm.,2016,FALSE,,AM;BA;DF;ES;GO;MG;MT;PR;RJ;RS;SC;SP,Amazônia;Cerrado;Mata Atlântica;Pampa,Erva,Terrícola,com DNA,FALSE,1,15,,602593,
-samambaias,Blechnaceae,Polypodiales,Neoblechnum brasiliense,(Desv.) Gasper & V.A.O. Dittrich,2016,FALSE,,AL;BA;CE;DF;ES;GO;MG;MS;MT;PA;PE;PR;RJ;RS;SC;SE;SP,Amazônia;Cerrado;Mata Atlântica;Pampa;Pantanal,Erva,Terrícola,com DNA,FALSE,2,27,,602573,
+samambaias,Blechnaceae,Polypodiales,Neoblechnum brasiliense,(Desv.) Gasper & V.A.O. Dittrich,2016,FALSE,,AL;BA;CE;DF;ES;GO;MG;MS;MT;PA;PE;PR;RJ;RS;SC;SE;SP,Amazônia;Cerrado;Mata Atlântica;Pampa;Pantanal,Erva,Terrícola,com DNA,FALSE,2,65,,602573,
 samambaias,Blechnaceae,Polypodiales,Parablechnum brasiliense,(Raddi) M.T.Medeiros & Schwartsb.,2023,TRUE,,ES;GO;MG;PR;RJ;RS;SC;SP,,,,sem DNA,FALSE,0,0,0,635165,"nomes alternativos buscados: Blechnum itatiaiense, Blechnum raddianum, Lomaria brasiliensis, Struthiopteris brasiliensis; o nome da lista é sinônimo no WCVP (o nome aceito lá também foi buscado); nenhum dos nomes está na taxonomia do NCBI"
 samambaias,Blechnaceae,Polypodiales,Parablechnum cordatum,(Desv.) Gasper & Salino,2016,FALSE,,BA;DF;ES;GO;MG;MT;PR;RJ;RS;SC;SP,Cerrado;Mata Atlântica;Pampa,Erva,Terrícola,com DNA,FALSE,2,4,,602583,
 samambaias,Blechnaceae,Polypodiales,Parablechnum glaziovii,(Christ) Gasper & Salino,2016,TRUE,,AM;MG;RJ;SP,,,,com DNA,FALSE,0,3,,602587,
@@ -34100,7 +34109,7 @@ samambaias,Dennstaedtiaceae,Polypodiales,Dennstaedtia dissecta,T.Moore,1861,FALS
 samambaias,Dennstaedtiaceae,Polypodiales,Dennstaedtia fluminensis,(Fée)C. Chr.,1905,TRUE,,BA;ES;MG;RJ;SC;SP,Mata Atlântica,Erva,Rupícola;Terrícola,sem DNA,FALSE,0,0,0,619151,nomes alternativos buscados: Microlepia fluminensis; nenhum dos nomes está na taxonomia do NCBI
 samambaias,Dennstaedtiaceae,Polypodiales,Dennstaedtia mathewsii,(Hook.) C.Chr.,2018,FALSE,,MS,Pantanal,Erva,Terrícola,com DNA,FALSE,0,5,,604969,
 samambaias,Dennstaedtiaceae,Polypodiales,Dennstaedtia obtusifolia,(Willd.) T.Moore,1861,FALSE,,SP,,Erva,Terrícola,com DNA,FALSE,0,12,,90924,
-samambaias,Dennstaedtiaceae,Polypodiales,Histiopteris incisa,(Thunb.) J.Sm.,1875,FALSE,,BA;ES;GO;MG;PR;RJ;RR;RS;SC;SP,Amazônia;Mata Atlântica,Erva,Terrícola,com DNA,FALSE,6,156,,90927,
+samambaias,Dennstaedtiaceae,Polypodiales,Histiopteris incisa,(Thunb.) J.Sm.,1875,FALSE,,BA;ES;GO;MG;PR;RJ;RR;RS;SC;SP,Amazônia;Mata Atlântica,Erva,Terrícola,com DNA,FALSE,6,228,,90927,
 samambaias,Dennstaedtiaceae,Polypodiales,Hiya nigrescens,(Hook.) H. Shang,2018,FALSE,,RR,Amazônia,Liana/volúvel/trepadeira,Terrícola,com DNA,FALSE,0,17,,607418,
 samambaias,Dennstaedtiaceae,Polypodiales,Hypolepis acantha,Schwartsb.,2012,TRUE,,BA;ES;PR;RJ;RS;SC;SP,Mata Atlântica,Erva,Terrícola,com DNA,FALSE,0,8,,127819,
 samambaias,Dennstaedtiaceae,Polypodiales,Hypolepis forzzae,Schwartsb.,2018,TRUE,,AM,Amazônia,Erva,Terrícola,sem DNA,FALSE,0,0,0,607431,nenhum dos nomes está na taxonomia do NCBI
@@ -34108,12 +34117,12 @@ samambaias,Dennstaedtiaceae,Polypodiales,Hypolepis guianensis,Klotzsch,2012,FALS
 samambaias,Dennstaedtiaceae,Polypodiales,Hypolepis hostilis,(Kunze) C.Presl,2015,FALSE,,AM,Amazônia,Erva,Terrícola,com DNA,FALSE,0,5,,90931,
 samambaias,Dennstaedtiaceae,Polypodiales,Hypolepis krameri,"Schwartsb., Boudrie & Cremers",2012,FALSE,,RR,Amazônia,Erva,Rupícola;Terrícola,sem DNA,FALSE,0,0,0,127824,nenhum dos nomes está na taxonomia do NCBI
 samambaias,Dennstaedtiaceae,Polypodiales,Hypolepis miodelii,Schwartsb.,2018,TRUE,,RJ,Mata Atlântica,Erva,Terrícola,sem DNA,FALSE,0,0,0,607437,nenhum dos nomes está na taxonomia do NCBI
-samambaias,Dennstaedtiaceae,Polypodiales,Hypolepis mitis,Kunze ex Kuhn,2015,TRUE,,ES;MG;PR;RJ;RS;SP,Mata Atlântica,Erva,Terrícola,sem DNA,FALSE,0,0,0,90933,
+samambaias,Dennstaedtiaceae,Polypodiales,Hypolepis mitis,Kunze ex Kuhn,2015,TRUE,,ES;MG;PR;RJ;RS;SP,Mata Atlântica,Erva,Terrícola,sem DNA,FALSE,0,0,0,90933,o nome aparece em 16 registro(s) do GenBank fora do campo Organism (em geral como hospedeiro)
 samambaias,Dennstaedtiaceae,Polypodiales,Hypolepis repens,(L.) C.Presl,1753,FALSE,,AL;BA;CE;MG;MS;PA;PE;RJ;SP,Amazônia;Mata Atlântica,Erva,Terrícola,com DNA,FALSE,2,29,,90936,
 samambaias,Dennstaedtiaceae,Polypodiales,Hypolepis rigescens,(Kunze in Mart.) T.Moore,2016,FALSE,,BA;ES;MG;PE;PR;RJ;SP,Amazônia;Cerrado;Mata Atlântica,Erva,Terrícola,com DNA,FALSE,0,7,,104371,
 samambaias,Dennstaedtiaceae,Polypodiales,Hypolepis rugosula,(Labill.) J.Sm.,2014,FALSE,,ES;MG;PR;RJ;RS;SC;SP,Mata Atlântica,Erva,Rupícola;Terrícola,com DNA,FALSE,0,31,,101532,
 samambaias,Dennstaedtiaceae,Polypodiales,Hypolepis stolonifera,Fée,2016,FALSE,,MG;PR;RJ;RS;SC;SP,Mata Atlântica,Erva,Terrícola,com DNA,FALSE,0,38,,101531,
-samambaias,Dennstaedtiaceae,Polypodiales,Hypolepis trinationalis,Schwartsb.,2012,FALSE,,RR,Amazônia,Erva,Rupícola;Terrícola,sem DNA,FALSE,0,0,0,127823,nenhum dos nomes está na taxonomia do NCBI; o nome aparece em 16 registro(s) do GenBank fora do campo Organism (em geral como hospedeiro)
+samambaias,Dennstaedtiaceae,Polypodiales,Hypolepis trinationalis,Schwartsb.,2012,FALSE,,RR,Amazônia,Erva,Rupícola;Terrícola,sem DNA,FALSE,0,0,0,127823,nenhum dos nomes está na taxonomia do NCBI
 samambaias,Dennstaedtiaceae,Polypodiales,Mucura tamandarei,(Rosenst.) N.T.L. Pena & Schwartsb.,2025,FALSE,,MG;MS;PR;RS;SC;SP,Amazônia;Mata Atlântica,Erva,Terrícola,sem DNA,FALSE,0,0,0,637140,nomes alternativos buscados: Dennstaedtia tamandarei; o nome da lista é sinônimo no WCVP (o nome aceito lá também foi buscado); nenhum dos nomes está na taxonomia do NCBI
 samambaias,Dennstaedtiaceae,Polypodiales,Mucura tenera,(C. Presl) N.T.L. Pena & Schwartsb.,2025,FALSE,,BA;CE;ES;MG;MS;PE;PR;RJ;RS;SC;SP,Mata Atlântica,Erva,Terrícola,sem DNA,FALSE,0,0,0,637141,"nomes alternativos buscados: Dennstaedtia cicutaria var. tenera, Dennstaedtia tenera, Dicksonia cicutaria var. tenera, Dicksonia tenera, Sitobolium tenerum; o nome da lista é sinônimo no WCVP (o nome aceito lá também foi buscado); nenhum dos nomes está na taxonomia do NCBI"
 samambaias,Dennstaedtiaceae,Polypodiales,Paesia glandulosa,(Sw.) Kuhn,1882,FALSE,,AM;MG,Amazônia;Mata Atlântica,Erva,Rupícola;Terrícola,com DNA,FALSE,0,41,,90940,
@@ -34493,10 +34502,10 @@ samambaias,Lycopodiaceae,Lycopodiales,Lycopodiella duseniana,(B.Øllg. & P.G.Win
 samambaias,Lycopodiaceae,Lycopodiales,Lycopodiella geometra,B.Øllg. & P.G.Windisch,1987,FALSE,,BA;DF;MG;MS;PR;RJ;RS;SC;SP,Cerrado;Mata Atlântica,Erva,Terrícola,sem DNA,FALSE,0,0,0,91468,"nomes alternativos buscados: Lycopodium alopecuroides var. furcatum, Lycopodium alopecuroides var. hoehneanum, Lycopodium alopecuroides var. juergensii, Lycopodium alopecuroides var. nettoanum, Lycopodium alopecuroides var. nettoanunum; nenhum dos nomes está na taxonomia do NCBI"
 samambaias,Lycopodiaceae,Lycopodiales,Lycopodiella longipes,(Hook. & Grev.) Holub,1991,TRUE,,AC;AM;BA;DF;GO;MG;PR;RJ;RR;RS;SC;SP,Amazônia;Mata Atlântica;Pampa,Erva,Terrícola,sem DNA,FALSE,0,0,0,134352,15 nomes alternativos buscados (Flora e Funga e WCVP); nenhum dos nomes está na taxonomia do NCBI
 samambaias,Lycopodiaceae,Lycopodiales,Lycopodiella tupiana,(B.Øllg. & P.G.Windisch) B.Øllg.,2016,FALSE,,PR;RS;SC;SP,Mata Atlântica;Pampa,Erva,Terrícola,sem DNA,FALSE,0,0,0,128541,nomes alternativos buscados: Lycopodiella alopecuroides var. tupiana; nenhum dos nomes está na taxonomia do NCBI
-samambaias,Lycopodiaceae,Lycopodiales,Lycopodium clavatum,L.,1753,FALSE,,BA;ES;GO;MG;PR;RJ;RR;RS;SC;SP,Mata Atlântica;Pampa,Erva,Terrícola,com DNA,FALSE,28,128,,91476,
+samambaias,Lycopodiaceae,Lycopodiales,Lycopodium clavatum,L.,1753,FALSE,,BA;ES;GO;MG;PR;RJ;RR;RS;SC;SP,Mata Atlântica;Pampa,Erva,Terrícola,com DNA,FALSE,28,129,,91476,
 samambaias,Lycopodiaceae,Lycopodiales,Palhinhaea bradei,(Herer) Holub,1991,TRUE,EN,MG;RJ,Mata Atlântica,Erva,Terrícola,sem DNA,FALSE,0,0,0,128550,"nomes alternativos buscados: Lycopodiella bradei, Lycopodium bradei; o nome da lista é sinônimo no WCVP (o nome aceito lá também foi buscado); nenhum dos nomes está na taxonomia do NCBI"
 samambaias,Lycopodiaceae,Lycopodiales,Palhinhaea camporum,(B. Øllg. & P.G. Windisch) Holub,1991,FALSE,,AC;AM;AP;BA;DF;GO;MG;MS;MT;PA;PE;PI;PR;RO;RR;SC;SP;TO,Amazônia;Cerrado;Mata Atlântica,Erva,Terrícola,sem DNA,FALSE,0,0,0,128551,nomes alternativos buscados: Lycopodiella camporum; o nome da lista é sinônimo no WCVP (o nome aceito lá também foi buscado); nenhum dos nomes está na taxonomia do NCBI
-samambaias,Lycopodiaceae,Lycopodiales,Palhinhaea cernua,(L.) Franco & Vasc.,1967,FALSE,,AC;AL;AM;AP;BA;CE;DF;ES;GO;MA;MG;MS;MT;PA;PB;PE;PR;RJ;RO;RR;RS;SC;SP;TO,Amazônia;Cerrado;Mata Atlântica;Pampa;Pantanal,Erva,Terrícola,com DNA,FALSE,7,82,,128549,
+samambaias,Lycopodiaceae,Lycopodiales,Palhinhaea cernua,(L.) Franco & Vasc.,1967,FALSE,,AC;AL;AM;AP;BA;CE;DF;ES;GO;MA;MG;MS;MT;PA;PB;PE;PR;RJ;RO;RR;RS;SC;SP;TO,Amazônia;Cerrado;Mata Atlântica;Pampa;Pantanal,Erva,Terrícola,com DNA,FALSE,7,83,,128549,
 samambaias,Lycopodiaceae,Lycopodiales,Palhinhaea eichleri,(Fée) Holub,1978,TRUE,,MG;RJ,Cerrado;Mata Atlântica,Erva,Terrícola,a verificar,FALSE,1,6,0,134372,"há sequências só sob sinônimo do WCVP (pode ser um conceito mais amplo da espécie) (BOLD: Lycopodiella eichleri, Lycopodiella pendulina, Lycopodium cernuum var. eichleri, Lycopodium cernuum var. pendulinum, Lycopodium eichleri, Lycopodium pendulinum, Palhinhaea cernua var. pendulina, Palhinhaea pendulina); o nome da lista é sinônimo no WCVP (o nome aceito lá também foi buscado)"
 samambaias,Lycopodiaceae,Lycopodiales,Palhinhaea riofrioi,(Sodiro) Holub,1991,FALSE,,AM;RR,Amazônia,Erva,Terrícola,sem DNA,FALSE,0,0,0,128553,"nomes alternativos buscados: Lycopodiella riofrioi, Lycopodium pensum, Lycopodium rifrioi, Lycopodium riofrioi; o nome da lista é sinônimo no WCVP (o nome aceito lá também foi buscado); nenhum dos nomes está na taxonomia do NCBI"
 samambaias,Lycopodiaceae,Lycopodiales,Palhinhaea steyermarkii,(B.Øllg.) Holub,1991,FALSE,,AM;RR,Amazônia,Erva,Epífita;Terrícola,sem DNA,FALSE,0,0,0,128554,nomes alternativos buscados: Lycopodiella steyermarkii; o nome da lista é sinônimo no WCVP (o nome aceito lá também foi buscado); nenhum dos nomes está na taxonomia do NCBI
@@ -34980,8 +34989,8 @@ samambaias,Saccolomataceae,Polypodiales,Saccoloma matto-grossense,Schwartsb.,202
 samambaias,Saccolomataceae,Polypodiales,Saccoloma membranaceum,Mickel,1984,FALSE,,AC,Amazônia,Erva,Rupícola;Terrícola,sem DNA,FALSE,0,0,0,92026,
 samambaias,Saccolomataceae,Polypodiales,Saccoloma nigrescens,(Kunze) A. Rojas,2010,TRUE,,BA;ES;MG;PE;RJ;SP,Mata Atlântica,Erva,Terrícola,com DNA,FALSE,1,3,,617977,
 samambaias,Salviniaceae,Salviniales,Azolla caroliniana,Willd.,1810,FALSE,,BA;MG;PA;RS;SC,,Erva,Aquática,com DNA,FALSE,10,29879,,136749,
-samambaias,Salviniaceae,Salviniales,Azolla filiculoides,Lam.,1783,FALSE,,AC;AM;BA;CE;ES;MG;MS;MT;PA;PB;PE;PR;RJ;RS;SC;SP,Amazônia;Caatinga;Cerrado;Mata Atlântica;Pantanal,Erva,Aquática,com DNA,FALSE,20,186,,92030,
-samambaias,Salviniaceae,Salviniales,Azolla microphylla,Kaulf.,1824,FALSE,,AM;BA;CE;MA;MG;PE;PR;SC;SE,Amazônia;Caatinga;Mata Atlântica,Erva,Aquática,com DNA,FALSE,18,191,,92031,
+samambaias,Salviniaceae,Salviniales,Azolla filiculoides,Lam.,1783,FALSE,,AC;AM;BA;CE;ES;MG;MS;MT;PA;PB;PE;PR;RJ;RS;SC;SP,Amazônia;Caatinga;Cerrado;Mata Atlântica;Pantanal,Erva,Aquática,com DNA,FALSE,20,187,,92030,
+samambaias,Salviniaceae,Salviniales,Azolla microphylla,Kaulf.,1824,FALSE,,AM;BA;CE;MA;MG;PE;PR;SC;SE,Amazônia;Caatinga;Mata Atlântica,Erva,Aquática,com DNA,FALSE,18,193,,92031,
 samambaias,Salviniaceae,Salviniales,Salvinia auriculata,Aubl.,1775,FALSE,,AL;AM;AP;BA;CE;DF;ES;MA;MG;MS;MT;PA;PB;PE;PI;PR;RJ;RN;RR;RS;SC;SE;SP;TO,Amazônia;Cerrado;Mata Atlântica;Pampa;Pantanal,Erva,Aquática,com DNA,FALSE,0,19,,92033,
 samambaias,Salviniaceae,Salviniales,Salvinia biloba,Raddi,1825,FALSE,,ES;MG;MS;MT;PR;RJ;RS;SC,Mata Atlântica;Pampa;Pantanal,Erva,Aquática,com DNA,FALSE,0,1,,115593,
 samambaias,Salviniaceae,Salviniales,Salvinia herzogii,de la Sota,1962,FALSE,,PR;RJ;RS;SC;SP,Mata Atlântica;Pampa,Erva,Aquática,sem DNA,TRUE,0,0,5,599871,"o WCVP trata como sinônimo de Salvinia biloba, aceita na Flora e Funga: os nomes do WCVP não foram buscados; só dados brutos: 5 registro(s) de leituras no SRA, nenhuma sequência montada no BOLD ou no GenBank"
